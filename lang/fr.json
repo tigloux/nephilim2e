@@ -1,0 +1,188 @@
+{
+  "TYPES": {
+    "Actor": {
+      "nephilim": "Nephilim",
+      "humain": "Humain / PNJ",
+      "creature": "Créature / Entité"
+    },
+    "Item": {
+      "arme": "Arme",
+      "armure": "Armure / Protection",
+      "sortilege": "Sortilège (Magie)",
+      "invocation": "Invocation (Kabbale)",
+      "formule": "Formule (Alchimie)",
+      "incarnation": "Incarnation passée",
+      "equipement": "Équipement / Artefact"
+    }
+  },
+  "NEPHILIM2E": {
+    "Tabs": {
+      "Pentacle": "Pentacle & Simulacre",
+      "Competences": "Compétences",
+      "Occulte": "Sciences Occultes",
+      "Equipement": "Équipement",
+      "Notes": "Notes & Stase"
+    },
+    "Ressources": {
+      "Torches": "Torches",
+      "Bagou": "Bagou",
+      "Richesse": "Richesse",
+      "Respect": "Respect"
+    },
+    "Elements": {
+      "Feu": "Feu",
+      "Air": "Air",
+      "Eau": "Eau",
+      "Lune": "Lune",
+      "Terre": "Terre"
+    },
+    "Caracteristiques": {
+      "FOR": "Force",
+      "CON": "Constitution",
+      "DEX": "Dextérité",
+      "INT": "Intelligence",
+      "CHA": "Charisme"
+    },
+    "Groupes": {
+      "Confrontation": "Confrontation",
+      "Savoir": "Savoir",
+      "Adaptation": "Adaptation",
+      "Societe": "Société",
+      "Arts": "Arts",
+      "Techniques": "Techniques",
+      "Discretion": "Discrétion",
+      "Tradition": "Tradition",
+      "Langues": "Langues"
+    },
+    "Competences": {
+      "acrobatie": "Acrobatie",
+      "armesEpaule": "Armes d'épaule",
+      "armesPoing": "Armes de poing",
+      "artsMartiaux": "Arts martiaux",
+      "athletisme": "Athlétisme",
+      "bagarre": "Bagarre",
+      "couteau": "Couteau",
+      "equitation": "Équitation",
+      "escalade": "Escalade",
+      "escrime": "Escrime",
+      "esquive": "Esquive",
+      "jet": "Jet",
+      "melee": "Mêlée",
+      "nager": "Nager",
+      "tir": "Tir",
+      "architecture": "Architecture",
+      "astronomie": "Astronomie",
+      "droit": "Droit",
+      "geographie": "Géographie",
+      "histoire": "Histoire",
+      "humanites": "Humanités",
+      "informatique": "Informatique",
+      "mathematiques": "Mathématiques",
+      "medecine": "Médecine",
+      "mythesLegendes": "Mythes & Légendes",
+      "navigation": "Navigation",
+      "physiqueChimie": "Physique / Chimie",
+      "sInformer": "S'informer",
+      "sciencesHomme": "Sciences de l'Homme",
+      "sciencesNaturelles": "Sciences naturelles",
+      "decouvrir": "Découvrir",
+      "orientation": "Orientation",
+      "pister": "Pister",
+      "survie": "Survie",
+      "vigilance": "Vigilance",
+      "baratin": "Baratin",
+      "corruption": "Corruption",
+      "debrouillardise": "Débrouillardise",
+      "eloquence": "Éloquence",
+      "empathie": "Empathie",
+      "negoce": "Négoce",
+      "politique": "Politique",
+      "usages": "Usages",
+      "chant": "Chant",
+      "comedie": "Comédie",
+      "danse": "Danse",
+      "litterature": "Littérature",
+      "musique": "Musique",
+      "peinture": "Peinture",
+      "sculpture": "Sculpture",
+      "audiovisuel": "Audiovisuel",
+      "bricolage": "Bricolage",
+      "deguisement": "Déguisement",
+      "electronique": "Électronique",
+      "falsification": "Falsification",
+      "gestion": "Gestion",
+      "mecanique": "Mécanique",
+      "premierSecours": "Premiers secours",
+      "securite": "Sécurité",
+      "filature": "Filature",
+      "pickpocket": "Pickpocket",
+      "seCacher": "Se cacher",
+      "silencieux": "Silencieux",
+      "akasha": "Akasha",
+      "alchimie": "Alchimie",
+      "analogie": "Analogie",
+      "astrologie": "Astrologie",
+      "bohemiens": "Bohémiens",
+      "cryptographie": "Cryptographie",
+      "esoterisme": "Ésotérisme",
+      "histoireInvisible": "Histoire invisible",
+      "kabbale": "Kabbale",
+      "magie": "Magie",
+      "mysteres": "Mystères",
+      "parapsychologie": "Parapsychologie",
+      "rituels": "Rituels",
+      "roseCroix": "Rose+Croix",
+      "selenim": "Selenim",
+      "synarchie": "Synarchie",
+      "tarologie": "Tarologie",
+      "templiers": "Templiers",
+      "theologie": "Théologie"
+    },
+    "Sante": {
+      "Indemne": "Indemne",
+      "Choque": "Choqué",
+      "LegerementBlesse": "Légèrement Blessé",
+      "Blesse": "Blessé",
+      "GravementBlesse": "Gravement Blessé",
+      "Incapacite": "Incapacité",
+      "MortellementBlesse": "Mortellement Blessé"
+    },
+    "Magie": {
+      "BasseMagie": "Basse Magie",
+      "HauteMagie": "Haute Magie",
+      "GrandSecret": "Grand Secret"
+    },
+    "Kabbale": {
+      "PremierCercle": "1er Cercle",
+      "DeuxiemeCercle": "2e Cercle",
+      "TroisiemeCercle": "3e Cercle"
+    },
+    "Alchimie": {
+      "OeuvreNoir": "Œuvre au Noir",
+      "OeuvreBlanc": "Œuvre au Blanc",
+      "OeuvreRouge": "Œuvre au Rouge"
+    },
+    "Settings": {
+      "ActiverConjonctions": {
+        "Name": "Activer les Conjonctions astrologiques",
+        "Hint": "Applique les modificateurs des Éphémérides aux jets de Ka-éléments."
+      },
+      "JourPlanetaire": {
+        "Name": "Jour planétaire actif",
+        "Hint": "Détermine le champ magique dominant de la journée (Éphémérides)."
+      },
+      "MoisZodiacal": {
+        "Name": "Mois zodiacal actif",
+        "Hint": "Détermine la planète ascendante du mois en cours."
+      },
+      "ModificateurAstrologique": {
+        "Name": "Modificateur astrologique du jour",
+        "Hint": "Valeur du bonus/malus de la conjonction du jour (0 à 10)."
+      },
+      "ActiverCyclesBasaltiques": {
+        "Name": "Activer les Cycles et Effets basaltiques",
+        "Hint": "Affiche et gère les cycles basaltiques par élément sur les fiches de Nephilim."
+      }
+    }
+  }
+}

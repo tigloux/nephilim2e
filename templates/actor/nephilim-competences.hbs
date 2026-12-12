@@ -1,0 +1,137 @@
+<section class="tab {{tab.cssClass}}" data-group="sheet" data-tab="competences">
+  <!-- Barre d'outils Compétences : Filtre Favoris + Progression/XP + Tout déplier/réduire -->
+  <div class="skills-toolbar">
+    <div class="toolbar-group-controls">
+      <button type="button" class="toolbar-btn fav-toggle-btn {{#if favoritesOnly}}is-active{{/if}}" data-action="toggleFavoritesOnly" title="N'afficher que les compétences marquées comme favorites">
+        <i class="{{#if favoritesOnly}}fa-solid{{else}}fa-regular{{/if}} fa-star"></i>
+        <span>Favoris ({{totalFavoris}})</span>
+      </button>
+      <button type="button" class="toolbar-btn prog-open-btn" data-action="openProgression" title="Ouvrir l'assistant de Progression &amp; Expérience (Fin de scénario, Apprentissage, Étude, Agartha)">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <span>Progression / XP {{#if totalMarquesXp}}({{totalMarquesXp}}){{/if}}</span>
+      </button>
+    </div>
+    <div class="toolbar-group-controls">
+      <button type="button" class="toolbar-btn" data-action="expandAllGroups" title="Agrandir toutes les sections">
+        <i class="fa-solid fa-angles-down"></i> Tout déplier
+      </button>
+      <button type="button" class="toolbar-btn" data-action="collapseAllGroups" title="Réduire toutes les sections">
+        <i class="fa-solid fa-angles-up"></i> Tout réduire
+      </button>
+    </div>
+  </div>
+
+  {{#if (and favoritesOnly (eq groupesCompetences.length 0))}}
+    <div class="neph-card empty-favorites-card">
+      <p>Aucune compétence n'est encore marquée comme favorite. Désactivez le filtre ou cliquez sur l'étoile (<i class="fa-regular fa-star"></i>) à côté d'une compétence pour l'ajouter à vos favoris.</p>
+    </div>
+  {{else}}
+    <div class="skills-masonry">
+      {{#each groupesCompetences as |grp|}}
+        <div class="neph-card skill-group-card {{#if grp.isCollapsed}}is-collapsed{{/if}}">
+          <header class="skill-group-header">
+            <button type="button" class="skill-group-toggle" data-action="toggleGroup" data-group="{{grp.key}}" title="{{#if grp.isCollapsed}}Agrandir la section{{else}}Réduire la section{{/if}}">
+              <i class="fa-solid {{#if grp.isCollapsed}}fa-chevron-right{{else}}fa-chevron-down{{/if}}"></i>
+              <div class="group-title-block">
+                <h3>{{grp.label}}</h3>
+                <span class="base-formula">{{grp.formuleBase}} = <strong>{{grp.base}}%</strong></span>
+              </div>
+            </button>
+            <button type="button" class="icon-btn" data-action="addSpecialite" data-group="{{grp.key}}" title="Ajouter une spécialité">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </header>
+
+          {{#unless grp.isCollapsed}}
+            <table class="skills-table">
+              <thead>
+                <tr>
+                  <th class="fav-col" title="Favori"><i class="fa-regular fa-star"></i></th>
+                  <th>Compétence</th>
+                  <th title="Bonus Nephilim (+ Base)">Nep</th>
+                  <th title="Bonus Simulacre (+ Base)">Sim</th>
+                  <th class="xp-col" title="Marque XP (✓ +1%, ○ +2%, ✕ +3%, ★ Sim→Nep)">XP</th>
+                </tr>
+              </thead>
+              <tbody>
+                {{#each grp.skills as |sk|}}
+                  <tr>
+                    <td class="fav-cell">
+                      <button type="button" class="fav-star-btn {{#if sk.favori}}is-favorite{{/if}}" data-action="toggleFavori" data-group="{{../key}}" data-skill="{{sk.key}}" title="{{#if sk.favori}}Retirer des favoris{{else}}Ajouter aux favoris{{/if}}">
+                        <i class="{{#if sk.favori}}fa-solid{{else}}fa-regular{{/if}} fa-star"></i>
+                      </button>
+                    </td>
+                    <td class="skill-name-cell">
+                      <button type="button" class="skill-roll-link" data-action="rollCompetence" data-group="{{../key}}" data-skill="{{sk.key}}" title="Lancer {{sk.label}} (Nephilim {{sk.totalNep}}% / Simulacre {{sk.totalSim}}%)">
+                        {{sk.label}}
+                      </button>
+                    </td>
+                    <td class="skill-val-cell">
+                      <div class="skill-input-wrap">
+                        <input type="number" name="system.competences.{{../key}}.{{sk.key}}.nephilim" value="{{sk.nephilim}}" min="0" />
+                        <span class="total-hint" title="Total Nephilim (Base + Bonus)">{{sk.totalNep}}</span>
+                      </div>
+                    </td>
+                    <td class="skill-val-cell">
+                      <div class="skill-input-wrap">
+                        <input type="number" name="system.competences.{{../key}}.{{sk.key}}.simulacre" value="{{sk.simulacre}}" min="0" />
+                        <span class="total-hint" title="Total Simulacre (Base + Bonus)">{{sk.totalSim}}</span>
+                      </div>
+                    </td>
+                    <td class="xp-cell">
+                      <button type="button" class="xp-mark-btn {{#if sk.marqueXp}}xp-{{sk.marqueXp}}{{/if}}"
+                              data-action="cycleXpMarque" data-group="{{../key}}" data-skill="{{sk.key}}"
+                              title="{{sk.xpTooltip}}">
+                        {{sk.xpSymbole}}
+                      </button>
+                    </td>
+                  </tr>
+                {{/each}}
+
+                {{#each grp.specialites as |sp|}}
+                  <tr class="specialite-row">
+                    <td class="fav-cell">
+                      <button type="button" class="fav-star-btn {{#if sp.favori}}is-favorite{{/if}}" data-action="toggleFavori" data-index="{{sp.index}}" title="{{#if sp.favori}}Retirer des favoris{{else}}Ajouter aux favoris{{/if}}">
+                        <i class="{{#if sp.favori}}fa-solid{{else}}fa-regular{{/if}} fa-star"></i>
+                      </button>
+                    </td>
+                    <td class="skill-name-cell">
+                      <div class="spec-name-wrap">
+                        <button type="button" class="mini-dice-btn" data-action="rollSpecialite" data-index="{{sp.index}}" title="Lancer {{sp.nom}} (Nephilim {{sp.totalNep}}% / Simulacre {{sp.totalSim}}%)">
+                          <i class="fa-solid fa-dice-d10"></i>
+                        </button>
+                        <input type="text" name="system.specialites.{{sp.index}}.nom" value="{{sp.nom}}" />
+                      </div>
+                    </td>
+                    <td class="skill-val-cell">
+                      <div class="skill-input-wrap">
+                        <input type="number" name="system.specialites.{{sp.index}}.nephilim" value="{{sp.nephilim}}" min="0" />
+                        <span class="total-hint" title="Total Nephilim (Base + Bonus)">{{sp.totalNep}}</span>
+                      </div>
+                    </td>
+                    <td class="skill-val-cell">
+                      <div class="skill-input-wrap">
+                        <input type="number" name="system.specialites.{{sp.index}}.simulacre" value="{{sp.simulacre}}" min="0" />
+                        <span class="total-hint" title="Total Simulacre (Base + Bonus)">{{sp.totalSim}}</span>
+                      </div>
+                    </td>
+                    <td class="xp-cell spec-xp-cell">
+                      <button type="button" class="xp-mark-btn {{#if sp.marqueXp}}xp-{{sp.marqueXp}}{{/if}}"
+                              data-action="cycleXpMarque" data-index="{{sp.index}}"
+                              title="{{sp.xpTooltip}}">
+                        {{sp.xpSymbole}}
+                      </button>
+                      <button type="button" class="icon-btn danger mini-del-btn" data-action="deleteSpecialite" data-index="{{sp.index}}" title="Supprimer">
+                        <i class="fa-solid fa-trash"></i>
+                      </button>
+                    </td>
+                  </tr>
+                {{/each}}
+              </tbody>
+            </table>
+          {{/unless}}
+        </div>
+      {{/each}}
+    </div>
+  {{/if}}
+</section>

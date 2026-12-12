@@ -1,0 +1,176 @@
+<section class="tab {{tab.cssClass}}" data-group="sheet" data-tab="pentacle">
+  <div class="pentacle-layout">
+    <!-- Colonne gauche : Visuel du Pentacle + Configuration Auto + Stase -->
+    <div class="neph-card pentacle-card">
+      <div class="card-title-row">
+        <h3>Pentacle des Ka-Éléments</h3>
+        <label class="checkbox-inline" title="Calcule automatiquement les 5 Ka-éléments à partir du Ka global (table 2E p. 98 / 300)">
+          <input type="checkbox" name="system.pentacle.calculAuto" {{checked system.pentacle.calculAuto}} />
+          <span>Auto</span>
+        </label>
+      </div>
+
+      <div class="pentacle-config-grid">
+        <label>
+          <span>Dominant</span>
+          <select name="system.pentacle.dominant">
+            {{#each pentacleElements as |el|}}
+              <option value="{{el.key}}" {{#if el.isDominant}}selected{{/if}}>{{el.label}}</option>
+            {{/each}}
+          </select>
+        </label>
+        <label>
+          <span>Neutre fav.</span>
+          <select name="system.pentacle.neutreFavorable">
+            {{selectOptions neutresChoices selected=system.pentacle.neutreFavorable}}
+          </select>
+        </label>
+        <label>
+          <span>Opposé min.</span>
+          <select name="system.pentacle.opposeMineur">
+            {{selectOptions opposesChoices selected=system.pentacle.opposeMineur}}
+          </select>
+        </label>
+      </div>
+
+      <div class="pentacle-wrapper">
+        <img class="pentacle-bg" src="systems/nephilim2e/assets/pentacle.png" alt="Pentacle Nephilim" />
+        {{#each pentacleElements as |el|}}
+          <div class="pentacle-node pos-{{el.position}} {{#if el.isDominant}}is-dominant{{/if}}" style="--elem-color: {{el.couleur}};" title="{{el.label}} — {{el.rangLabel}} ({{el.planete}})">
+            <button type="button" class="node-label" data-action="rollKaElement" data-element="{{el.key}}" title="Tester Ka-{{el.label}} ({{el.rangLabel}})">
+              {{el.label}}
+            </button>
+            {{#if ../system.pentacle.calculAuto}}
+              <input type="number" value="{{el.valeur}}" readonly class="is-auto" />
+            {{else}}
+              <input type="number" name="system.pentacle.elements.{{el.key}}.valeur" value="{{el.valeur}}" min="0" />
+            {{/if}}
+            {{#if ../activerConjonctions}}
+              <span class="astro-pill {{#if (gt el.modAstro 0)}}pos{{else if (lt el.modAstro 0)}}neg{{/if}}" title="Modificateur astrologique du jour">
+                {{el.modAstroText}}
+              </span>
+            {{/if}}
+          </div>
+        {{/each}}
+      </div>
+
+      <!-- Tableau Stase / Cycles Basaltiques / Blessures Magiques -->
+      <table class="neph-compact-table">
+        <thead>
+          <tr>
+            <th>Élément</th>
+            <th>Stase ({{system.stase.total}}/100)</th>
+            {{#if activerCyclesBasaltiques}}<th>Cycles Basalt.</th>{{/if}}
+            <th>Bless. Mag.</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each pentacleElements as |el|}}
+            <tr>
+              <td>
+                <span class="elem-dot" style="background: {{el.couleur}};"></span>
+                {{el.label}} <small class="rang-hint">({{el.rangLabel}})</small>
+              </td>
+              <td><input type="number" name="system.pentacle.elements.{{el.key}}.stase" value="{{el.stase}}" min="0" max="100" /></td>
+              {{#if ../activerCyclesBasaltiques}}
+                <td><input type="number" name="system.pentacle.elements.{{el.key}}.cyclesBasaltiques" value="{{el.cyclesBasaltiques}}" min="0" /></td>
+              {{/if}}
+              <td><input type="number" name="system.pentacle.elements.{{el.key}}.blessuresMagiques" value="{{el.blessuresMagiques}}" min="0" /></td>
+            </tr>
+          {{/each}}
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Colonne droite : Méta-caractéristiques, Dés de Ressources, Santé & Métamorphoses -->
+    <div class="right-column">
+      <div class="neph-card">
+        <h3>Méta-Caractéristiques &amp; Sauvegardes</h3>
+        <div class="carac-grid">
+          {{#each caracteristiques as |c|}}
+            <div class="carac-box">
+              <button type="button" class="carac-roll-btn" data-action="rollSauvegarde" data-carac="{{c.key}}" title="Sauvegarde Cthulhu Hack (1d20 &le; {{c.total}})">
+                <i class="fa-solid fa-dice-d20"></i> {{c.abbr}}
+              </button>
+              <button type="button" class="carac-total-btn" data-action="rollCaracteristique" data-carac="{{c.key}}" title="Jet de {{c.jetNom}} Nephilim 2E (d100 × multiplicateur)">
+                {{c.total}}
+              </button>
+              <div class="carac-detail">
+                <input type="number" name="system.simulacre.caracteristiques.{{c.key}}.base" value="{{c.base}}" min="0" title="Base Simulacre" />
+                <span class="bonus-ka" title="Bonus Méta-caractéristique (+Ka)">+{{c.bonusKa}}</span>
+              </div>
+            </div>
+          {{/each}}
+        </div>
+
+        <div class="simulacre-substats">
+          <label>
+            <button type="button" class="substat-roll-link" data-action="rollSubstatPotentiel" data-field="kaSoleil" data-label="Ka-Soleil">Ka-Soleil</button>
+            <input type="number" name="system.simulacre.kaSoleil" value="{{system.simulacre.kaSoleil}}" min="0" />
+          </label>
+          <label>
+            <button type="button" class="substat-roll-link" data-action="rollSubstatPotentiel" data-field="niveauSocial" data-label="Opportunité (Niv. Social)">Niv. Social</button>
+            <input type="number" name="system.simulacre.niveauSocial" value="{{system.simulacre.niveauSocial}}" min="0" />
+          </label>
+          <label>
+            <button type="button" class="substat-roll-link" data-action="rollSubstatPotentiel" data-field="education" data-label="Culture Moderne (Éducation)">Éducation</button>
+            <input type="number" name="system.simulacre.education" value="{{system.simulacre.education}}" min="0" />
+          </label>
+          <label>
+            <button type="button" class="substat-roll-link" data-action="rollSubstatPotentiel" data-field="proches" data-label="Proches (Relation)">Proches</button>
+            <input type="number" name="system.simulacre.proches" value="{{system.simulacre.proches}}" min="0" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Dés de Ressources (Cthulhu Hack) -->
+      <div class="neph-card">
+        <h3>Dés de Ressources (Cthulhu Hack)</h3>
+        <div class="ressources-grid">
+          {{#each ressources as |res|}}
+            <div class="ressource-card">
+              <button type="button" class="res-roll-btn" data-action="rollRessource" data-res-key="{{res.key}}" title="Tester {{res.label}} (dégradation sur 1-2)">
+                <i class="{{res.icon}}"></i> {{res.label}}
+              </button>
+              <select name="system.ressources.{{res.key}}.de">
+                {{selectOptions ../desChoices selected=res.de}}
+              </select>
+            </div>
+          {{/each}}
+        </div>
+      </div>
+
+      <!-- État de Santé + Résistance à la douleur -->
+      <div class="neph-card">
+        <header class="card-title-row">
+          <h3>État de Santé</h3>
+          <button type="button" class="quick-tool-btn" data-action="rollResistanceDouleur" title="Ignorer les malus de blessure pour la Passe (CON×2 ou Ka-Terre×3)">
+            <i class="fa-solid fa-heart-pulse"></i> Résister douleur
+          </button>
+        </header>
+        <div class="sante-row">
+          <select name="system.sante.niveau">
+            {{selectOptions santeChoices selected=system.sante.niveau}}
+          </select>
+          <label class="checkbox-inline">
+            <input type="checkbox" name="system.sante.soigne" {{checked system.sante.soigne}} />
+            <span>Soigné</span>
+          </label>
+          <span class="malus-pill">Malus : {{system.sante.malusPhysique}}% (Phys.) / {{system.sante.malusGlobal}}% (Glob.)</span>
+        </div>
+      </div>
+
+      <!-- Métamorphoses -->
+      <div class="neph-card">
+        <h3>Métamorphoses (5 Aspects)</h3>
+        <div class="meta-list">
+          <div class="meta-row"><span>Tête</span><input type="text" name="system.metamorphoses.tete.description" value="{{system.metamorphoses.tete.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.tete.score" value="{{system.metamorphoses.tete.score}}" min="0" max="20" /></div>
+          <div class="meta-row"><span>Mains</span><input type="text" name="system.metamorphoses.mains.description" value="{{system.metamorphoses.mains.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.mains.score" value="{{system.metamorphoses.mains.score}}" min="0" max="20" /></div>
+          <div class="meta-row"><span>Peau</span><input type="text" name="system.metamorphoses.peau.description" value="{{system.metamorphoses.peau.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.peau.score" value="{{system.metamorphoses.peau.score}}" min="0" max="20" /></div>
+          <div class="meta-row"><span>Odeur</span><input type="text" name="system.metamorphoses.odeur.description" value="{{system.metamorphoses.odeur.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.odeur.score" value="{{system.metamorphoses.odeur.score}}" min="0" max="20" /></div>
+          <div class="meta-row"><span>Voix</span><input type="text" name="system.metamorphoses.voix.description" value="{{system.metamorphoses.voix.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.voix.score" value="{{system.metamorphoses.voix.score}}" min="0" max="20" /></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

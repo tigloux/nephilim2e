@@ -1,0 +1,28 @@
+<section class="tab progression-tab-pane {{tab.cssClass}}" data-group="progression" data-tab="apprentissage">
+  <div class="neph-card">
+    <h3>Progression par l'Apprentissage (Maître)</h3>
+    <p class="dialog-hint">
+      Durée d'une séance : <strong>score Nephilim de l'élève en heures</strong>. Le Maître (score strictement supérieur) doit <strong>réussir</strong> son jet et l'élève doit <strong>échouer</strong> le sien pour gagner <strong>+1d10 %</strong>.
+    </p>
+
+    <div class="neph-dialog-row">
+      <label>Compétence / Science</label>
+      <select name="appCible">
+        {{#each cibles as |c|}}
+          <option value="{{c.value}}">{{c.groupe}} — {{c.nom}} (Nep : {{c.scoreNep}}%)</option>
+        {{/each}}
+      </select>
+    </div>
+
+    <div class="neph-dialog-row">
+      <label>Score du Maître (%)</label>
+      <input type="number" name="scoreMaitre" value="60" min="1" max="150" />
+    </div>
+
+    <div class="ephem-actions-row">
+      <button type="button" class="occult-cast-btn" data-action="lancerApprentissage">
+        <i class="fa-solid fa-chalkboard-user"></i> Résoudre la séance d'Apprentissage
+      </button>
+    </div>
+  </div>
+</section>

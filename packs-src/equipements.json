@@ -1,0 +1,376 @@
+[
+  {
+    "name": "Trousse de premiers secours",
+    "type": "equipement",
+    "img": "icons/tools/cooking/mortar-stone-tan.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 2,
+      "description": "<p>Bandages, désinfectants, compresses et antalgiques. Nécessaire pour pratiquer les <em>Premiers secours</em> (stabiliser une hémorragie et soigner jusqu'au niveau 3).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Lampe torche",
+    "type": "equipement",
+    "img": "icons/sundries/lights/lantern-iron-yellow.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 1,
+      "description": "<p>Éclairage portable robuste pour les explorations nocturnes et souterraines.</p>"
+    }
+  },
+  {
+    "name": "Talkie-walkie & oreillette",
+    "type": "equipement",
+    "img": "icons/tools/navigation/compass-brass-blue-red.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 4,
+      "description": "<p>Permet de communiquer discrètement à courte/moyenne distance lors d'une filature ou d'une opération.</p>"
+    }
+  },
+  {
+    "name": "Matériel de crochetage & sécurité",
+    "type": "equipement",
+    "img": "icons/sundries/misc/lockpick.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 6,
+      "description": "<p>Jeu de rossignols et d'outils fins pour ouvrir les serrures mécaniques (compétence <em>Sécurité</em>).</p>"
+    }
+  },
+  {
+    "name": "Trousse de déguisement",
+    "type": "equipement",
+    "img": "icons/equipment/head/mask-carved-wood-tan.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 5,
+      "description": "<p>Maquillage, perruques et accessoires pour modifier son apparence ou dissimuler des débuts de métamorphose (compétence <em>Déguisement</em>).</p>"
+    }
+  },
+  {
+    "name": "Appareil photo / Caméscope discret",
+    "type": "equipement",
+    "img": "icons/tools/scribal/lens-blue.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 7,
+      "description": "<p>Matériel audiovisuel permettant de photographier discrètement des focus, fresques ou filatures (compétence <em>Audiovisuel</em>).</p>"
+    }
+  },
+  {
+    "name": "Ordinateur portable & modem",
+    "type": "equipement",
+    "img": "icons/sundries/books/book-backed-blue-silver.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 10,
+      "description": "<p>Permet de se connecter à Internet et aux forums occultes pour réduire de moitié les temps de recherche documentaire (compétence <em>Informatique</em>).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Faux papiers (Carte d'identité / Passeport)",
+    "type": "equipement",
+    "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 14,
+      "description": "<p><strong>POT Faux-papiers : 13–16.</strong> Permet de voyager ou d'opérer sous une identité de couverture (fiche d'état civil, carte d'identité ou passeport).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Fausse carte de police / organisme officiel",
+    "type": "equipement",
+    "img": "icons/sundries/documents/document-official-gold-blue.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 18,
+      "description": "<p><strong>POT Faux-papiers : 17–19.</strong> Carte officielle falsifiée permettant d'accéder à des scènes de crime ou archives administratives.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Nécessaire de tracé kabbalistique (craies soufrées & encens)",
+    "type": "equipement",
+    "img": "icons/tools/scribal/ink-quill-red.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 3,
+      "description": "<p>Craies soufrées, bougies, encens et coupelles élémentaires pour respecter la règle des cinq sens et consacrer un cercle d'invocation.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Poison — Arsenic / Venin tropical (POT 15)",
+    "type": "equipement",
+    "img": "icons/consumables/potions/bottle-conical-green.webp",
+    "system": {
+      "categorie": "substance",
+      "quantite": 1,
+      "potRichesse": 10,
+      "description": "<p><strong>POT de Gravité : 15 (13–17) | Dommages de base : 3 niveaux.</strong> Agit une seule fois au contact (ingestion, injection ou inhalation) contre la CON de la cible sur la Table Universelle.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Poison — Cyanure / Strychnine (POT 19)",
+    "type": "equipement",
+    "img": "icons/consumables/potions/bottle-bulb-corked-purple.webp",
+    "system": {
+      "categorie": "substance",
+      "quantite": 1,
+      "potRichesse": 15,
+      "description": "<p><strong>POT de Gravité : 19 (18–20) | Dommages de base : 4 niveaux.</strong> Poison foudroyant agissant contre la CON sur la Table Universelle.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Drogue hallucinogène / Peyotl",
+    "type": "equipement",
+    "img": "icons/consumables/plants/herb-dried-purple.webp",
+    "system": {
+      "categorie": "substance",
+      "quantite": 1,
+      "potRichesse": 10,
+      "description": "<p><strong>POT Rareté : 9–12.</strong> Utilisée par certains initiés humains pour induire un voyage astral vers un Akasha ou percevoir les champs de Soleil (notamment les sorciers Yaqui).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Athanor (Construct substantiel)",
+    "type": "equipement",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 8,
+      "description": "<p>Four alchimique personnel consacré avec la stase du Nephilim et les cinq éléments. Indispensable à la <strong>Voie brève</strong> (production de Poudres) et cœur du lien alchimique du laboratoire.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Alambic (Construct substantiel)",
+    "type": "equipement",
+    "img": "icons/tools/laboratory/vial-blue-liquid.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 8,
+      "description": "<p>Construct relié physiquement et magiquement (1 pt de Ka) à l'athanor. Indispensable à la <strong>Voie humide</strong> (production de Liqueurs et Vapeurs d'Œuvre au Blanc).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Creuset (Construct substantiel)",
+    "type": "equipement",
+    "img": "icons/tools/laboratory/cauldron-iron-empty.webp",
+    "system": {
+      "categorie": "equipement",
+      "quantite": 1,
+      "potRichesse": 8,
+      "description": "<p>Construct relié physiquement et magiquement (1 pt de Ka) à l'athanor. Indispensable à la <strong>Voie sèche</strong> (production de Métaux et Ambres d'Œuvre au Blanc).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Dose de Poudre élémentaire",
+    "type": "equipement",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "categorie": "substance",
+      "quantite": 1,
+      "potRichesse": 2,
+      "description": "<p>Substance produite par l'athanor (Voie brève / Escarboucle). Précisez l'élément (Feu, Air, Eau, Lune ou Terre). Utilisable pour toute formule de poudre de cet élément (1 dose en Œuvre au Noir, 2 en Œuvre au Blanc).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Terres Rares (Poudre d'orichalque consumé)",
+    "type": "equipement",
+    "img": "icons/commodities/materials/powder-grey.webp",
+    "system": {
+      "categorie": "substance",
+      "quantite": 1,
+      "potRichesse": 16,
+      "description": "<p>Fine poudre gris-argenté irisée laissée lorsqu'un Nephilim perd du Ka face à l'orichalque. Recherchée par les sociétés secrètes (en particulier en Amérique du Nord sous le nom de <em>Litharges</em>) pour fabriquer des élixirs et homoncules.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Stase de Nephilim",
+    "type": "equipement",
+    "img": "icons/commodities/treasure/statuette-jade-dragon.webp",
+    "system": {
+      "categorie": "artefact",
+      "quantite": 1,
+      "potRichesse": 20,
+      "description": "<p>Réceptacle matériel contenant la réserve de <strong>100 points de Ka-éléments</strong> du Nephilim. Sert de soutien aux rituels de Magie et de Kabbale, se recharge en Plexus (1 pt/h) ou Nexus (5 pts/h). Si la stase est dérobée ou déplacée, le Nephilim en est instinctivement averti.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Réserve de Ka (Artefact des Mystères)",
+    "type": "equipement",
+    "img": "icons/containers/chest/chest-simple-box-gold.webp",
+    "system": {
+      "categorie": "artefact",
+      "quantite": 1,
+      "potRichesse": 15,
+      "description": "<p>Boîte ou réceptacle contenant des points de Ka-élément (ex. 5 pts) utilisé par les initiés humains pour activer un artefact passif (jet sous Ka de la réserve × 3, coûte 1 pt par activation).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Clés de Mercure de Pharphar",
+    "type": "equipement",
+    "img": "icons/sundries/misc/key-ornate-silver.webp",
+    "system": {
+      "categorie": "artefact",
+      "quantite": 1,
+      "potRichesse": 18,
+      "description": "<p><strong>Talisman de Kabbale (Sohar — POT 10).</strong> Clés de métal presque liquide permettant de desceller une porte gardée par des <em>Ashim, Portes d'Adamante</em> en battant simplement leur Contrat.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Flûte Stridente de Celui qui Libère les Anciens",
+    "type": "equipement",
+    "img": "icons/tools/instruments/flute-simple-wood.webp",
+    "system": {
+      "categorie": "artefact",
+      "quantite": 1,
+      "potRichesse": 19,
+      "description": "<p><strong>Talisman de Kabbale (Aresh — POT 16).</strong> Permet de briser un <em>Arbre de Cristal Vivant</em> et de produire un son paralysant toute personne dans un rayon de 10 m échouant un jet de <strong>Ka × 2</strong> pendant <strong>1d6 Passes</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "De Occulta (Focus — Basse Magie)",
+    "type": "equipement",
+    "img": "icons/sundries/books/book-embossed-clasp-red.webp",
+    "system": {
+      "categorie": "focus",
+      "quantite": 1,
+      "potRichesse": 17,
+      "description": "<p><strong>Auteur :</strong> Augustin Tristeneph (1524) | <strong>Langue :</strong> Latin | <strong>POT Rareté :</strong> 17 | <strong>POT Lisibilité :</strong> 12.</p><p>Contient : <em>Puissance Furieuse, Furie des Flammes, Vigueur Héroïque, Adresse du Juste, Toucher Purificateur</em>.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Fleurs du Mal (Focus — Basse Magie)",
+    "type": "equipement",
+    "img": "icons/sundries/books/book-worn-brown.webp",
+    "system": {
+      "categorie": "focus",
+      "quantite": 1,
+      "potRichesse": 6,
+      "description": "<p><strong>Auteur :</strong> Charles Baudelaire (1857) | <strong>Langue :</strong> Français | <strong>POT Rareté :</strong> 6 (16 pour l'originale de 1857) | <strong>POT Lisibilité :</strong> 8.</p><p>Contient : <em>Spleen, Mange-Mémoire, Guide des Brises, Chariot des Vents, Yeux de Braise</em>.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Corpus Hermeticum (Focus — Haute Magie)",
+    "type": "equipement",
+    "img": "icons/sundries/scrolls/scroll-bound-gold-tan.webp",
+    "system": {
+      "categorie": "focus",
+      "quantite": 1,
+      "potRichesse": 15,
+      "description": "<p><strong>Auteur :</strong> Hermès Trismégiste (-1500 av. J.-C.) | <strong>Langue :</strong> Énochéen | <strong>POT Rareté :</strong> 20 (stèles) / 15 (copies) | <strong>Bonus :</strong> +10 % Haute Magie, +30 % Tradition Magie.</p><p>Contient : <em>Danse la Pluie, Déplacement Chthonien, Tromperie Infâme, Libération de la Grêle, Pureté du Pentacle, Peau de Caméléon</em>.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Abdita Divinae Cabalae Mysteria (Focus — Sceaux)",
+    "type": "equipement",
+    "img": "icons/sundries/books/book-symbol-pentagram-brown.webp",
+    "system": {
+      "categorie": "focus",
+      "quantite": 1,
+      "potRichesse": 8,
+      "description": "<p><strong>Auteur :</strong> Anonyme (XVe s.) | <strong>Langue :</strong> Latin | <strong>POT Rareté :</strong> 8 | <strong>POT Lisibilité :</strong> 6 | <strong>Bonus :</strong> +10 % Kabbale, +10 % Religion catholique.</p><p>Manuel de base des Sceaux d'Aresh (<em>Rumeur Soupirante, Spectres aux 700 Bouches, Cavaliers de la Rivière des Rêves, Procureurs, Clairons d'Orichalque, Lampes Vivantes...</em>).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "De Verbo Mirifico (Focus — Sceaux)",
+    "type": "equipement",
+    "img": "icons/sundries/books/book-embossed-gold-purple.webp",
+    "system": {
+      "categorie": "focus",
+      "quantite": 1,
+      "potRichesse": 16,
+      "description": "<p><strong>Auteur :</strong> Johann Reuchlin (XVe s.) | <strong>Langue :</strong> Latin & Hébreu | <strong>POT Rareté :</strong> 16 | <strong>POT Lisibilité :</strong> 8 | <strong>Bonus :</strong> +10 % Hébreu, +10 % Latin, +15 % Kabbale chrétienne.</p><p>Focus majeur de Zakaï : contient les <strong>5 Armures d'Avallon</strong>, <em>Fleurs de Jade, Flammes Bleues, Sages aux Manteaux d'Ombres, Esprits Industrieux</em>.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Zohar (Focus suprême — Kabbale)",
+    "type": "equipement",
+    "img": "icons/sundries/books/book-tooled-gold-purple.webp",
+    "system": {
+      "categorie": "grimoire",
+      "quantite": 1,
+      "potRichesse": 20,
+      "description": "<p><strong>Auteur :</strong> Siméon bar Yokkaï | <strong>Langue :</strong> Hébreu | <strong>POT Rareté :</strong> 20.</p><p>Pilier fondateur de la Kabbale révélant les noms divins qui gouvernent les Sephiroth : <em>Adonaï, Shaddaï, Elohim Sabaoth, Tetragrammaton Sabaoth, les 5 Pentarques de Tipheret, Elohim Gibor, El, IEVE et Le Gardien du Sublime Jardin</em>.</p><p><em>Source : Livre de base 2E & La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "De Alchemia (Focus — Œuvre au Noir)",
+    "type": "equipement",
+    "img": "icons/sundries/books/book-leather-clasp-green.webp",
+    "system": {
+      "categorie": "focus",
+      "quantite": 1,
+      "potRichesse": 13,
+      "description": "<p><strong>Auteur :</strong> Albert le Grand (1245) | <strong>Langue :</strong> Latin & Allemand | <strong>POT Rareté :</strong> 18 (manuscrit) / 13 (1282) | <strong>POT Lisibilité :</strong> 6 | <strong>Bonus :</strong> +20 % Botanique/Géologie.</p><p>Contient : <em>Dissolvant de Terre, Voile Noire du Navire de Thésée, Désintégration de l'Huile, Calcination Miroitante, Refroidissement des Neiges Éternelles</em>.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Demeures Philosophales (Focus — Œuvre au Blanc)",
+    "type": "equipement",
+    "img": "icons/sundries/books/book-worn-blue.webp",
+    "system": {
+      "categorie": "focus",
+      "quantite": 1,
+      "potRichesse": 6,
+      "description": "<p><strong>Auteur :</strong> Fulcanelli (1930) | <strong>Langue :</strong> Français | <strong>POT Rareté :</strong> 6 | <strong>POT Lisibilité :</strong> 12 | <strong>Bonus :</strong> +10 % Architecture ésotérique.</p><p>Contient des formules d'Ambres majeures : <em>Répansion de la Pierre Moussue, Trame Arachnéenne, Passerelles Élémentaires, Perle Linguale, Sel du Soufre Estrange, Résurrection du Souverain</em>.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Table d'Émeraude — Fragment (Focus — Grand Œuvre)",
+    "type": "equipement",
+    "img": "icons/commodities/gems/gem-rough-square-green.webp",
+    "system": {
+      "categorie": "grimoire",
+      "quantite": 1,
+      "potRichesse": 20,
+      "description": "<p><strong>Auteur :</strong> Hermès Trismégiste | <strong>Langue :</strong> Latin | <strong>POT Rareté :</strong> 20 | <strong>POT Lisibilité :</strong> 15.</p><p>Fragment de la dalle d'émeraude fondatrice de l'Alchimie liée à Esmeralda (Cinabre). Contient <em>Liquéfaction Métabolique</em> et <em>Céleste Emblème des Septièmes Cieux</em>.</p><p><em>Source : Livre de base 2E & L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Refuge occulte",
+    "type": "equipement",
+    "img": "icons/environment/settlement/house-stone.webp",
+    "system": {
+      "categorie": "refuge",
+      "quantite": 1,
+      "potRichesse": 10,
+      "description": "<p>Cache secrète ou appartement sécurisé destiné à abriter stases, focus, artefacts et ouvrages occultes à l'abri des sociétés secrètes (coûte 1 point de Sapience à la création et par incarnation pour le retrouver).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Herméthèque privée",
+    "type": "equipement",
+    "img": "icons/sundries/books/book-stack.webp",
+    "system": {
+      "categorie": "refuge",
+      "quantite": 1,
+      "potRichesse": 14,
+      "description": "<p>Bibliothèque occulte secrète (POT de Richesse d'Information : 12 à 16 selon l'ancienneté) abritant grimoires, archives historiques et focus.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Laboratoire alchimique complet",
+    "type": "equipement",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "categorie": "refuge",
+      "quantite": 1,
+      "potRichesse": 14,
+      "description": "<p>Atelier discret abritant l'athanor, l'alambic et le creuset unis par le lien alchimique, ainsi que les réserves de réactifs et de fioles.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  }
+]

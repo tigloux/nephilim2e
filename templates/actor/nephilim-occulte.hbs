@@ -1,0 +1,235 @@
+<section class="tab {{tab.cssClass}}" data-group="sheet" data-tab="occulte">
+  {{#if activerConjonctions}}
+    <div class="neph-card astro-banner">
+      <div class="astro-banner-title">
+        <i class="fa-solid fa-moon"></i>
+        <span>Conjonctions du jour : <strong>{{jourPlanetaireLabel}}</strong></span>
+      </div>
+      <div class="astro-banner-pills">
+        {{#each pentacleElements as |el|}}
+          <span class="astro-pill {{#if (gt el.modAstro 0)}}pos{{else if (lt el.modAstro 0)}}neg{{/if}}">
+            {{el.label}} {{el.modAstroText}}
+          </span>
+        {{/each}}
+      </div>
+    </div>
+  {{/if}}
+
+  <div class="occult-circles-grid">
+    <div class="neph-card">
+      <h3>Magie</h3>
+      <div class="circle-row">
+        <button type="button" data-action="rollScience" data-science="magie" data-cercle="basse" data-label="Basse Magie">Basse Magie</button>
+        <input type="number" name="system.sciencesOccultes.magie.basse" value="{{system.sciencesOccultes.magie.basse}}" min="0" />
+      </div>
+      <div class="circle-row">
+        <button type="button" data-action="rollScience" data-science="magie" data-cercle="haute" data-label="Haute Magie">Haute Magie</button>
+        <input type="number" name="system.sciencesOccultes.magie.haute" value="{{system.sciencesOccultes.magie.haute}}" min="0" />
+      </div>
+      <div class="circle-row">
+        <button type="button" data-action="rollScience" data-science="magie" data-cercle="grandSecret" data-label="Grand Secret">Grand Secret</button>
+        <input type="number" name="system.sciencesOccultes.magie.grandSecret" value="{{system.sciencesOccultes.magie.grandSecret}}" min="0" />
+      </div>
+    </div>
+
+    <div class="neph-card">
+      <h3>Kabbale</h3>
+      <div class="circle-row">
+        <button type="button" data-action="rollScience" data-science="kabbale" data-cercle="premier" data-label="Kabbale — Sceaux (1er Cercle)">Sceaux (1er)</button>
+        <input type="number" name="system.sciencesOccultes.kabbale.premier" value="{{system.sciencesOccultes.kabbale.premier}}" min="0" />
+      </div>
+      <div class="circle-row">
+        <button type="button" data-action="rollScience" data-science="kabbale" data-cercle="deuxieme" data-label="Kabbale — Pentacles (2e Cercle)">Pentacles (2e)</button>
+        <input type="number" name="system.sciencesOccultes.kabbale.deuxieme" value="{{system.sciencesOccultes.kabbale.deuxieme}}" min="0" />
+      </div>
+      <div class="circle-row">
+        <button type="button" data-action="rollScience" data-science="kabbale" data-cercle="troisieme" data-label="Kabbale — Clés (3e Cercle)">Clés (3e)</button>
+        <input type="number" name="system.sciencesOccultes.kabbale.troisieme" value="{{system.sciencesOccultes.kabbale.troisieme}}" min="0" />
+      </div>
+    </div>
+
+    <div class="neph-card">
+      <h3>Alchimie</h3>
+      <div class="circle-row">
+        <button type="button" data-action="rollScience" data-science="alchimie" data-cercle="oeuvreNoir" data-label="Œuvre au Noir">Œuvre au Noir</button>
+        <input type="number" name="system.sciencesOccultes.alchimie.oeuvreNoir" value="{{system.sciencesOccultes.alchimie.oeuvreNoir}}" min="0" />
+      </div>
+      <div class="circle-row">
+        <button type="button" data-action="rollScience" data-science="alchimie" data-cercle="oeuvreBlanc" data-label="Œuvre au Blanc">Œuvre au Blanc</button>
+        <input type="number" name="system.sciencesOccultes.alchimie.oeuvreBlanc" value="{{system.sciencesOccultes.alchimie.oeuvreBlanc}}" min="0" />
+      </div>
+      <div class="circle-row">
+        <button type="button" data-action="rollScience" data-science="alchimie" data-cercle="oeuvreRouge" data-label="Œuvre au Rouge">Œuvre au Rouge</button>
+        <input type="number" name="system.sciencesOccultes.alchimie.oeuvreRouge" value="{{system.sciencesOccultes.alchimie.oeuvreRouge}}" min="0" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Sortilèges (Magie) classés par cercle -->
+  <div class="neph-card">
+    <header class="card-title-row">
+      <h3>Sortilèges (Magie)</h3>
+      <button type="button" class="icon-btn" data-action="createItem" data-type="sortilege"><i class="fa-solid fa-plus"></i> Ajouter</button>
+    </header>
+    {{#if occulteParCercle.magie.length}}
+      {{#each occulteParCercle.magie as |cercleGroup|}}
+        <div class="occult-circle-group">
+          <h4 class="occult-circle-heading">
+            {{cercleGroup.label}} <span class="circle-count">({{cercleGroup.items.length}})</span>
+          </h4>
+          <ul class="item-list">
+            {{#each cercleGroup.items as |item|}}
+              <li class="item-row {{#if item.isExpanded}}is-expanded{{/if}}">
+                <div class="item-row-header">
+                  <div class="item-main-info">
+                    <button type="button" class="occult-cast-btn" data-action="castSortilege" data-item-id="{{item.id}}" title="Lancer {{item.name}}">
+                      <i class="fa-solid fa-wand-sparkles"></i> {{item.name}}
+                    </button>
+                    <span class="item-meta">{{item.elementLabel}} | Seuil {{item.system.seuil}}%</span>
+                  </div>
+                  <div class="item-controls">
+                    <button type="button" class="icon-btn item-expand-btn {{#if item.isExpanded}}is-active{{/if}}"
+                            data-action="toggleItemDescription" data-item-id="{{item.id}}" data-part="occulte"
+                            title="{{#if item.isExpanded}}Replier la description{{else}}Déplier la description{{/if}}">
+                      <i class="fa-solid {{#if item.isExpanded}}fa-chevron-up{{else}}fa-chevron-down{{/if}}"></i>
+                    </button>
+                    <button type="button" class="icon-btn" data-action="editItem" data-item-id="{{item.id}}" title="Éditer"><i class="fa-solid fa-pen"></i></button>
+                    <button type="button" class="icon-btn danger" data-action="deleteItem" data-item-id="{{item.id}}" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+                  </div>
+                </div>
+                {{#if item.isExpanded}}
+                  <div class="item-description-drawer">
+                    <div class="item-drawer-specs">
+                      {{#if item.system.voie}}<span><strong>Voie :</strong> {{item.system.voie}}</span>{{/if}}
+                      {{#if item.system.portee}}<span><strong>Portée :</strong> {{item.system.portee}}</span>{{/if}}
+                      {{#if item.system.duree}}<span><strong>Durée :</strong> {{item.system.duree}}</span>{{/if}}
+                    </div>
+                    <div class="item-drawer-body">
+                      {{#if item.enrichedDescription}}{{{item.enrichedDescription}}}{{else}}<p class="empty-list-hint">Aucune description.</p>{{/if}}
+                    </div>
+                  </div>
+                {{/if}}
+              </li>
+            {{/each}}
+          </ul>
+        </div>
+      {{/each}}
+    {{else}}
+      <p class="empty-list-hint">Aucun sortilège enregistré.</p>
+    {{/if}}
+  </div>
+
+  <!-- Invocations (Kabbale) classées par cercle -->
+  <div class="neph-card">
+    <header class="card-title-row">
+      <h3>Invocations (Kabbale)</h3>
+      <button type="button" class="icon-btn" data-action="createItem" data-type="invocation"><i class="fa-solid fa-plus"></i> Ajouter</button>
+    </header>
+    {{#if occulteParCercle.kabbale.length}}
+      {{#each occulteParCercle.kabbale as |cercleGroup|}}
+        <div class="occult-circle-group">
+          <h4 class="occult-circle-heading">
+            {{cercleGroup.label}} <span class="circle-count">({{cercleGroup.items.length}})</span>
+          </h4>
+          <ul class="item-list">
+            {{#each cercleGroup.items as |item|}}
+              <li class="item-row {{#if item.isExpanded}}is-expanded{{/if}}">
+                <div class="item-row-header">
+                  <div class="item-main-info">
+                    <button type="button" class="occult-cast-btn" data-action="castInvocation" data-item-id="{{item.id}}" title="Invoquer {{item.name}}">
+                      <i class="fa-solid fa-circle-nodes"></i> {{item.name}}
+                    </button>
+                    <span class="item-meta">{{item.mondeLabel}}{{#if item.system.sephirah}} ({{item.system.sephirah}}){{/if}} | {{item.elementLabel}} | Contrat {{item.system.contrat}} | Seuil {{item.system.seuil}}%</span>
+                  </div>
+                  <div class="item-controls">
+                    <button type="button" class="icon-btn item-expand-btn {{#if item.isExpanded}}is-active{{/if}}"
+                            data-action="toggleItemDescription" data-item-id="{{item.id}}" data-part="occulte"
+                            title="{{#if item.isExpanded}}Replier la description{{else}}Déplier la description{{/if}}">
+                      <i class="fa-solid {{#if item.isExpanded}}fa-chevron-up{{else}}fa-chevron-down{{/if}}"></i>
+                    </button>
+                    <button type="button" class="icon-btn" data-action="editItem" data-item-id="{{item.id}}" title="Éditer"><i class="fa-solid fa-pen"></i></button>
+                    <button type="button" class="icon-btn danger" data-action="deleteItem" data-item-id="{{item.id}}" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+                  </div>
+                </div>
+                {{#if item.isExpanded}}
+                  <div class="item-description-drawer">
+                    <div class="item-drawer-specs">
+                      {{#if item.system.rupture}}<span><strong>Rupture :</strong> {{item.system.rupture}}</span>{{/if}}
+                      {{#if item.system.portee}}<span><strong>Portée :</strong> {{item.system.portee}}</span>{{/if}}
+                      {{#if item.system.duree}}<span><strong>Durée :</strong> {{item.system.duree}}</span>{{/if}}
+                    </div>
+                    <div class="item-drawer-body">
+                      {{#if item.enrichedDescription}}{{{item.enrichedDescription}}}{{else}}<p class="empty-list-hint">Aucune description.</p>{{/if}}
+                    </div>
+                  </div>
+                {{/if}}
+              </li>
+            {{/each}}
+          </ul>
+        </div>
+      {{/each}}
+    {{else}}
+      <p class="empty-list-hint">Aucune invocation enregistrée.</p>
+    {{/if}}
+  </div>
+
+  <!-- Formules (Alchimie) classées par cercle -->
+  <div class="neph-card">
+    <header class="card-title-row">
+      <h3>Formules (Alchimie)</h3>
+      <div class="item-controls">
+        <button type="button" class="icon-btn" data-action="resetAlchimieJour" title="Réinitialiser les multiplicateurs journaliers de toutes les formules (nouveau jour après minuit)">
+          <i class="fa-solid fa-sun"></i> Nouveau jour
+        </button>
+        <button type="button" class="icon-btn" data-action="createItem" data-type="formule"><i class="fa-solid fa-plus"></i> Ajouter</button>
+      </div>
+    </header>
+    {{#if occulteParCercle.alchimie.length}}
+      {{#each occulteParCercle.alchimie as |cercleGroup|}}
+        <div class="occult-circle-group">
+          <h4 class="occult-circle-heading">
+            {{cercleGroup.label}} <span class="circle-count">({{cercleGroup.items.length}})</span>
+          </h4>
+          <ul class="item-list">
+            {{#each cercleGroup.items as |item|}}
+              <li class="item-row {{#if item.isExpanded}}is-expanded{{/if}}">
+                <div class="item-row-header">
+                  <div class="item-main-info">
+                    <button type="button" class="occult-cast-btn" data-action="castFormule" data-item-id="{{item.id}}" title="Transmuter {{item.name}}">
+                      <i class="fa-solid fa-flask"></i> {{item.name}}
+                    </button>
+                    <span class="item-meta">{{item.system.substance}} | Doses : {{item.system.dosesDisponibles}} | Mult. jour : <strong>×{{item.system.multiplicateurJour}}</strong> | Seuil {{item.system.seuil}}%</span>
+                  </div>
+                  <div class="item-controls">
+                    <button type="button" class="icon-btn item-expand-btn {{#if item.isExpanded}}is-active{{/if}}"
+                            data-action="toggleItemDescription" data-item-id="{{item.id}}" data-part="occulte"
+                            title="{{#if item.isExpanded}}Replier la description{{else}}Déplier la description{{/if}}">
+                      <i class="fa-solid {{#if item.isExpanded}}fa-chevron-up{{else}}fa-chevron-down{{/if}}"></i>
+                    </button>
+                    <button type="button" class="icon-btn" data-action="editItem" data-item-id="{{item.id}}" title="Éditer"><i class="fa-solid fa-pen"></i></button>
+                    <button type="button" class="icon-btn danger" data-action="deleteItem" data-item-id="{{item.id}}" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+                  </div>
+                </div>
+                {{#if item.isExpanded}}
+                  <div class="item-description-drawer">
+                    <div class="item-drawer-specs">
+                      {{#if item.system.support}}<span><strong>Support :</strong> {{item.system.support}}</span>{{/if}}
+                      {{#if item.system.cibles}}<span><strong>Cibles :</strong> {{item.system.cibles}}</span>{{/if}}
+                      {{#if item.system.portee}}<span><strong>Portée :</strong> {{item.system.portee}}</span>{{/if}}
+                      {{#if item.system.duree}}<span><strong>Durée :</strong> {{item.system.duree}}</span>{{/if}}
+                    </div>
+                    <div class="item-drawer-body">
+                      {{#if item.enrichedDescription}}{{{item.enrichedDescription}}}{{else}}<p class="empty-list-hint">Aucune description.</p>{{/if}}
+                    </div>
+                  </div>
+                {{/if}}
+              </li>
+            {{/each}}
+          </ul>
+        </div>
+      {{/each}}
+    {{else}}
+      <p class="empty-list-hint">Aucune formule enregistrée.</p>
+    {{/if}}
+  </div>
+</section>

@@ -1,0 +1,2720 @@
+/* =========================================================
+ * Nephilim 2E — Feuille de styles moderne (Foundry V14)
+ * ========================================================= */
+
+:root {
+ --neph-feu: #c84b31;
+ --neph-air: #5b9bd5;
+ --neph-eau: #2e8b8b;
+ --neph-lune: #8e7cc3;
+ --neph-terre: #6aa84f;
+ --neph-gold: #c9a24b;
+ --neph-border: rgba(201, 162, 75, 0.35);
+ --neph-surface: rgba(128, 128, 128, 0.08);
+ --neph-surface-strong: rgba(20, 22, 28, 0.88);
+}
+
+/* Fenêtre ApplicationV2 & défilement interne propre */
+.nephilim2e.sheet.application {
+ max-height: 92vh;
+}
+
+.nephilim2e.sheet.application .window-content {
+ padding: 0.75rem;
+ display: flex;
+ flex-direction: column;
+ gap: 0.65rem;
+ min-height: 0;
+ overflow: hidden;
+}
+
+.nephilim2e.sheet.application .neph-sheet-header,
+.nephilim2e.sheet.application nav.tabs,
+.nephilim2e.sheet.application nav.sheet-tabs {
+ flex: 0 0 auto;
+}
+
+.nephilim2e.sheet.application section.tab.active,
+.nephilim2e.sheet.application .humain-sheet-body,
+.nephilim2e.sheet.application .creature-sheet-body,
+.nephilim2e.sheet.application .item-sheet-body {
+ display: flex;
+ flex-direction: column;
+ gap: 0.65rem;
+ flex: 1 1 auto;
+ min-height: 0;
+ overflow-y: auto;
+ overflow-x: hidden;
+ padding-right: 0.35rem;
+ scrollbar-gutter: stable;
+}
+
+/* Header */
+.nephilim2e .neph-sheet-header {
+ display: grid;
+ grid-template-columns: 84px 1fr auto;
+ gap: 0.75rem;
+ align-items: center;
+ padding-bottom: 0.5rem;
+ border-bottom: 1px solid var(--neph-border);
+}
+
+.nephilim2e .profile-img {
+ width: 84px;
+ height: 84px;
+ object-fit: cover;
+ border-radius: 8px;
+ border: 1px solid var(--neph-border);
+ cursor: pointer;
+}
+
+.nephilim2e .profile-img.small {
+ width: 52px;
+ height: 52px;
+}
+
+.nephilim2e .char-name {
+ font-size: 1.35rem;
+ font-weight: 700;
+ margin-bottom: 0.35rem;
+ width: 100%;
+}
+
+.nephilim2e .header-meta-grid {
+ display: grid;
+ grid-template-columns: repeat(4, minmax(0, 1fr));
+ gap: 0.4rem;
+}
+
+.nephilim2e .header-meta-grid label,
+.nephilim2e .simulacre-substats label,
+.nephilim2e .two-col-grid label {
+ display: flex;
+ flex-direction: column;
+ gap: 0.15rem;
+ font-size: 0.75rem;
+}
+
+.nephilim2e .header-badges {
+ display: flex;
+ gap: 0.5rem;
+}
+
+.nephilim2e .badge-box {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 0.2rem;
+ padding: 0.4rem 0.6rem;
+ border-radius: 8px;
+ border: 1px solid var(--neph-border);
+ background: var(--neph-surface);
+ min-width: 92px;
+}
+
+.nephilim2e .badge-box input[type="number"] {
+ width: 54px;
+ text-align: center;
+ font-weight: 700;
+ font-size: 1.05rem;
+}
+
+.nephilim2e .inline-num {
+ width: 44px;
+ text-align: center;
+}
+
+/* Cartes génériques */
+.nephilim2e .neph-card {
+ border: 1px solid var(--neph-border);
+ border-radius: 10px;
+ padding: 0.65rem 0.75rem;
+ background: var(--neph-surface);
+ display: flex;
+ flex-direction: column;
+ gap: 0.5rem;
+}
+
+.nephilim2e .neph-card h3 {
+ margin: 0;
+ font-size: 0.95rem;
+ text-transform: uppercase;
+ letter-spacing: 0.04em;
+ color: var(--neph-gold);
+}
+
+.nephilim2e .card-title-row {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ gap: 0.5rem;
+}
+
+/* Onglet Pentacle */
+.nephilim2e .pentacle-layout {
+ display: grid;
+ grid-template-columns: 380px 1fr;
+ gap: 0.75rem;
+ align-items: start;
+}
+
+.nephilim2e .right-column {
+ display: flex;
+ flex-direction: column;
+ gap: 0.65rem;
+}
+
+/* Visuel du Pentacle + 5 nœuds centrés dans les cercles (Feu, Air, Eau, Lune, Terre) */
+.nephilim2e .pentacle-wrapper {
+ position: relative;
+ width: 340px;
+ height: 340px;
+ margin: 0.25rem auto;
+}
+
+.nephilim2e .pentacle-bg {
+ width: 100%;
+ height: 100%;
+ object-fit: contain;
+ display: block;
+ user-select: none;
+ pointer-events: none;
+}
+
+.nephilim2e .pentacle-node {
+ position: absolute;
+ transform: translate(-50%, -50%);
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ gap: 0.1rem;
+ width: 64px;
+ height: 64px;
+ padding: 0.15rem;
+ border-radius: 50%;
+ background: rgba(14, 16, 22, 0.72);
+ border: 2px solid var(--elem-color, var(--neph-gold));
+ box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+ backdrop-filter: blur(2px);
+}
+
+.nephilim2e .pentacle-node.is-dominant {
+ box-shadow: 0 0 14px var(--elem-color, var(--neph-gold));
+}
+
+.nephilim2e .pentacle-node .node-label {
+ background: none;
+ border: none;
+ color: #fff;
+ font-size: 0.62rem;
+ font-weight: 700;
+ text-transform: uppercase;
+ cursor: pointer;
+ padding: 0;
+ line-height: 1;
+}
+
+.nephilim2e .pentacle-node input[type="number"] {
+ width: 36px;
+ height: 21px;
+ text-align: center;
+ font-weight: 700;
+ font-size: 0.9rem;
+ color: #fff;
+ background: rgba(255, 255, 255, 0.12);
+ border: 1px solid rgba(255, 255, 255, 0.28);
+ border-radius: 5px;
+ padding: 0;
+}
+
+.nephilim2e .astro-pill {
+ font-size: 0.6rem;
+ line-height: 1.1;
+ padding: 0 0.25rem;
+ border-radius: 999px;
+ background: rgba(255, 255, 255, 0.14);
+ color: #ddd;
+}
+.nephilim2e .astro-pill.pos { background: rgba(74, 175, 80, 0.4); color: #b9f6ca; }
+.nephilim2e .astro-pill.neg { background: rgba(229, 57, 53, 0.4); color: #ffcdd2; }
+
+/* Coordonnées centrées dans les 5 cercles intérieurs de assets/pentacle.png */
+.nephilim2e .pentacle-node.pos-top { top: 29.5%; left: 36.0%; } /* Feu (haut-gauche) */
+.nephilim2e .pentacle-node.pos-top-right { top: 30.0%; left: 64.5%; } /* Air (haut-droite) */
+.nephilim2e .pentacle-node.pos-bottom-right { top: 58.0%; left: 72.5%; } /* Eau (bas-droite) */
+.nephilim2e .pentacle-node.pos-bottom-left { top: 74.5%; left: 49.0%; } /* Lune (bas) */
+.nephilim2e .pentacle-node.pos-top-left { top: 56.5%; left: 26.5%; } /* Terre (gauche) */
+
+/* Méta-caractéristiques & Sauvegardes */
+.nephilim2e .carac-grid {
+ display: grid;
+ grid-template-columns: repeat(5, minmax(0, 1fr));
+ gap: 0.4rem;
+}
+
+.nephilim2e .carac-box {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 0.2rem;
+ padding: 0.4rem;
+ border-radius: 8px;
+ border: 1px solid var(--neph-border);
+ background: rgba(0, 0, 0, 0.12);
+}
+
+.nephilim2e .carac-total {
+ font-size: 1.35rem;
+ font-weight: 800;
+}
+
+.nephilim2e .carac-detail {
+ display: flex;
+ align-items: center;
+ gap: 0.25rem;
+ font-size: 0.78rem;
+}
+
+.nephilim2e .carac-detail input {
+ width: 38px;
+ text-align: center;
+}
+
+.nephilim2e .bonus-ka {
+ color: var(--neph-gold);
+ font-weight: 700;
+}
+
+.nephilim2e .simulacre-substats {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(85px, 1fr));
+ gap: 0.4rem;
+}
+
+/* Ressources Cthulhu Hack */
+.nephilim2e .ressources-grid {
+ display: grid;
+ grid-template-columns: repeat(4, minmax(0, 1fr));
+ gap: 0.4rem;
+}
+
+.nephilim2e .ressource-card {
+ display: flex;
+ flex-direction: column;
+ gap: 0.3rem;
+ padding: 0.45rem;
+ border-radius: 8px;
+ border: 1px solid var(--neph-border);
+}
+
+.nephilim2e .res-roll-btn,
+.nephilim2e .carac-roll-btn,
+.nephilim2e .mini-roll-btn {
+ cursor: pointer;
+ font-weight: 600;
+}
+
+/* Santé & Métamorphoses */
+.nephilim2e .sante-row {
+ display: flex;
+ flex-wrap: wrap;
+ align-items: center;
+ gap: 0.65rem;
+}
+
+.nephilim2e .meta-list {
+ display: flex;
+ flex-direction: column;
+ gap: 0.3rem;
+}
+
+.nephilim2e .meta-row {
+ display: grid;
+ grid-template-columns: 56px 1fr 48px;
+ gap: 0.4rem;
+ align-items: center;
+ font-size: 0.82rem;
+}
+
+/* Tableaux & Compétences */
+.nephilim2e .neph-compact-table,
+.nephilim2e .skills-table {
+ width: 100%;
+ border-collapse: collapse;
+ font-size: 0.82rem;
+}
+
+.nephilim2e .neph-compact-table th,
+.nephilim2e .neph-compact-table td,
+.nephilim2e .skills-table th,
+.nephilim2e .skills-table td {
+ padding: 0.2rem 0.3rem;
+ border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nephilim2e .neph-compact-table input[type="number"],
+.nephilim2e .skills-table input[type="number"] {
+ width: 44px;
+ text-align: center;
+}
+
+.nephilim2e .elem-dot {
+ display: inline-block;
+ width: 8px;
+ height: 8px;
+ border-radius: 50%;
+ margin-right: 0.25rem;
+}
+
+.nephilim2e .skills-masonry {
+ display: grid;
+ grid-template-columns: repeat(2, minmax(0, 1fr));
+ gap: 0.65rem;
+ align-items: start;
+}
+
+.nephilim2e .skill-group-header {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+
+.nephilim2e .skill-roll-link {
+ background: none;
+ border: none;
+ padding: 0;
+ text-align: left;
+ cursor: pointer;
+ color: inherit;
+ font-weight: 500;
+}
+
+.nephilim2e .skill-roll-link:hover {
+ color: var(--neph-gold);
+ text-decoration: underline;
+}
+
+.nephilim2e .skill-val-cell {
+ white-space: nowrap;
+}
+
+.nephilim2e .total-hint,
+.nephilim2e .sim-roll-btn {
+ font-size: 0.72rem;
+ opacity: 0.8;
+ margin-left: 0.15rem;
+}
+
+.nephilim2e .sim-roll-btn {
+ padding: 0.1rem 0.3rem;
+ cursor: pointer;
+}
+
+.nephilim2e .spec-name-wrap {
+ display: flex;
+ align-items: center;
+ gap: 0.25rem;
+}
+
+/* Sciences occultes & listes d'items */
+.nephilim2e .occult-circles-grid {
+ display: grid;
+ grid-template-columns: repeat(3, minmax(0, 1fr));
+ gap: 0.65rem;
+ margin-bottom: 0.65rem;
+}
+
+.nephilim2e .circle-row {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ gap: 0.4rem;
+}
+
+.nephilim2e .circle-row input {
+ width: 56px;
+ text-align: center;
+}
+
+.nephilim2e .two-col-grid {
+ display: grid;
+ grid-template-columns: repeat(2, minmax(0, 1fr));
+ gap: 0.65rem;
+}
+
+.nephilim2e .item-list {
+ list-style: none;
+ margin: 0;
+ padding: 0;
+ display: flex;
+ flex-direction: column;
+ gap: 0.3rem;
+}
+
+.nephilim2e .item-row {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 0.5rem;
+ padding: 0.25rem 0.4rem;
+ border-radius: 6px;
+ background: rgba(0, 0, 0, 0.1);
+}
+
+.nephilim2e .item-name { font-weight: 600; }
+.nephilim2e .item-meta { font-size: 0.78rem; opacity: 0.8; }
+
+.nephilim2e .item-controls {
+ display: flex;
+ gap: 0.25rem;
+}
+
+.nephilim2e .icon-btn {
+ cursor: pointer;
+ padding: 0.2rem 0.4rem;
+}
+
+/* Cartes de Chat */
+.nephilim2e.chat-card {
+ display: flex;
+ flex-direction: column;
+ gap: 0.4rem;
+}
+
+.nephilim2e.chat-card .card-header {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ border-bottom: 1px solid var(--neph-border);
+ padding-bottom: 0.25rem;
+}
+
+.nephilim2e.chat-card .card-header h3 {
+ margin: 0;
+ font-size: 0.95rem;
+}
+
+.nephilim2e.chat-card .card-result {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ padding: 0.4rem 0.6rem;
+ border-radius: 6px;
+ font-weight: 700;
+}
+
+.nephilim2e.chat-card .card-result.success { background: rgba(74, 175, 80, 0.2); }
+.nephilim2e.chat-card .card-result.crit-success { background: rgba(74, 175, 80, 0.4); border: 1px solid #4caf50; }
+.nephilim2e.chat-card .card-result.failure { background: rgba(229, 57, 53, 0.2); }
+.nephilim2e.chat-card .card-result.crit-failure { background: rgba(229, 57, 53, 0.4); border: 1px solid #e53935; }
+
+.nephilim2e.chat-card .roll-total { font-size: 1.25rem; }
+
+/* Phase 3 : Barre d'outils rapide, config Pentacle, boutons Caracs & Dialogues */
+.nephilim2e .header-name-row {
+ display: flex;
+ align-items: center;
+ gap: 0.5rem;
+ margin-bottom: 0.35rem;
+}
+
+.nephilim2e .header-name-row .char-name {
+ margin-bottom: 0;
+ flex: 1 1 auto;
+}
+
+.nephilim2e .header-quick-tools {
+ display: flex;
+ gap: 0.35rem;
+ flex: 0 0 auto;
+}
+
+.nephilim2e .quick-tool-btn {
+ cursor: pointer;
+ font-size: 0.78rem;
+ font-weight: 600;
+ padding: 0.25rem 0.55rem;
+ border-radius: 6px;
+ border: 1px solid var(--neph-border);
+ white-space: nowrap;
+}
+
+.nephilim2e .pentacle-config-grid {
+ display: grid;
+ grid-template-columns: repeat(3, minmax(0, 1fr));
+ gap: 0.35rem;
+}
+
+.nephilim2e .pentacle-config-grid label {
+ display: flex;
+ flex-direction: column;
+ gap: 0.15rem;
+ font-size: 0.72rem;
+}
+
+.nephilim2e .pentacle-node input[type="number"].is-auto {
+ opacity: 0.92;
+ cursor: default;
+}
+
+.nephilim2e .rang-hint {
+ opacity: 0.7;
+ font-size: 0.72rem;
+}
+
+.nephilim2e .carac-total-btn {
+ background: none;
+ border: none;
+ color: inherit;
+ font-size: 1.35rem;
+ font-weight: 800;
+ cursor: pointer;
+ padding: 0.05rem 0.35rem;
+ border-radius: 6px;
+ line-height: 1.1;
+}
+
+.nephilim2e .carac-total-btn:hover {
+ color: var(--neph-gold);
+ background: rgba(201, 162, 75, 0.14);
+}
+
+.nephilim2e .substat-roll-link {
+ background: none;
+ border: none;
+ padding: 0;
+ text-align: left;
+ color: inherit;
+ font-size: 0.75rem;
+ font-weight: 600;
+ cursor: pointer;
+}
+
+.nephilim2e .substat-roll-link:hover {
+ color: var(--neph-gold);
+ text-decoration: underline;
+}
+
+/* Dialogues Phase 3 (Table Universelle, Caractéristiques, Potentiels) */
+.neph-dialog-form {
+ display: flex;
+ flex-direction: column;
+ gap: 0.55rem;
+ margin-bottom: 0.5rem;
+}
+
+.neph-dialog-row {
+ display: grid;
+ grid-template-columns: 150px 1fr;
+ align-items: center;
+ gap: 0.5rem;
+}
+
+.neph-tu-grid {
+ display: grid;
+ grid-template-columns: 1fr auto 1fr;
+ align-items: center;
+ gap: 0.6rem;
+}
+
+.neph-tu-col {
+ display: flex;
+ flex-direction: column;
+ gap: 0.25rem;
+}
+
+.neph-tu-vs {
+ font-weight: 800;
+ color: var(--neph-gold);
+ font-size: 1rem;
+}
+
+.neph-tu-preview {
+ text-align: center;
+ padding: 0.45rem;
+ border-radius: 8px;
+ border: 1px solid var(--neph-border);
+ background: rgba(201, 162, 75, 0.12);
+ font-size: 0.95rem;
+}
+
+.nephilim2e.chat-card .roll-outcome-wrap {
+ display: flex;
+ flex-direction: column;
+ align-items: flex-end;
+ gap: 0.1rem;
+}
+
+.nephilim2e.chat-card .roll-margin {
+ font-size: 0.72rem;
+ font-weight: 500;
+ opacity: 0.85;
+}
+
+.nephilim2e.chat-card .card-detail {
+ margin: 0;
+ font-size: 0.78rem;
+ opacity: 0.82;
+}
+
+.nephilim2e.chat-card .card-actions {
+ margin-top: 0.15rem;
+}
+
+.nephilim2e.chat-card .neph-chat-btn {
+ width: 100%;
+ cursor: pointer;
+ font-weight: 600;
+}
+
+/* Onglet Compétences : Barre d'outils, Favoris, Repliage & Alignement Nep/Sim */
+.nephilim2e .skills-toolbar {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ flex-wrap: wrap;
+ gap: 0.5rem;
+ padding: 0.4rem 0.6rem;
+ border-radius: 8px;
+ border: 1px solid var(--neph-border);
+ background: var(--neph-surface);
+}
+
+.nephilim2e .toolbar-group-controls {
+ display: flex;
+ gap: 0.35rem;
+}
+
+.nephilim2e .toolbar-btn {
+ display: inline-flex;
+ align-items: center;
+ gap: 0.35rem;
+ padding: 0.25rem 0.6rem;
+ border-radius: 6px;
+ border: 1px solid var(--neph-border);
+ font-size: 0.8rem;
+ font-weight: 600;
+ cursor: pointer;
+}
+
+.nephilim2e .fav-toggle-btn.is-active {
+ background: rgba(201, 162, 75, 0.28);
+ border-color: var(--neph-gold);
+ color: var(--neph-gold);
+}
+
+.nephilim2e .empty-favorites-card {
+ text-align: center;
+ padding: 1.25rem;
+ opacity: 0.85;
+}
+
+.nephilim2e .skill-group-toggle {
+ display: flex;
+ align-items: center;
+ gap: 0.45rem;
+ background: none;
+ border: none;
+ padding: 0;
+ color: inherit;
+ cursor: pointer;
+ text-align: left;
+ flex: 1 1 auto;
+}
+
+.nephilim2e .skill-group-toggle i {
+ width: 14px;
+ text-align: center;
+ color: var(--neph-gold);
+}
+
+.nephilim2e .group-title-block {
+ display: flex;
+ align-items: baseline;
+ gap: 0.5rem;
+ flex-wrap: wrap;
+}
+
+.nephilim2e .skill-group-card.is-collapsed {
+ padding-bottom: 0.55rem;
+}
+
+.nephilim2e .skills-table .fav-col,
+.nephilim2e .skills-table .fav-cell {
+ width: 24px;
+ text-align: center;
+ padding-left: 0.1rem;
+ padding-right: 0.1rem;
+}
+
+.nephilim2e .skills-table .xp-col,
+.nephilim2e .skills-table .xp-cell {
+ width: 28px;
+ text-align: center;
+}
+
+.nephilim2e .fav-star-btn {
+ background: none;
+ border: none;
+ padding: 0.1rem;
+ cursor: pointer;
+ color: inherit;
+ opacity: 0.45;
+ line-height: 1;
+}
+
+.nephilim2e .fav-star-btn:hover {
+ opacity: 0.9;
+ color: var(--neph-gold);
+}
+
+.nephilim2e .fav-star-btn.is-favorite {
+ opacity: 1;
+ color: var(--neph-gold);
+}
+
+.nephilim2e .skill-input-wrap {
+ display: inline-flex;
+ align-items: center;
+ gap: 0.3rem;
+ white-space: nowrap;
+}
+
+.nephilim2e .skill-input-wrap .total-hint {
+ min-width: 22px;
+ text-align: left;
+ font-size: 0.78rem;
+ font-weight: 600;
+ opacity: 0.85;
+ margin-left: 0;
+}
+
+.nephilim2e .mini-dice-btn {
+ background: none;
+ border: none;
+ padding: 0.15rem 0.25rem;
+ cursor: pointer;
+ color: var(--neph-gold);
+}
+
+.neph-dialog-form .dialog-hint {
+ margin: 0;
+ font-size: 0.82rem;
+ opacity: 0.85;
+}
+
+.nephilim2e.chat-card .discarded-die {
+ text-decoration: line-through;
+ opacity: 0.55;
+}
+
+/* Phase 4A : Sciences Occultes (bandeau astro, boutons de lancement, cartes & alertes) */
+.nephilim2e .astro-banner {
+ flex-direction: row;
+ justify-content: space-between;
+ align-items: center;
+ flex-wrap: wrap;
+ padding: 0.45rem 0.7rem;
+}
+
+.nephilim2e .astro-banner-title {
+ display: flex;
+ align-items: center;
+ gap: 0.4rem;
+ font-size: 0.85rem;
+}
+
+.nephilim2e .astro-banner-pills {
+ display: flex;
+ gap: 0.35rem;
+ flex-wrap: wrap;
+}
+
+.nephilim2e .item-main-info {
+ display: flex;
+ align-items: center;
+ flex-wrap: wrap;
+ gap: 0.5rem;
+ flex: 1 1 auto;
+}
+
+.nephilim2e .occult-cast-btn {
+ display: inline-flex;
+ align-items: center;
+ gap: 0.35rem;
+ background: rgba(201, 162, 75, 0.16);
+ border: 1px solid var(--neph-border);
+ border-radius: 6px;
+ padding: 0.2rem 0.55rem;
+ font-weight: 600;
+ cursor: pointer;
+ color: inherit;
+}
+
+.nephilim2e .occult-cast-btn:hover {
+ background: rgba(201, 162, 75, 0.32);
+ border-color: var(--neph-gold);
+}
+
+.neph-occult-summary {
+ display: flex;
+ flex-direction: column;
+ gap: 0.2rem;
+ padding: 0.5rem 0.65rem;
+ border-radius: 8px;
+ border: 1px solid var(--neph-border);
+ background: rgba(201, 162, 75, 0.08);
+ font-size: 0.84rem;
+}
+
+.neph-alert {
+ margin: 0;
+ padding: 0.35rem 0.55rem;
+ border-radius: 6px;
+ font-size: 0.8rem;
+}
+.neph-alert.info { background: rgba(91, 155, 213, 0.2); border-left: 3px solid #5b9bd5; }
+.neph-alert.success { background: rgba(74, 175, 80, 0.2); border-left: 3px solid #4caf50; }
+.neph-alert.warn { background: rgba(255, 193, 7, 0.2); border-left: 3px solid #ffc107; }
+.neph-alert.danger { background: rgba(229, 57, 53, 0.25); border-left: 3px solid #e53935; }
+
+.nephilim2e.chat-card .card-actions.stack {
+ display: flex;
+ flex-direction: column;
+ gap: 0.3rem;
+}
+
+.nephilim2e.chat-card .neph-chat-btn.primary {
+ background: rgba(201, 162, 75, 0.22);
+ border-color: var(--neph-gold);
+}
+.nephilim2e.chat-card .neph-chat-btn.warn {
+ background: rgba(255, 193, 7, 0.18);
+ border-color: rgba(255, 193, 7, 0.55);
+}
+.nephilim2e.chat-card .neph-chat-btn.danger {
+ background: rgba(229, 57, 53, 0.22);
+ border-color: rgba(229, 57, 53, 0.6);
+}
+
+
+/* Phase 4B & 5 : Armure équipée + Panneau MJ Éphémérides */
+.nephilim2e .icon-btn.is-equipped {
+ color: var(--neph-gold);
+ border-color: var(--neph-gold);
+ background: rgba(201, 162, 75, 0.22);
+}
+
+.nephilim2e.ephemerides-app .window-content {
+ padding: 0.75rem;
+}
+
+.nephilim2e .ephemerides-body {
+ display: flex;
+ flex-direction: column;
+ gap: 0.65rem;
+}
+
+.nephilim2e .ephem-day-row {
+ display: flex;
+ gap: 0.4rem;
+ align-items: center;
+}
+
+.nephilim2e .ephem-day-row select {
+ flex: 1 1 auto;
+}
+
+.nephilim2e .ephem-actions-row {
+ display: flex;
+ gap: 0.5rem;
+ align-items: center;
+ justify-content: space-between;
+}
+
+.nephilim2e .ephem-actions-row .occult-cast-btn {
+ flex: 1 1 auto;
+ justify-content: center;
+ padding: 0.4rem 0.7rem;
+}
+
+.nephilim2e .ephem-preview-grid {
+ display: grid;
+ grid-template-columns: repeat(5, minmax(0, 1fr));
+ gap: 0.4rem;
+ margin-top: 0.25rem;
+}
+
+.nephilim2e .ephem-elem-badge {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 0.15rem;
+ padding: 0.4rem 0.25rem;
+ border-radius: 8px;
+ border: 1px solid var(--elem-color, var(--neph-border));
+ background: rgba(0, 0, 0, 0.18);
+}
+
+.nephilim2e .ephem-elem-badge.pos {
+ background: rgba(74, 175, 80, 0.22);
+}
+
+.nephilim2e .ephem-elem-badge.neg {
+ background: rgba(229, 57, 53, 0.22);
+}
+
+.nephilim2e .ephem-elem-name {
+ font-size: 0.72rem;
+ font-weight: 600;
+ text-transform: uppercase;
+}
+
+.nephilim2e .ephem-elem-val {
+ font-size: 1.05rem;
+ font-weight: 800;
+}
+
+
+/* Phase 5B : Règles d'appoint (Khaïba, Narcose, Convertisseur POT dans T.U.) */
+.nephilim2e .badge-roll-link {
+ background: none;
+ border: none;
+ padding: 0;
+ color: inherit;
+ font-size: 0.78rem;
+ font-weight: 700;
+ cursor: pointer;
+}
+
+.nephilim2e .badge-roll-link.small {
+ font-size: 0.74rem;
+ font-weight: 600;
+}
+
+.nephilim2e .badge-roll-link:hover {
+ color: var(--neph-gold);
+ text-decoration: underline;
+}
+
+.neph-tu-converter {
+ display: flex;
+ align-items: center;
+ gap: 0.4rem;
+ padding: 0.35rem 0.5rem;
+ border-radius: 6px;
+ background: rgba(255, 255, 255, 0.05);
+ border: 1px dashed var(--neph-border);
+ font-size: 0.78rem;
+}
+
+.neph-tu-converter input[type="number"] {
+ width: 60px;
+ text-align: center;
+}
+
+
+/* Phase 5C : Assistant de Progression & Marques XP (✓ ○ ✕ ★) */
+.nephilim2e .prog-open-btn {
+ background: rgba(201, 162, 75, 0.16);
+ border-color: var(--neph-gold);
+}
+
+.nephilim2e .xp-mark-btn,
+.nephilim2e .xp-badge {
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ width: 24px;
+ height: 22px;
+ padding: 0;
+ border-radius: 5px;
+ border: 1px solid var(--neph-border);
+ background: rgba(0, 0, 0, 0.14);
+ font-size: 0.78rem;
+ font-weight: 800;
+ cursor: pointer;
+ color: inherit;
+}
+
+.nephilim2e .xp-mark-btn.xp-coche,
+.nephilim2e .xp-badge.xp-coche {
+ background: rgba(74, 175, 80, 0.25);
+ border-color: #4caf50;
+ color: #a5d6a7;
+}
+
+.nephilim2e .xp-mark-btn.xp-cercle,
+.nephilim2e .xp-badge.xp-cercle {
+ background: rgba(91, 155, 213, 0.25);
+ border-color: #5b9bd5;
+ color: #90caf9;
+}
+
+.nephilim2e .xp-mark-btn.xp-croixNep,
+.nephilim2e .xp-badge.xp-croixNep {
+ background: rgba(201, 162, 75, 0.3);
+ border-color: var(--neph-gold);
+ color: #ffe082;
+}
+
+.nephilim2e .xp-mark-btn.xp-croixSim,
+.nephilim2e .xp-badge.xp-croixSim {
+ background: rgba(142, 124, 195, 0.32);
+ border-color: #8e7cc3;
+ color: #d1c4e9;
+}
+
+.nephilim2e .spec-xp-cell {
+ display: inline-flex;
+ align-items: center;
+ gap: 0.2rem;
+}
+
+.nephilim2e .mini-del-btn {
+ padding: 0.15rem 0.25rem;
+ font-size: 0.72rem;
+}
+
+.nephilim2e.progression-app .window-content {
+ padding: 0.75rem;
+ display: flex;
+ flex-direction: column;
+ gap: 0.6rem;
+}
+
+.nephilim2e.progression-app section.tab.active {
+ display: flex;
+ flex-direction: column;
+ gap: 0.65rem;
+}
+
+.nephilim2e .progression-chat-list {
+ margin: 0.25rem 0 0 1.1rem;
+ padding: 0;
+ font-size: 0.82rem;
+}
+
+/* Phase 6 : Classement par cercle (Sciences occultes) & Descriptions dépliables */
+.nephilim2e .occult-circle-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.nephilim2e .occult-circle-heading {
+  margin: 0.35rem 0 0.1rem 0;
+  padding-bottom: 0.15rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--neph-gold);
+  border-bottom: 1px solid var(--neph-border);
+  opacity: 0.92;
+}
+
+.nephilim2e .occult-circle-group:first-of-type .occult-circle-heading {
+  margin-top: 0.1rem;
+}
+
+.nephilim2e .occult-circle-heading .circle-count {
+  font-weight: 500;
+  opacity: 0.72;
+}
+
+.nephilim2e .item-row {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.35rem;
+}
+
+.nephilim2e .item-row.is-expanded {
+  border: 1px solid var(--neph-border);
+  background: rgba(201, 162, 75, 0.06);
+}
+
+.nephilim2e .item-row-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.nephilim2e .item-expand-btn.is-active {
+  color: var(--neph-gold);
+  border-color: var(--neph-gold);
+  background: rgba(201, 162, 75, 0.2);
+}
+
+.nephilim2e .item-description-drawer {
+  padding: 0.45rem 0.6rem;
+  border-top: 1px dashed var(--neph-border);
+  background: rgba(0, 0, 0, 0.14);
+  border-radius: 4px;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.nephilim2e .item-drawer-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  margin-bottom: 0.35rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.76rem;
+  opacity: 0.9;
+}
+
+.nephilim2e .item-drawer-specs:empty {
+  display: none;
+}
+
+.nephilim2e .item-drawer-body p {
+  margin: 0.25rem 0;
+}
+
+.nephilim2e .item-drawer-body p:first-child {
+  margin-top: 0;
+}
+
+.nephilim2e .item-drawer-body p:last-child {
+  margin-bottom: 0;
+}
+
+.nephilim2e .item-drawer-body h3 {
+  margin: 0.45rem 0 0.2rem 0;
+  font-size: 0.82rem;
+}
+
+.nephilim2e .item-drawer-body ul {
+  margin: 0.2rem 0 0.2rem 1.1rem;
+  padding: 0;
+}
+
+.nephilim2e .empty-list-hint {
+  margin: 0.15rem 0;
+  font-size: 0.8rem;
+  font-style: italic;
+  opacity: 0.68;
+}
+
+/* Phase 7 : Assistant d'Incarnation (IncarnationWizardApp) */
+.nephilim2e.incarnation-wizard .window-content {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.nephilim2e.incarnation-wizard .incarnation-wizard-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 0.35rem;
+}
+
+.nephilim2e .wizard-mode-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.nephilim2e .wizard-era-select {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.nephilim2e .wizard-apply-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1rem;
+  font-size: 0.8rem;
+}
+
+.nephilim2e .wizard-check {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+}
+
+.nephilim2e .wizard-budget-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.nephilim2e .inline-field {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.8rem;
+}
+
+.nephilim2e .wizard-budget-pill {
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  background: rgba(74, 175, 80, 0.2);
+  border: 1px solid rgba(74, 175, 80, 0.5);
+}
+
+.nephilim2e .wizard-budget-pill.is-over {
+  background: rgba(229, 57, 53, 0.25);
+  border-color: #e53935;
+  color: #ffcdd2;
+}
+
+.nephilim2e .wizard-sim-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.nephilim2e .wizard-sim-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.nephilim2e .wizard-sim-card.is-selected {
+  border-color: var(--neph-gold);
+  background: rgba(201, 162, 75, 0.08);
+}
+
+.nephilim2e .wizard-sim-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nephilim2e .wizard-skill-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nephilim2e .wizard-sublabel {
+  font-size: 0.72rem;
+  opacity: 0.78;
+}
+
+.nephilim2e .wizard-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.nephilim2e .wizard-chip {
+  font-size: 0.72rem;
+  padding: 0.12rem 0.4rem;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(0, 0, 0, 0.18);
+  color: inherit;
+  cursor: pointer;
+}
+
+.nephilim2e .wizard-chip:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.nephilim2e .wizard-chip.is-included {
+  border-color: rgba(201, 162, 75, 0.45);
+  background: rgba(201, 162, 75, 0.14);
+}
+
+.nephilim2e .wizard-chip.is-doubled,
+.nephilim2e .wizard-chip.is-chosen {
+  border-color: var(--neph-gold);
+  background: rgba(201, 162, 75, 0.35);
+  font-weight: 700;
+}
+
+.nephilim2e .wizard-intrigue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.nephilim2e .wizard-intrigue-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.nephilim2e .wizard-intrigue-card.is-selected {
+  border-color: var(--neph-gold);
+  background: rgba(201, 162, 75, 0.08);
+}
+
+.nephilim2e .wizard-intrigue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.nephilim2e .wizard-levels {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nephilim2e .wizard-level-btn {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  text-align: left;
+  padding: 0.25rem 0.45rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.15);
+  color: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.nephilim2e .wizard-level-btn.is-active {
+  border-color: rgba(201, 162, 75, 0.5);
+  background: rgba(201, 162, 75, 0.16);
+}
+
+.nephilim2e .wizard-level-btn.is-chosen {
+  border-color: var(--neph-gold);
+  background: rgba(201, 162, 75, 0.3);
+  font-weight: 600;
+}
+
+.nephilim2e .wizard-level-btn .lvl-badge {
+  flex: 0 0 auto;
+  font-weight: 700;
+  color: var(--neph-gold);
+  font-size: 0.72rem;
+}
+
+.nephilim2e .wizard-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--neph-border);
+}
+
+.nephilim2e .wizard-submit-btn {
+  padding: 0.35rem 0.9rem;
+  font-size: 0.88rem;
+}
+
+/* Choix exclusifs & sélecteurs de sorts dans l'Assistant d'Incarnation */
+.nephilim2e .wizard-intrigue-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 0.2rem;
+  padding: 0.45rem 0.55rem;
+  border-radius: 6px;
+  border: 1px dashed var(--neph-border);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.nephilim2e .wizard-choice-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.65rem;
+  font-size: 0.78rem;
+}
+
+.nephilim2e .wizard-choice-lvl {
+  font-weight: 700;
+  color: var(--neph-gold);
+  min-width: 44px;
+}
+
+.nephilim2e .wizard-choice-toggle {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+
+.nephilim2e .wizard-spell-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex: 1 1 260px;
+}
+
+.nephilim2e .wizard-spell-picker label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.nephilim2e .wizard-spell-select {
+  flex: 1 1 auto;
+  min-width: 180px;
+  max-width: 380px;
+  font-size: 0.78rem;
+}
+
+/* Phase 8 : Onglet Notes dédié & Zoom/Scroll sur les images de Journaux (ImagePopout) */
+.nephilim2e .neph-notes-tab {
+  min-height: 100%;
+}
+
+.nephilim2e .neph-notes-card {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 360px;
+}
+
+.nephilim2e .neph-notes-card prose-mirror {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 320px;
+}
+
+.nephilim2e .neph-notes-card prose-mirror .editor-content {
+  min-height: 280px;
+}
+
+/* ImagePopout zoomable & scrollable */
+.application.image-popout.neph-zoomable-popout {
+  max-width: 94vw !important;
+  max-height: 92vh !important;
+}
+
+.application.image-popout.neph-zoomable-popout .window-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-height: 0;
+  overflow: hidden;
+  padding: 0.5rem;
+}
+
+.application.image-popout.neph-zoomable-popout figure {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  margin: 0;
+  gap: 0.35rem;
+  overflow: hidden;
+}
+
+.neph-image-zoom-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--neph-border);
+  background: rgba(15, 17, 23, 0.85);
+  flex: 0 0 auto;
+}
+
+.neph-zoom-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.neph-zoom-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 5px;
+  border: 1px solid var(--neph-border);
+  background: rgba(201, 162, 75, 0.14);
+  color: #f2ead8;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.neph-zoom-btn:hover {
+  background: rgba(201, 162, 75, 0.32);
+  border-color: var(--neph-gold);
+}
+
+.neph-zoom-readout {
+  min-width: 82px;
+  justify-content: center;
+}
+
+.neph-zoom-hint {
+  font-size: 0.72rem;
+  opacity: 0.75;
+}
+
+.neph-image-viewport {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  align-items: safe center;
+  justify-content: safe center;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 6px;
+  padding: 0.35rem;
+  user-select: none;
+}
+
+.neph-image-viewport.can-pan {
+  cursor: grab;
+}
+
+.neph-image-viewport.is-panning {
+  cursor: grabbing;
+}
+
+.neph-image-viewport img {
+  display: block;
+  flex: 0 0 auto;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.application.image-popout.neph-zoomable-popout figcaption {
+  flex: 0 0 auto;
+  text-align: center;
+  font-size: 0.82rem;
+  opacity: 0.9;
+}
+
+/* ==========================================================================
+ * Phase 9 : Rendus dédiés pour Journaux Foundry V14
+ *   A. PV d'Enquête & Portail Gendarmerie (.page-sheet, .portal-container, .pv-page)
+ *   B. Herméthèque / Volet Occulte (.sanctuary-container, .arcane-page)
+ * Strictement isolés des fiches Nephilim, des journaux classiques et des Encagés.
+ * ========================================================================== */
+
+/* --------------------------------------------------------------------------
+ * A. CHARTE OFFICIELLE — GENDARMERIE NATIONALE (PV & PORTAIL)
+ * -------------------------------------------------------------------------- */
+.journal-entry-content:has(.page-sheet, .portal-container, .pv-page) {
+  --gn-blue: #002654;
+  --gn-blue-light: #1e3a8a;
+  --gn-red: #ce1126;
+  --gn-border-dark: #1f2937;
+  --gn-border-light: #cbd5e1;
+  --gn-border-pv: #9ca3af;
+  --gn-bg-body: #e2e8f0;
+  --gn-bg-body-pv: #d1d5db;
+  --gn-bg-paper: #fcfbf9;
+  --gn-bg-header: #f1f5f9;
+  --gn-text-main: #111827;
+  --gn-text-muted: #4b5563;
+  background: var(--gn-bg-body-pv) !important;
+  background-image: none !important;
+}
+
+.journal-entry-content:has(.portal-container):not(:has(.page-sheet)) {
+  background: var(--gn-bg-body) !important;
+}
+
+/* Masquer l'en-tête standard redondant si souhaité ou le garder lisible sur fond clair */
+.journal-entry-content:has(.page-sheet, .portal-container, .pv-page) .journal-page-header h1,
+.journal-entry-content:has(.page-sheet, .portal-container, .pv-page) .journal-page-header h2 {
+  color: var(--gn-blue);
+  border-bottom-color: var(--gn-border-pv);
+  text-shadow: none;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) {
+  --gn-blue: #002654;
+  --gn-blue-light: #1e3a8a;
+  --gn-red: #ce1126;
+  --gn-border-dark: #1f2937;
+  --gn-border-light: #cbd5e1;
+  --gn-border-pv: #9ca3af;
+  --gn-bg-body: #e2e8f0;
+  --gn-bg-body-pv: #d1d5db;
+  --gn-bg-paper: #fcfbf9;
+  --gn-bg-header: #f1f5f9;
+  --gn-text-main: #111827;
+  --gn-text-muted: #4b5563;
+  box-sizing: border-box;
+  color: var(--gn-text-main) !important;
+  font-family: "Liberation Sans", "Segoe UI", Arial, sans-serif !important;
+  font-size: 10.5pt;
+  line-height: 1.45;
+  text-shadow: none !important;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) * {
+  box-sizing: border-box;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) p,
+:is(.page-sheet, .portal-container, .pv-page) li,
+:is(.page-sheet, .portal-container, .pv-page) td,
+:is(.page-sheet, .portal-container, .pv-page) div,
+:is(.page-sheet, .portal-container, .pv-page) span {
+  font-family: inherit;
+  text-indent: 0;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) p,
+:is(.page-sheet, .portal-container, .pv-page) li {
+  color: var(--gn-text-main);
+}
+
+:is(.page-sheet, .portal-container, .pv-page) img {
+  border: none;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) h1,
+:is(.page-sheet, .portal-container, .pv-page) h2,
+:is(.page-sheet, .portal-container, .pv-page) h3,
+:is(.page-sheet, .portal-container, .pv-page) h4 {
+  font-family: "Liberation Sans", "Segoe UI", Arial, sans-serif;
+  text-shadow: none;
+  border: none;
+}
+
+/* Barre de navigation Intranet */
+.journal-entry-content:has(.page-sheet, .portal-container, .pv-page) .nav-toolbar,
+.pv-page .nav-toolbar {
+  max-width: 1040px;
+  margin: 0 auto 12px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  background-color: var(--gn-blue);
+  padding: 8px 14px;
+  border: 1px solid #001836;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.journal-entry-content:has(.page-sheet) .nav-toolbar,
+.pv-page .nav-toolbar {
+  max-width: 210mm;
+}
+
+.journal-entry-content:has(.page-sheet, .portal-container, .pv-page) .nav-btn,
+.pv-page .nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 9pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 5px 12px;
+  transition: all 0.15s ease;
+}
+
+.journal-entry-content:has(.page-sheet, .portal-container, .pv-page) .nav-btn:hover,
+.pv-page .nav-btn:hover {
+  background-color: var(--gn-red);
+  border-color: #ffffff;
+  color: #ffffff !important;
+}
+
+.journal-entry-content:has(.page-sheet, .portal-container, .pv-page) .nav-group,
+.pv-page .nav-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Conteneurs principaux */
+.journal-entry-content .portal-container {
+  max-width: 1020px;
+  margin: 0.5rem auto;
+  background-color: var(--gn-bg-paper);
+  padding: 24px 32px 32px 32px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+  border: 1px solid #94a3b8;
+  border-top: 6px solid var(--gn-blue);
+}
+
+.journal-entry-content .page-sheet {
+  max-width: 210mm;
+  margin: 0.5rem auto;
+  background-color: var(--gn-bg-paper);
+  padding: 18mm 18mm 22mm 18mm;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  border: 1px solid var(--gn-border-pv);
+  position: relative;
+}
+
+/* En-tête officiel République Française / Gendarmerie Nationale */
+:is(.page-sheet, .portal-container, .pv-page) .official-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid var(--gn-blue);
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+
+.page-sheet .official-header {
+  padding-bottom: 12px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .rf-block {
+  text-align: center;
+  font-size: 8.5pt;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  width: 28%;
+  color: var(--gn-text-main);
+}
+
+.page-sheet .rf-block {
+  width: 32%;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .rf-tricolor {
+  height: 4px;
+  width: 60px;
+  margin: 4px auto 6px auto;
+  background: linear-gradient(to right, var(--gn-blue) 33.3%, #ffffff 33.3%, #ffffff 66.6%, var(--gn-red) 66.6%);
+  border: 1px solid #cbd5e1;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .gn-block {
+  text-align: right;
+  width: 70%;
+}
+
+.page-sheet .gn-block {
+  width: 65%;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .gn-title {
+  font-size: 16pt;
+  font-weight: 800;
+  color: var(--gn-blue);
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.page-sheet .gn-title {
+  font-size: 15pt;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .gn-unit {
+  font-size: 10pt;
+  font-weight: 700;
+  margin: 3px 0;
+  text-transform: uppercase;
+  color: var(--gn-text-main);
+}
+
+.page-sheet .gn-unit {
+  margin: 2px 0;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .gn-sub {
+  font-size: 8.5pt;
+  color: var(--gn-text-muted);
+  font-family: "Courier New", Courier, monospace;
+}
+
+/* Bannières de sécurité & titres */
+:is(.page-sheet, .portal-container, .pv-page) .security-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  font-size: 9pt;
+  color: var(--gn-red);
+  border: 1px solid var(--gn-red);
+  padding: 6px 12px;
+  margin-bottom: 20px;
+  background-color: #fef2f2;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: #16a34a;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .classification-bar {
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  font-size: 9.5pt;
+  letter-spacing: 1.5px;
+  color: var(--gn-red);
+  border: 1px solid var(--gn-red);
+  padding: 4px;
+  margin-bottom: 16px;
+  background-color: #fef2f2;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .case-banner {
+  background-color: var(--gn-blue);
+  color: #ffffff;
+  padding: 14px 18px;
+  margin-bottom: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .case-banner h2 {
+  margin: 0;
+  font-size: 13pt;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .case-banner p {
+  margin: 4px 0 0 0;
+  font-size: 9pt;
+  color: #cbd5e1;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .case-badge {
+  font-family: "Courier New", Courier, monospace;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 6px 12px;
+  font-size: 9.5pt;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .section-title {
+  font-size: 10.5pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: var(--gn-blue);
+  border-bottom: 1px solid var(--gn-border-dark);
+  padding-bottom: 5px;
+  margin: 0 0 12px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .section-title span {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 8.5pt;
+  color: var(--gn-text-muted);
+  font-weight: normal;
+}
+
+/* Portail : Actions, Effectifs, Personnes d'intérêt, Liste PV, Annexes */
+:is(.page-sheet, .portal-container, .pv-page) .actions-board {
+  background-color: #ffffff;
+  border: 1px solid var(--gn-border-dark);
+  border-left: 5px solid var(--gn-red);
+  padding: 14px 16px;
+  margin-bottom: 28px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .actions-grid,
+:is(.page-sheet, .portal-container, .pv-page) .team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .team-grid {
+  margin-bottom: 28px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .action-card {
+  background-color: #f8fafc;
+  border: 1px solid var(--gn-border-light);
+  padding: 10px 12px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .action-card.urgent {
+  background-color: #fef2f2;
+  border-color: #fca5a5;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .action-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .action-badge,
+:is(.page-sheet, .portal-container, .pv-page) .poi-badge,
+:is(.page-sheet, .portal-container, .pv-page) .tag-status {
+  display: inline-block;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 7.5pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 1px 6px;
+  border: 1px solid;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .badge-urgent,
+:is(.page-sheet, .portal-container, .pv-page) .badge-victimes {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border-color: #f87171;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .badge-plan,
+:is(.page-sheet, .portal-container, .pv-page) .badge-police {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+  border-color: #93c5fd;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .badge-wait,
+:is(.page-sheet, .portal-container, .pv-page) .badge-auditionner,
+:is(.page-sheet, .portal-container, .pv-page) .status-wait {
+  background-color: #fef3c7;
+  color: #92400e;
+  border-color: #fcd34d;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .status-ok {
+  background-color: #dcfce7;
+  color: #166534;
+  border-color: #86efac;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .action-owner {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 8pt;
+  font-weight: bold;
+  color: var(--gn-blue);
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .action-title,
+:is(.page-sheet, .portal-container, .pv-page) .agent-name,
+:is(.page-sheet, .portal-container, .pv-page) .pv-title,
+:is(.page-sheet, .portal-container, .pv-page) .card-title {
+  font-weight: bold;
+  color: var(--gn-text-main);
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .action-desc,
+:is(.page-sheet, .portal-container, .pv-page) .agent-role,
+:is(.page-sheet, .portal-container, .pv-page) .pv-desc,
+:is(.page-sheet, .portal-container, .pv-page) .card-summary {
+  font-size: 8.6pt;
+  color: var(--gn-text-muted);
+  margin: 0;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .agent-card {
+  background: #ffffff;
+  border: 1px solid var(--gn-border-light);
+  border-left: 4px solid var(--gn-blue);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .portrait-frame {
+  width: 64px;
+  height: 76px;
+  flex-shrink: 0;
+  border: 1px solid var(--gn-border-dark);
+  background-color: #e2e8f0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .agent-rank {
+  font-size: 7.8pt;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: var(--gn-blue);
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .poi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .poi-card {
+  background: #ffffff;
+  border: 1px solid var(--gn-border-light);
+  border-top: 3px solid var(--gn-blue);
+  padding: 10px 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .poi-card.cat-police { border-top-color: #1e3a8a; }
+:is(.page-sheet, .portal-container, .pv-page) .poi-card.cat-auditionner { border-top-color: #d97706; background-color: #fffbeb; }
+:is(.page-sheet, .portal-container, .pv-page) .poi-card.cat-victimes { border-top-color: #991b1b; background-color: #fef2f2; }
+
+:is(.page-sheet, .portal-container, .pv-page) .pv-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .pv-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid var(--gn-border-dark);
+  padding: 14px 18px;
+  text-decoration: none;
+  color: inherit;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .pv-card.evidence-highlight { border-left: 5px solid var(--gn-red); background-color: #fffafa; }
+:is(.page-sheet, .portal-container, .pv-page) .pv-card.board-highlight { border-left: 5px solid #15803d; background-color: #f0fdf4; }
+:is(.page-sheet, .portal-container, .pv-page) .pv-meta { font-family: "Courier New", Courier, monospace; font-size: 8.5pt; color: var(--gn-blue); font-weight: bold; margin-bottom: 3px; }
+:is(.page-sheet, .portal-container, .pv-page) .pv-action { font-family: "Courier New", Courier, monospace; font-size: 9pt; font-weight: bold; background-color: var(--gn-blue); color: #ffffff; padding: 7px 14px; text-transform: uppercase; white-space: nowrap; }
+
+/* Procès-verbaux de synthèse (.page-sheet) */
+:is(.page-sheet, .portal-container, .pv-page) table {
+  background: transparent;
+  border-collapse: collapse;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) table tr:nth-child(even) {
+  background: transparent;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .meta-grid {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  font-size: 9.5pt;
+  background-color: #ffffff;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .meta-grid td {
+  border: 1px solid var(--gn-border-dark);
+  padding: 6px 10px;
+  vertical-align: top;
+  color: var(--gn-text-main);
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .meta-label {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 8pt;
+  color: var(--gn-blue);
+  display: block;
+  margin-bottom: 2px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .doc-title-box {
+  background-color: var(--gn-blue);
+  color: #ffffff;
+  padding: 8px 14px;
+  font-weight: bold;
+  font-size: 11.5pt;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .doc-title-box span {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 9.5pt;
+  font-weight: normal;
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  padding: 2px 8px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .section {
+  margin-bottom: 18px;
+  border: 1px solid var(--gn-border-pv);
+  background: #ffffff;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .section-header {
+  background-color: var(--gn-bg-header);
+  border-bottom: 1px solid var(--gn-border-dark);
+  padding: 6px 12px;
+  font-weight: bold;
+  font-size: 10pt;
+  color: var(--gn-blue);
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .section-ref {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 8.5pt;
+  color: var(--gn-text-muted);
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .section-body {
+  padding: 10px 14px;
+  color: var(--gn-text-main);
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .section-body ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .section-body li {
+  margin-bottom: 6px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .section-body li:last-child {
+  margin-bottom: 0;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .highlight {
+  font-weight: bold;
+  color: #000000;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .code-ref {
+  font-family: "Courier New", Courier, monospace;
+  background-color: #f3f4f6;
+  color: var(--gn-text-main);
+  padding: 1px 4px;
+  border: 1px solid #d1d5db;
+  font-size: 9pt;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .quote-box {
+  font-family: "Courier New", Courier, monospace;
+  background-color: #f8fafc;
+  border-left: 3px solid var(--gn-blue);
+  padding: 6px 10px;
+  margin: 6px 0;
+  font-size: 9.5pt;
+  color: #1e293b;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .tag-alert {
+  display: inline-block;
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #f87171;
+  font-size: 8pt;
+  font-weight: bold;
+  padding: 0 5px;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .tag-pending {
+  display: inline-block;
+  background-color: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fbbf24;
+  font-size: 8pt;
+  font-weight: bold;
+  padding: 0 5px;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .data-table,
+:is(.page-sheet, .portal-container, .pv-page) .annex-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 6px;
+  font-size: 9pt;
+  background: #ffffff;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .data-table th,
+:is(.page-sheet, .portal-container, .pv-page) .annex-table th {
+  background-color: var(--gn-bg-header);
+  border: 1px solid var(--gn-border-dark);
+  padding: 5px 8px;
+  text-align: left;
+  font-size: 8.5pt;
+  text-transform: uppercase;
+  color: var(--gn-blue);
+  font-weight: bold;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .data-table td,
+:is(.page-sheet, .portal-container, .pv-page) .annex-table td {
+  border: 1px solid var(--gn-border-pv);
+  padding: 5px 8px;
+  vertical-align: top;
+  color: var(--gn-text-main);
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .ev-link,
+:is(.page-sheet, .portal-container, .pv-page) a.content-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 8.5pt;
+  font-weight: bold;
+  color: #002654 !important;
+  background-color: #e0f2fe !important;
+  border: 1px solid #0284c7 !important;
+  padding: 0 5px;
+  text-decoration: none;
+  cursor: pointer;
+  vertical-align: baseline;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .ev-link:hover,
+:is(.page-sheet, .portal-container, .pv-page) a.content-link:hover {
+  background-color: #ce1126 !important;
+  border-color: #ce1126 !important;
+  color: #ffffff !important;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .footer-sign {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-top: 1px solid var(--gn-border-dark);
+  padding-top: 12px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .stamp-box {
+  border: 2px solid var(--gn-blue);
+  color: var(--gn-blue);
+  padding: 8px 14px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 8.5pt;
+  font-weight: bold;
+  text-align: center;
+  text-transform: uppercase;
+  transform: rotate(-2deg);
+  opacity: 0.85;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .signature-block {
+  text-align: right;
+  font-size: 9.5pt;
+  color: var(--gn-text-main);
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .portal-footer {
+  border-top: 1px solid var(--gn-border-dark);
+  padding-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 8.5pt;
+  color: var(--gn-text-muted);
+  font-family: "Courier New", Courier, monospace;
+}
+
+/* Cartes de preuves si intégrées dans un journal */
+:is(.page-sheet, .portal-container, .pv-page) .evidence-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .evidence-card {
+  background: #ffffff;
+  border: 1px solid var(--gn-border-dark);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .card-header {
+  background-color: var(--gn-bg-header);
+  border-bottom: 1px solid var(--gn-border-dark);
+  padding: 6px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 8pt;
+  font-weight: bold;
+}
+
+:is(.page-sheet, .portal-container, .pv-page) .scelle-code { color: var(--gn-blue); }
+:is(.page-sheet, .portal-container, .pv-page) .cat-badge { background-color: #e2e8f0; color: #1e293b; padding: 1px 6px; border: 1px solid #94a3b8; text-transform: uppercase; }
+:is(.page-sheet, .portal-container, .pv-page) .thumb-box { height: 165px; background-color: #f1f5f9; border-bottom: 1px solid var(--gn-border-light); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+:is(.page-sheet, .portal-container, .pv-page) .thumb-box img { width: 100%; height: 100%; object-fit: cover; }
+:is(.page-sheet, .portal-container, .pv-page) .card-body { padding: 10px 12px; flex-grow: 1; }
+:is(.page-sheet, .portal-container, .pv-page) .card-footer { padding: 8px 12px; border-top: 1px solid var(--gn-border-light); background-color: #f8fafc; }
+
+/* --------------------------------------------------------------------------
+ * B. HERMÉTHÈQUE — THÈME SOMBRE & OR (VOLET OCCULTE NEPHILIM)
+ * -------------------------------------------------------------------------- */
+.journal-entry-content:has(.sanctuary-container, .arcane-page) {
+  --arc-bg-void: #0d0b12;
+  --arc-bg-card: #161320;
+  --arc-bg-card-alt: #1d182b;
+  --arc-gold: #d4af37;
+  --arc-gold-dim: #9a7b2c;
+  --arc-fire-red: #dc2626;
+  --arc-border: #3b3154;
+  --arc-text: #ede6d6;
+  --arc-muted: #a39ba8;
+  background-color: var(--arc-bg-void) !important;
+  background-image: radial-gradient(circle at 50% 0%, #241934 0%, #0d0b12 70%) !important;
+}
+
+.journal-entry-content:has(.sanctuary-container, .arcane-page) .journal-page-header h1,
+.journal-entry-content:has(.sanctuary-container, .arcane-page) .journal-page-header h2 {
+  color: var(--arc-gold);
+  border-bottom-color: var(--arc-border);
+  text-shadow: none;
+}
+
+:is(.sanctuary-container, .arcane-page) {
+  --arc-bg-void: #0d0b12;
+  --arc-bg-card: #161320;
+  --arc-bg-card-alt: #1d182b;
+  --arc-gold: #d4af37;
+  --arc-gold-dim: #9a7b2c;
+  --arc-fire-red: #dc2626;
+  --arc-border: #3b3154;
+  --arc-text: #ede6d6;
+  --arc-muted: #a39ba8;
+  box-sizing: border-box;
+  color: var(--arc-text) !important;
+  font-family: "Georgia", "Liberation Serif", serif !important;
+  font-size: 10.5pt;
+  line-height: 1.55;
+  text-shadow: none !important;
+}
+
+:is(.sanctuary-container, .arcane-page) * {
+  box-sizing: border-box;
+}
+
+:is(.sanctuary-container, .arcane-page) p,
+:is(.sanctuary-container, .arcane-page) li {
+  color: var(--arc-text);
+  font-family: "Georgia", "Liberation Serif", serif;
+  text-indent: 0;
+}
+
+:is(.sanctuary-container, .arcane-page) h1,
+:is(.sanctuary-container, .arcane-page) h2,
+:is(.sanctuary-container, .arcane-page) h3,
+:is(.sanctuary-container, .arcane-page) h4 {
+  font-family: "Georgia", "Liberation Serif", serif;
+  border: none;
+  text-shadow: none;
+}
+
+:is(.sanctuary-container, .arcane-page) img {
+  border: 1px solid var(--arc-border);
+}
+
+.journal-entry-content:has(.sanctuary-container, .arcane-page) .arcane-nav,
+.arcane-page .arcane-nav {
+  max-width: 980px;
+  margin: 0 auto 16px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  background-color: rgba(22, 19, 32, 0.9);
+  border: 1px solid var(--arc-border);
+  padding: 8px 16px;
+}
+
+.journal-entry-content:has(.sanctuary-container, .arcane-page) .arcane-btn,
+:is(.sanctuary-container, .arcane-page) .arcane-btn {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 8.5pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--arc-gold) !important;
+  border: 1px solid var(--arc-gold-dim);
+  padding: 5px 12px;
+  background: rgba(212, 175, 55, 0.08);
+  transition: all 0.2s ease;
+}
+
+.journal-entry-content:has(.sanctuary-container, .arcane-page) .arcane-btn:hover,
+:is(.sanctuary-container, .arcane-page) .arcane-btn:hover {
+  background: var(--arc-gold);
+  color: #0d0b12 !important;
+}
+
+.journal-entry-content:has(.sanctuary-container, .arcane-page) .veil-tag,
+:is(.sanctuary-container, .arcane-page) .veil-tag {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 8pt;
+  letter-spacing: 1.5px;
+  color: #f87171;
+  text-transform: uppercase;
+}
+
+.journal-entry-content .sanctuary-container {
+  max-width: 980px;
+  margin: 0.5rem auto;
+  background-color: var(--arc-bg-card);
+  border: 1px solid var(--arc-border);
+  border-top: 4px solid var(--arc-gold);
+  padding: 28px 34px 36px 34px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+}
+
+:is(.sanctuary-container, .arcane-page) .arcane-header {
+  text-align: center;
+  border-bottom: 1px solid var(--arc-border);
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+}
+
+:is(.sanctuary-container, .arcane-page) .arcane-subtitle {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 8.5pt;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--arc-gold);
+  margin-bottom: 6px;
+}
+
+:is(.sanctuary-container, .arcane-page) .arcane-title {
+  font-size: 18pt;
+  font-weight: normal;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin: 0 0 8px 0;
+}
+
+:is(.sanctuary-container, .arcane-page) .arcane-desc {
+  font-style: italic;
+  font-size: 9.5pt;
+  color: var(--arc-muted);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+:is(.sanctuary-container, .arcane-page) .fraternity-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+:is(.sanctuary-container, .arcane-page) .ka-pill {
+  background-color: var(--arc-bg-card-alt);
+  border: 1px solid var(--arc-border);
+  padding: 8px 10px;
+  text-align: center;
+}
+
+:is(.sanctuary-container, .arcane-page) .ka-element {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 7.5pt;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 2px;
+}
+
+:is(.sanctuary-container, .arcane-page) .ka-feu { color: #f87171; }
+:is(.sanctuary-container, .arcane-page) .ka-terre { color: #a3e635; }
+:is(.sanctuary-container, .arcane-page) .ka-eau { color: #38bdf8; }
+:is(.sanctuary-container, .arcane-page) .ka-air { color: #e2e8f0; }
+
+:is(.sanctuary-container, .arcane-page) .ka-name {
+  font-weight: bold;
+  font-size: 9.5pt;
+  color: #ffffff;
+}
+
+:is(.sanctuary-container, .arcane-page) .ka-host {
+  font-size: 8pt;
+  color: var(--arc-muted);
+  font-style: italic;
+}
+
+:is(.sanctuary-container, .arcane-page) .codex-section {
+  background-color: var(--arc-bg-card-alt);
+  border: 1px solid var(--arc-border);
+  margin-bottom: 20px;
+}
+
+:is(.sanctuary-container, .arcane-page) .codex-header {
+  background-color: rgba(212, 175, 55, 0.1);
+  border-bottom: 1px solid var(--arc-border);
+  padding: 8px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+:is(.sanctuary-container, .arcane-page) .codex-header h3 {
+  margin: 0;
+  font-size: 10.5pt;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--arc-gold);
+  font-weight: normal;
+}
+
+:is(.sanctuary-container, .arcane-page) .codex-date {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 8pt;
+  color: var(--arc-muted);
+}
+
+:is(.sanctuary-container, .arcane-page) .codex-body {
+  padding: 14px 18px;
+}
+
+:is(.sanctuary-container, .arcane-page) .codex-body ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+:is(.sanctuary-container, .arcane-page) .codex-body li {
+  margin-bottom: 8px;
+}
+
+:is(.sanctuary-container, .arcane-page) .codex-body li:last-child {
+  margin-bottom: 0;
+}
+
+:is(.sanctuary-container, .arcane-page) .gold-text {
+  color: var(--arc-gold);
+  font-weight: bold;
+}
+
+:is(.sanctuary-container, .arcane-page) .danger-text {
+  color: #f87171;
+  font-weight: bold;
+}
+
+:is(.sanctuary-container, .arcane-page) .mystic-quote {
+  border-left: 3px solid var(--arc-gold);
+  background-color: rgba(13, 11, 18, 0.6);
+  padding: 10px 14px;
+  margin: 10px 0;
+  font-style: italic;
+  color: #f3e8ff;
+}
+
+:is(.sanctuary-container, .arcane-page) .grid-two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+  margin-top: 8px;
+}
+
+:is(.sanctuary-container, .arcane-page) .lore-box {
+  background-color: rgba(13, 11, 18, 0.55);
+  border: 1px solid var(--arc-border);
+  padding: 10px 14px;
+}
+
+:is(.sanctuary-container, .arcane-page) .lore-box h4 {
+  margin: 0 0 6px 0;
+  font-size: 9pt;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--arc-gold);
+}
+
+:is(.sanctuary-container, .arcane-page) a.content-link {
+  background: rgba(212, 175, 55, 0.12) !important;
+  border: 1px solid var(--arc-gold-dim) !important;
+  color: var(--arc-gold) !important;
+  padding: 0 5px;
+}
+
+:is(.sanctuary-container, .arcane-page) a.content-link:hover {
+  background: var(--arc-gold) !important;
+  color: #0d0b12 !important;
+}
+
+:is(.sanctuary-container, .arcane-page) .arcane-footer {
+  margin-top: 24px;
+  padding-top: 12px;
+  border-top: 1px solid var(--arc-border);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 8pt;
+  color: var(--arc-muted);
+}

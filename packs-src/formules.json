@@ -1,0 +1,2756 @@
+[
+  {
+    "name": "La Cibation des Marches de l'Étoile de Mer",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 1,
+      "seuil": 20,
+      "support": "Objet",
+      "cibles": "Objet, Soi",
+      "portee": "10 mètres",
+      "duree": "Ka-Eau Passes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Chemin des Chemins (récit des étapes du périple méditerranéen)</p><p>Cette poudre dilue la matière pour y pratiquer des prises : lancée sur un mur, elle forme sur <strong>10 mètres</strong> des marches que l'alchimiste peut gravir sans difficulté. Chaque marche disparaît dès qu'il en retire le pied.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Détonation Foudroyante des Écuries de Jupiter",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 1,
+      "seuil": 20,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Feu mois",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Chemin des Chemins (description de la première transmutation)</p><p>Poudre orange très instable qui explose au contact de la victime avec une forte détonation, la rendant immédiatement <strong>sourde</strong> (n'entend plus que sa propre voix, ses pensées et les messages magiques). Surdité psychique et magique non soignable par la médecine.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Morsure des Crocs Solaires",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 1,
+      "seuil": 30,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Feu heures",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Ars Transmutatoria (visions fiévreuses sur l'éclat du soleil)</p><p>Jetée sur la peau nue de la victime, cette poudre jaune clair provoque au bout d'une heure d'atroces brûlures dès qu'elle s'expose au soleil : dégâts d'un feu de <strong>POT 10 par Passe</strong> (réduits de moitié par temps couvert, <strong>doublés le dimanche</strong>). Emmitouflée ou dans le noir, la victime est protégée.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Réduction du Prince Enseveli",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 1,
+      "seuil": 30,
+      "support": "Cible",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "1 individu",
+      "duree": "2d6 Passes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Char de Triomphe de l'Antimoine (notes sur l'ouverture de la colonne)</p><p>Poudre granuleuse couleur d'asphalte : projetée sur un individu, elle ouvre sous ses pieds des sables mouvants magiques qui l'engloutissent en une Passe jusqu'au buste (bras utilisables s'ils émergent), le retenant prisonnier pendant <strong>2d6 Passes</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Le Noircissement des Sept Murs Nuancés",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 1,
+      "seuil": 30,
+      "support": "Zone",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "30 mètres de rayon",
+      "duree": "1 heure",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> L'Aurore (préface de Linthaut décrivant la caverne noire)</p><p>Crée une épaisse fumée noire qui bloque la vue : <strong>-70 % à tous les jets de Vigilance</strong> pour ceux qui s'y trouvent ou regardent au travers (l'alchimiste est épargné). L'alchimiste peut déplacer le nuage à 1 m/s sur 30 m maximum.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Dissolution du Sel Double",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 1,
+      "seuil": 30,
+      "support": "Zone",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "1 individu (à moins de 100 m)",
+      "duree": "Jusqu'à hydratation",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> L'Aurore (gravure du semeur en son champ)</p><p>Gros cristaux gris projetés vers une cible à moins de 100 m : la victime est prise d'une soif immodérée et se déshydrate très vite. Elle doit réussir un <strong>jet de Résistance chaque Passe</strong> pour ne pas s'évanouir, jusqu'à ce qu'elle trouve à boire.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Congélation de la G",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 1,
+      "seuil": 40,
+      "support": "Zone",
+      "cibles": "Sim, Objet",
+      "portee": "5 mètres de diamètre",
+      "duree": "5 minutes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Notre-Dame de Paris (groupe de gargouilles orientées vers la demeure de Flamel)</p><p>Poudre grise très légère réduisant considérablement l'attraction terrestre dans la zone : les objets et les êtres y pèsent <strong>dix fois moins</strong> que la normale, rendant les sauts et efforts physiques pratiquement automatiques.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Le Gaz de la Coction de l'Œuf",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 1,
+      "seuil": 50,
+      "support": "Zone",
+      "cibles": "Sim",
+      "portee": "20 mètres de diamètre",
+      "duree": "1 minute",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Ars Magna (taches et marques d'usure sur la couverture)</p><p>Poudre bleutée jetée en l'air qui détruit l'atmosphère respirable dans la zone : les victimes sont soumises aux <strong>règles de l'asphyxie</strong> (elles peuvent sortir de la zone). L'alchimiste peut ménager des poches d'air pour ses compagnons.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Calcination du Feu Secret",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 1,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "10 mètres de diamètre",
+      "duree": "1 heure",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> L'Aurore (gravure d'une flamme gigantesque habitée de dragons)</p><p>Poudre rouge luisante enflammant toute matière inerte (hors peau et plantes, mais peut enflammer un vêtement) d'une flamme magique de <strong>POT 10</strong> qui ne se propage pas hors de la zone d'effet.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Larme de la Lune Bleue",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 1,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Jusqu'au prochain jeudi",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> L'Aurore (sceau de la dernière page)</p><p>Minuscules lunes bleues translucides qui mêlent les rêves passés de la victime à ses pensées : elle parle une langue incompréhensible et son <strong>Intelligence tombe à 5</strong>. Un jet d'Idée par jour lui permet de retrouver la raison jusqu'au lendemain.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Calcination Oculaire des Cendres d'Émeraude",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 1,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Lune jours",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Lexicon Alchemiae (remarques sur le secret absolu du Grand Œuvre)</p><p>Projetée dans les yeux de la victime, cette poudre aux éclats d'émeraude verdit progressivement ses pupilles et la rend totalement <strong>aveugle en un jour</strong> (incurable par la médecine conventionnelle, hors greffe complète).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Transformation de la Griffe Noire",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 1,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Soi",
+      "portee": "1 membre",
+      "duree": "1 heure",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Notre-Dame de Paris (large pierre de taille tombée dans le jardin)</p><p>Transforme un membre de l'alchimiste en patte de fauve aux griffes noires acérées : arme naturelle infligeant <strong>2 niveaux de dommages (POT = FOR)</strong>, permettant aussi de creuser ou d'éventrer une porte. Annulable avant terme par un <em>Dissolvant de Lune</em>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Réduction de l'Œuf d'Azoth",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 1,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Soi, Sim",
+      "portee": "1 individu",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Ars Magna (récit de la blessure du Christ par la lance)</p><p>Ingérée ou mise en contact avec le sang, cette poudre caustique désintègre tout corps étranger dans l'organisme (balle, éclat de lame...) et fait immédiatement récupérer <strong>3 niveaux de santé</strong> (effets secondaires : vomissements et rougeurs).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Calcination du Blason Philosophal",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 1,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "20 cm²",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Cercueil d'Ivoire (en saupoudrant le couvercle d'ivoire)</p><p>Répandue sur une inscription (gravure, parchemin, photo, support informatique...), cette poudre brouille les lettres pour rendre le texte totalement incompréhensible tout en lui conservant l'apparence d'un vrai texte.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Double Réduction de l'Émeraude",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 1,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu ou 500 kg",
+      "duree": "Concentration",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Notre-Dame de Paris (niche où Victor Hugo cacha un parchemin)</p><p>Réduit instantanément de <strong>moitié</strong> la taille d'un individu ou d'un objet (avec vêtements et possessions tenues en main) tant que l'alchimiste maintient sa concentration et localise la cible.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Le Dissolvant de Terre",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "eau",
+      "substance": "Poudre d'eau ou d'air",
+      "dosesDisponibles": 1,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "24 heures",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> De Alchemia (vertus des herbes et des pierres)</p><p>Interrompt tous les effets d'une formule de Terre d'Œuvre au Noir. Le Nephilim visé ne peut plus lancer de formule de Terre pendant 24 h, sauf réussite sur Ka-Air ou Ka-Eau de son athanor × 1.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Voile Noire du Navire de Thésée",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 1,
+      "seuil": 40,
+      "support": "Cible",
+      "cibles": "Soi",
+      "portee": "L'alchimiste",
+      "duree": "30 minutes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> De Alchemia (discours sur les ténèbres)</p><p>Jetée au-dessus de sa tête, la poudre dote l'ombre de l'alchimiste de grandes ailes et lui permet de se déplacer à <strong>60 km/h</strong> tout en paraissant marcher normalement aux yeux humains (seule la vision-Ka décèle sa vitesse).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Désintégration de l'Huile des Profondeurs Saturnales",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 1,
+      "seuil": 80,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "20 kg",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> De Alchemia (étude de roches ramenées d'Orient)</p><p>Désintègre définitivement le pétrole, ses dérivés ou tout objet entier en plastique d'au plus 20 kg (bruit de succion différé de Ka-Terre minutes). Inefficace sur le plastique magique (-1d6 en Feu pendant 2d10 Passes).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Calcination Miroitante du Mercure d'Érudition",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 1,
+      "seuil": 40,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "Ka-Air mots",
+      "duree": "1 heure (message définitif)",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> De Alchemia (préceptes aux amoureux de la science)</p><p>Projetée sur du métal ou de la pierre en prononçant un message, la poudre le grave par corrosion spontanée de façon absolument <strong>indélébile et indestructible</strong>, même par la magie.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Refroidissement des Neiges Éternelles du Séjour d'Hermès",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 1,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Lune Passes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> De Alchemia (passage sur le cours du temps)</p><p>Couvre la victime d'une couche de glace qui l'immobilise en une Passe et lui inflige des dommages de froid (1d4/tour en 1E, soit <strong>1 niveau de dommage</strong> en 2E). Peut aussi conserver un cadavre.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Dissolvant d'Air",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Poudre de terre ou de lune",
+      "dosesDisponibles": 1,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "24 heures",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Char de Triomphe de l'Antimoine (gaz nocifs)</p><p>Interrompt tous les effets d'une formule d'Air d'Œuvre au Noir. Le Nephilim visé ne peut plus lancer de formule d'Air pendant 24 h, sauf réussite sur Ka-Lune ou Ka-Terre de son athanor × 1.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Calcination des Porteurs de Fléau",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 1,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Eau heures",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Char de Triomphe de l'Antimoine (sermon à l'Électeur de Mayence)</p><p>Élimine complètement tout sentiment d'hostilité et d'agressivité chez la victime, qui juge de manière purement rationnelle que la violence est inutile tout en restant lucide sur les enjeux.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Incinération de l'Ancestre Souverain",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 1,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "1 document occulte",
+      "duree": "Ka-Air années",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Char de Triomphe de l'Antimoine (motifs énochéens de la couverture)</p><p>Réduit en cendres inaltérables un document ou focus réellement magique tout en préservant son contenu intact dans les cendres : un alchimiste connaissant la <em>Résurrection du Souverain en Gloire</em> (Œuvre au Blanc) pourra les relire.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Cuisson Spectrale du Composant Perdu",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 1,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Lune heures",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Char de Triomphe de l'Antimoine (alimentation de l'athanor)</p><p>Génère une douleur atroce dans un membre amputé ou imaginaire (troisième bras, cornes...). Chez les Selenim, perturbe la manifestation des aspects de l'Imago (coût supplémentaire en Ka-Lune Noire).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Dissolvant de Lune",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "feu",
+      "substance": "Poudre de feu ou d'air",
+      "dosesDisponibles": 1,
+      "seuil": 80,
+      "support": "Cible",
+      "cibles": "Humains uniquement",
+      "portee": "1 individu",
+      "duree": "24 heures",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Chemin des Chemins (figures sinueuses)</p><p>Interrompt tous les effets d'une formule de Lune d'Œuvre au Noir (ne fonctionne pas sur un Nephilim). Permet aussi de bloquer un rêve ou cauchemar récurrent chez un humain (jet de Ka-Soleil).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Noircissement des Éléments Primordiaux",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 1,
+      "seuil": 70,
+      "support": "Objet",
+      "cibles": "Objet, Sim",
+      "portee": "10 kg",
+      "duree": "Ka-Terre minutes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Chemin des Chemins (rappel du procès)</p><p>Poudre incolore et inodore empoisonnant jusqu'à 10 kg d'aliments (active 1 heure) : inflige de violents spasmes et douleurs (1d6/mn en 1E, soit <strong>1 niveau/mn</strong> en 2E). Se réfugier en pleine nature vierge met le poison en sommeil jusqu'à expiration.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Désintégration de la Crypte Cristalline",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 1,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "20 kg",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Chemin des Chemins (visite aux souffleurs de verre de Naples)</p><p>Désintègre instantanément un objet entier en verre ou cristal d'au plus 20 kg (un fracas de verre brisé retentit Ka-Air minutes plus tard). Inefficace sur le verre magique (-1d6 en Air pendant 2d10 Passes).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Dissolvant de Feu",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "lune",
+      "substance": "Poudre de lune ou d'eau",
+      "dosesDisponibles": 1,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Soi, Sim",
+      "portee": "1 individu",
+      "duree": "24 heures",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> De Sulphure (passage sur l'orfèvrerie alchimique)</p><p>Interrompt tous les effets d'une formule de Feu d'Œuvre au Noir, empêche la cible de lancer une formule de Feu (sauf Ka-Lune ou Ka-Eau d'athanor × 1) et l'immunise aux effets naturels du feu pendant 24 h.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Désintégration du Séjour du Dormeur du Terreau",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 1,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "1 m de diamètre et de profondeur",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> De Sulphure (évasion de prison)</p><p>Fait disparaître définitivement un volume de sol meuble (terre, sable, humus ; hors roche dure et terre magique), créant instantanément une fosse d'1 m × 1 m.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Réduction des Esprits Ignés",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 1,
+      "seuil": 30,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "1 mètre de diamètre",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> De Sulphure (auréoles pourpres des pages)</p><p>Éteint complètement un foyer non magique dans un cercle d'1 m de diamètre en Ka-Eau secondes. Inefficace sur un feu magique (-1d6 en Eau pendant 2d10 Passes).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Évaporation du Charbon Nocturne",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 1,
+      "seuil": 30,
+      "support": "Cible",
+      "cibles": "Soi",
+      "portee": "1 individu",
+      "duree": "10 minutes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> De Sulphure (trajets clandestins en Europe)</p><p>Saupoudrée sur soi ou ses vêtements (3 Passes), cette poudre octroie <strong>+60 % en Discrétion</strong> tant que l'alchimiste reste dans l'ombre (laisse de minuscules traces décelables sur réussite critique en vision-Ka).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Putréfaction de l'Aile de Corbeau",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 1,
+      "seuil": 90,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> De Sulphure (armature de cuivre)</p><p>Provoque la décomposition lente et indolore d'un être vivant : plaques noires en forme d'ailes, odeur de cadavre, croassements, puis mort par putréfaction complète au bout de <strong>6 jours</strong>.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Dissolvant d'Eau",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Poudre de terre ou de feu",
+      "dosesDisponibles": 1,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Soi, Sim",
+      "portee": "1 individu",
+      "duree": "24 heures",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Ars Transmutatoria (notes sur la soif du Christ)</p><p>Interrompt tous les effets d'une formule d'Eau d'Œuvre au Noir, empêche la cible de lancer une formule d'Eau (sauf Ka-Terre ou Ka-Feu d'athanor × 1) et l'empêche même d'être mouillée pendant 24 h.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Désintégration du Fils du Cèdre",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 1,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "20 kg",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Ars Transmutatoria (description de la croix)</p><p>Désintègre instantanément un objet entier en bois d'au plus 20 kg (bruit de scierie différé de Ka-Terre minutes). Inefficace sur le bois magique (-1d6 en Terre pendant 2d10 Passes).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Obsèques du Chambellan du Palais d'Hermès",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 1,
+      "seuil": 30,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Air mois",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Ars Transmutatoria (interprétation de la mise au tombeau)</p><p>Rend immédiatement la victime totalement <strong>muette</strong>, incapable d'émettre le moindre son pendant Ka-Air mois (incurable par la médecine).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Calcination Funéraire des Couronnes de Perséphone",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 1,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "1 mètre de diamètre",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Ars Transmutatoria (texture des pages)</p><p>Flétrit et détruit définitivement tout végétal non magique dans un cercle d'1 m de diamètre, laissant le sol nu. Inefficace sur les végétaux magiques (-1d6 en Lune pendant 2d10 Passes).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Désintégration de l'Autel du Golem",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 1,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "20 kg",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Lexicon Alchemiae (rapports Alchimie / Kabbale et origine du Golem)</p><p>Désintègre instantanément un objet entier en pierre de taille d'au plus 20 kg (bruit d'écroulement différé de Ka-Terre minutes). Inefficace sur la pierre magique (-1d6 en Terre pendant 2d10 Passes).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Évaporation des Fondations du Château Adamique",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 1,
+      "seuil": 20,
+      "support": "Cible",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "1 individu",
+      "duree": "Ka-Air Passes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Lexicon Alchemiae (note sur les premiers souffleurs)</p><p>Détruit le sens de l'équilibre de la victime : elle s'effondre au sol et ne peut plus se relever (le sol lui semble onduler), tout en pouvant agir depuis le sol.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Liquéfaction des Atours du Souffleur",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 1,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Soi, Objet",
+      "portee": "5 kg",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Lexicon Alchemiae (précis sur l'apparat des alchimistes)</p><p>Fait fondre et disparaître définitivement les vêtements ordinaires d'un individu (jusqu'à 5 kg), le laissant nu. Demi-effet seulement sur les armures ou combinaisons renforcées.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Infiltration du Bain sous la Crux",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 1,
+      "seuil": 10,
+      "support": "Cible",
+      "cibles": "Objet, Sim",
+      "portee": "1 mètre de diamètre",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Lexicon Alchemiae (dispersion des cinq de l'Alliage)</p><p>Assèche instantanément un objet, un récipient ou la surface d'un être vivant en faisant disparaître toute eau ou liquide aqueux non magique dans un diamètre d'1 m.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Dispersion des Scories de l'Humus",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 1,
+      "seuil": 70,
+      "support": "Objet",
+      "cibles": "Objet, Sim",
+      "portee": "5 kg",
+      "duree": "Définitif",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Cercueil d'Ivoire (épaisseur du velours)</p><p>Élimine tout poison ou polluant artificiellement introduit dans une matière inerte (nourriture, carré de terre ; ne fonctionne pas sur les toxines naturelles). Si la matière n'était pas empoisonnée, 50 % de chances qu'elle se change en amas putrescent.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Bain-Marie Suffocatoire de Thétis",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 1,
+      "seuil": 10,
+      "support": "Objet",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Eau Passes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Cercueil d'Ivoire (gravure de la baignade d'Aphrodite)</p><p>Versée dans un aliment ou une boisson, cette poudre transparente inflige à qui l'ingère les convulsions et les dommages d'une <strong>noyade magique</strong> sans la moindre trace d'eau dans les poumons.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Extinction des Hérauts Stellaires",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 1,
+      "seuil": 40,
+      "support": "Zone",
+      "cibles": "Objet",
+      "portee": "5 mètres de diamètre",
+      "duree": "Ka-Feu minutes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Cercueil d'Ivoire (gravure d'un soleil éclaté)</p><p>Éteint toutes les sources lumineuses (lampes, torches, phosphorescences) dans la zone jusqu'à expiration de la durée (hors lumière du jour en plein air).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Baiser de l'Impératrice Aimante",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 1,
+      "seuil": 80,
+      "support": "Objet",
+      "cibles": "Sim, Nep",
+      "portee": "1d3 couteaux (max 10 m)",
+      "duree": "1 Passe",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Le Cercueil d'Ivoire (dessin d'épée sur les pièces)</p><p>Projetée sur 1 à 3 armes blanches posées (lame ≤ 30 cm), elle les projette vers une cible désignée à 10 m max. : <strong>70 %</strong> pour 1 lame, <strong>40 %</strong> pour 2, <strong>20 %</strong> pour 3.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Liquéfaction des Prétendants au Flambeau",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 1,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "1 individu",
+      "duree": "Ka-Eau heures",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Ars Magna (discours de Lulle aux rois)</p><p>Plonge la victime dans le doute et le stress, annihilant ses facultés de commandement, de stratégie et de prise d'initiative pendant Ka-Eau heures.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Combustion des Petits Particuliers",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 1,
+      "seuil": 20,
+      "support": "Cible",
+      "cibles": "Objet, Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Feu Passes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Ars Magna (altercations à Montpellier)</p><p>Couvre spectaculairement les vêtements de la victime de flammes (effroi important), mais n'inflige que de faibles dommages (1d3/tour en 1E, soit <strong>1 niveau max.</strong> en 2E, protections applicables).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Crachat de la Lune Rouge",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 1,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "5 minutes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Ars Magna (récit de l'expérience mystique de Lulle)</p><p>Chaque Passe, la victime doit réussir un <strong>jet d'Idée</strong> sous peine de basculer dans un délire temporel et de rejouer exactement ce qu'elle faisait trois mois plus tôt à la même date.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Congélation de la Pierre Vive",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 1,
+      "seuil": 30,
+      "support": "Cible",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "1 individu",
+      "duree": "5 minutes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> L'Aurore (planche du géant aux pieds enfoncés dans le sol)</p><p>Transforme les pieds de la victime en deux blocs de pierre noire de <strong>50 kg chacun</strong> : elle doit réussir un jet de <strong>FOR × 2</strong> pour faire le moindre pas.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Homme Double Igné",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 1,
+      "seuil": 90,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "1 heure",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Notre-Dame de Paris (relief évoquant les Enfers)</p><p>Crée à côté d'une cible (autre que soi-même) un double humanoïde enflammé possédant exactement ses caractéristiques, qui obéit oralement à l'alchimiste pendant une heure avant de tomber en cendres.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Purification Saphirique du Débat des Anges",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 1,
+      "seuil": 80,
+      "support": "Zone",
+      "cibles": "Objet, Sim",
+      "portee": "10 mètres de diamètre",
+      "duree": "Ka-Air minutes",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Notre-Dame de Paris (assemblée d'anges peints à la voûte)</p><p>Installe un <strong>silence absolu</strong> dans un cercle de 10 m : aucun son n'en sort. Les personnes à l'intérieur croient continuer à s'entendre (sauf l'alchimiste et les Nephilim qu'il désigne, qui perçoivent le silence).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Sublimation de l'Or Potable",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 2,
+      "seuil": 10,
+      "support": "Objet",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Prochain lundi",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Flûte Enchantée (l'accueil des trois dames à Tamino)</p><p>Versée dans un liquide bu immédiatement, cette poudre dorée guérit en une minute <strong>tous les niveaux de santé perdus</strong> quelle que soit la blessure, mais abaisse définitivement la <strong>CON du simulacre de -1</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Floraison des Ronces de Quartz",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 2,
+      "seuil": 20,
+      "support": "Objet",
+      "cibles": "Sim",
+      "portee": "5 mètres de diamètre",
+      "duree": "Ka-Terre Passes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Miroir d'Alchimie (diatribe contre l'obscurantisme)</p><p>Jetée au sol, cette poudre de quartz noir fait surgir une haie de ronces magiques d'1 m de haut qui attaque toute créature à portée : <strong>40 %</strong>, <strong>1 niveau de dommage (POT 10)</strong> par attaque.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Répansion de la Pierre Moussue",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Ambre de terre",
+      "dosesDisponibles": 2,
+      "seuil": 30,
+      "support": "Zone",
+      "cibles": "Objet",
+      "portee": "20 m²",
+      "duree": "Ka-Terre jours",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Les Demeures Philosophales (porte du Manoir de la Salamandre à Lisieux)</p><p>Couvre jusqu'à 20 m² d'une mousse verte qui englue et ralentit fortement tout intrus, tout en avertissant mentalement l'alchimiste par un glougloutement audible jusqu'à <strong>1 km</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Révélation du Langage des Oiseaux",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Vapeur d'air",
+      "dosesDisponibles": 2,
+      "seuil": 30,
+      "support": "Objet",
+      "cibles": "Objet",
+      "portee": "Le document",
+      "duree": "5 minutes la page",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Nouvelle Lumière Chymique (invocation en langue des oiseaux)</p><p>Inhalée puis soufflée sur un texte codé, cette vapeur permet d'entendre mentalement sa traduction (5 mn par page ; la difficulté dépend du POT du code). Ne révèle pas la méthode de codage.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Séparation Sommaire du Crucifié",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 2,
+      "seuil": 40,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Feu mois",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Miroir d'Alchimie (désunion de l'Alchimie, physique et médecine)</p><p>Ampute net et sans perte de santé une partie du corps tirée sur <strong>1d6</strong> (1 : main droite, 2 : main gauche, 3 : nez et oreilles, 4 : pied droit, 5 : pied gauche, 6 : organes génitaux). Le membre repousse en quelques secondes à la fin de la durée.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "L'Eau de Vie du Métal Ensommeillé",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 40,
+      "support": "Cible",
+      "cibles": "Soi",
+      "portee": "1 individu",
+      "duree": "1 heure",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Flûte Enchantée (agression de Monostatos contre Pamina)</p><p>Transforme les vêtements de l'alchimiste en une armure souple de vif-argent lui conférant <strong>3 niveaux de protection</strong> contre tous les chocs et dommages physiques (ne protège pas contre les dommages magiques).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Mutation du Chien de l'Enfer",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Animal",
+      "portee": "1 individu",
+      "duree": "Prochain jeudi",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Flûte Enchantée (poursuite du serpent blanc)</p><p>Fait pousser sur un mammifère quadrupède une seconde tête démoniaque qui obéit à un ordre de l'alchimiste : <strong>+1 niveau Indemne</strong>, <strong>Attaque 60 %</strong>, morsure 1re tête <strong>1 niveau (POT 12)</strong>, 2e tête <strong>3 niveaux (POT 15)</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "L'Absorption de l'Orage Nomade",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "5 mètres de diamètre",
+      "duree": "Ka-Terre minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Monade Hiéroglyphique (effets de la pierre noire en plein orage)</p><p>Capte et coupe tout flux électrique non magique dans la zone (appareils, câbles, poteaux). Tant que la formule dure, toucher la poudre électrocute la cible (<strong>POT 20</strong>, résistance Ka-Feu ou CON). Inefficace sur l'électricité magique (l'alchimiste subit <strong>2 niveaux de dommages magiques</strong>).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Consécration Marine du Dauphin",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Liqueur d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Eau minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Rosaire des Philosophes (traversée de la Méditerranée)</p><p>Couvre la peau d'écailles bleutées : <strong>+40 % en Nager</strong>, <strong>+50 % en Discrétion sous l'eau</strong> et <strong>2 niveaux de protection naturelle</strong>. En contrepartie, la peau très glissante inflige <strong>-30 %</strong> à toute compétence requérant des gestes précis.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Sublimation Mystique de la Déesse Voilée",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 2,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "20 kg ou 2 m de diamètre",
+      "duree": "Ka-Lune minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Monade Hiéroglyphique (lamelle extraite de la pierre noire)</p><p>Rend un objet entier invisible (perceptible en vision-Ka, reste matériel). Une arme invisible est maniée à <strong>-30 %</strong> mais l'adversaire subit <strong>-50 % en Esquive/Parade</strong>. Inefficace sur un objet magique (-1d6 en Lune pendant 2d10 Passes).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Purification des Démons Métalliques",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 80,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "1 arme métallique",
+      "duree": "Ka-Eau minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Monade Hiéroglyphique (symbolisme de l'épée)</p><p>Ôte toute dangerosité à une arme majoritairement métallique (enraye une arme à feu, émousse une lame) : ses dommages sont <strong>réduits de 3 niveaux</strong> jusqu'à la fin de la formule.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Fugue Transmatérielle du Voleur de Lune",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Métal de lune",
+      "dosesDisponibles": 2,
+      "seuil": 80,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "20 kg",
+      "duree": "Définitif",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Ange à la Fenêtre de l'Occident (couloirs labyrinthiques du palais)</p><p>Permute définitivement l'emplacement de deux objets de max. 20 kg chacun (l'un touché avec le métal, l'autre pointé à vue) dans un flash aveuglant visible par tous.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Sublimation Éolienne du Maistre Astral",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 2,
+      "seuil": 90,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "20 kg ou 2 m de diamètre",
+      "duree": "Ka-Air minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Monade Hiéroglyphique (discours de l'Ange Uriel à John Dee)</p><p>Rend un objet entier (ex. une porte) totalement <strong>immatériel</strong> sans changer son aspect extérieur : tout le monde peut le traverser à n'importe quelle vitesse. Inefficace sur un objet magique (-1d6 en Air pendant 2d10 Passes).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Sublimation de l'Œil de Tar",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 2,
+      "seuil": 90,
+      "support": "Cible",
+      "cibles": "Soi",
+      "portee": "500 mètres",
+      "duree": "Ka-Air heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Flûte Enchantée (arrivée de Sarastro)</p><p>Frottée sur les yeux, cette poudre fait apparaître un troisième œil sur le front de l'alchimiste qui <strong>voit à travers toute matière</strong> jusqu'à 500 m et enregistre mentalement tout ce qu'il observe pendant la durée d'effet.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Larmes Fatales de l'Égérie Bohémienne",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Poudre de feu",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "1 Passe",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Monade Hiéroglyphique (description physique de Kelly)</p><p>Éclats d'émeraude coupants comme des rasoirs (blesserait le lanceur à mains nues) qui frappent systématiquement le visage de la cible, la défigurant grièvement (4d6 en 1E, soit <strong>3 à 4 niveaux de dommages</strong> en 2E).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Fluidification Aqueuse de la Membrane",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 80,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "20 kg ou 2 m de diamètre",
+      "duree": "Ka-Eau minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Miroir d'Alchimie (sur l'un des miroirs surmontant le texte)</p><p>Rend un objet entier fluide comme une bulle de savon (vision-Ka uniquement) que l'on peut traverser très lentement. Toute opération magique ou mouvement brusque brise le fluide et met fin à la formule.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Ébullition du Vaisseau Fugitif",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Poudre d'air",
+      "dosesDisponibles": 2,
+      "seuil": 30,
+      "support": "Cible",
+      "cibles": "Soi plus Sim, Nep",
+      "portee": "L'alchimiste + 2 individus",
+      "duree": "Ka-Air heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Miroir d'Alchimie (vents gonflant les voiles du navire)</p><p>Crée un nuage épais portant jusqu'à trois personnes au gré du vent (max. 40 km/h). À expiration, le nuage redescend brutalement et se volatilise.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Décomposition Évangélique de l'Élu",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "1 cadavre",
+      "duree": "Définitif",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Miroir d'Alchimie (dragons dévorant les navigateurs)</p><p>Répandue sur un cadavre, la poudre se change en asticots qui réduisent le corps en un petit tas de terre en quelques secondes (vêtements et objets intacts).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Purification Ingestive du Jardin des Roses",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Liqueur de terre",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Définitif",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Chute d'Icare (sillon du laboureur)</p><p>Neutralise infailliblement tout poison matériel (quel que soit son POT ; hors poisons magiques). Effet inverse sur les Selenim : inflige de vives souffrances (2d6 en 1E / <strong>2 niveaux</strong> en 2E) et une odeur d'humus les trahissant pendant 3 h.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Absorption Lazarienne du Baiser au Lépreux",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Liqueur de terre",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Définitif",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Chute d'Icare (silhouette du berger)</p><p>Guérit totalement toute maladie après trois jours de violents spasmes et nausées suivis d'un bref instant de lévitation.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Mutation Labiale de l'Art de Musique",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Liqueur d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 20,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Eau heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Chute d'Icare (pêcheur au bord de l'eau)</p><p>Aspergée sur une cible pendant que l'alchimiste touche un animal, cette liqueur remplace la voix de la victime par le cri de cet animal.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Cuisson du Nitrate Fermenté",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Liqueur de feu",
+      "dosesDisponibles": 2,
+      "seuil": 30,
+      "support": "Cible",
+      "cibles": "Objet, Sim",
+      "portee": "10 kg ou 1 individu",
+      "duree": "Ka-Feu minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Chute d'Icare (soleil surplombant le paysage)</p><p>Fait grimper la température d'un objet de +20 °C par Passe sans l'endommager (le rendant impossible à tenir pour autrui) ou porte l'épiderme d'un individu à 60–70 °C sans douleur.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Cristallisation du Cercueil de Verre",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Liqueur d'air",
+      "dosesDisponibles": 2,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "Ka-Air kg",
+      "duree": "Définitif",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Chute d'Icare (voiles du navire)</p><p>Transforme définitivement un objet entier (max. Ka-Air kg) en verre parfaitement transparent et extrêmement fragile (ex. serrure, porte de coffre, arme à feu).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Larme de la Princesse Chagrine",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Liqueur de lune",
+      "dosesDisponibles": 2,
+      "seuil": 10,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Lune heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Chute d'Icare (écume des vagues)</p><p>Bue par la victime, cette liqueur vert pâle la plonge dans une profonde amertume mélancolique : elle sanglote en racontant les échecs de son passé pendant Ka-Lune heures.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Récolte de la Rosée du Matin",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Liqueur de terre",
+      "dosesDisponibles": 2,
+      "seuil": 90,
+      "support": "Cible",
+      "cibles": "Soi",
+      "portee": "L'alchimiste",
+      "duree": "Jusqu'à l'aube suivante",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Rosaire des Philosophes (contour des pétales de rose)</p><p>Pratiquée uniquement le vendredi à l'aube : rajeunit l'alchimiste d'une dizaine d'années jusqu'à l'aube suivante. Plus de deux utilisations par mois infligent automatiquement +1 % de Khaïba et un test de Khaïba.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Résurrection de la Dépouille du Lycaon d'Apollon",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Liqueur de terre",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Objet animal/végétal",
+      "portee": "30 kg max.",
+      "duree": "Ka-Terre jours",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Rosaire des Philosophes (reconstitution après dissolution)</p><p>Redonne temporairement vie et forme d'origine à un objet en bois, cuir, laine ou fourrure (une table pousse des racines, un manteau de fourrure attaque son porteur...).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Métamorphose de l'Animalcule Incendié",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Liqueur de feu",
+      "dosesDisponibles": 2,
+      "seuil": 80,
+      "support": "Cible",
+      "cibles": "Animal",
+      "portee": "1 individu",
+      "duree": "Ka-Feu heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Rosaire des Philosophes (hommage au chat Ignatius)</p><p>Confère temporairement une posture et des aptitudes humanoïdes (station debout, préhension, parole rudimentaire) à un animal tout en conservant ses appendices et facultés naturelles.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Cristallisation Angélique d'Icare",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Liqueur d'air",
+      "dosesDisponibles": 2,
+      "seuil": 80,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Air minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Rosaire des Philosophes (évaporation dans l'alambic)</p><p>Couvre la victime de plumes blanches (ne permet pas de voler), lui faisant perdre une action et lui infligeant <strong>-30 % aux compétences de gestes précis</strong>.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Solution des Grouillants à Carapace",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Liqueur de lune",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Insectes",
+      "portee": "1 insecte",
+      "duree": "10 minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Rosaire des Philosophes (récit d'un cauchemar)</p><p>Fait grandir un insecte jusqu'à la taille d'un chat tout en conservant proportionnellement ses capacités naturelles (force d'une fourmi, dard d'une abeille...).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Dislocation des Mains des Amantes d'Antan",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Métal de terre",
+      "dosesDisponibles": 2,
+      "seuil": 30,
+      "support": "Le sol",
+      "cibles": "Objet",
+      "portee": "10 mètres de diamètre",
+      "duree": "Ka-Terre heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Ange à la Fenêtre de l'Occident (rêveries de Dee au balcon)</p><p>Enterré près d'un arbre, déclenche un automne artificiel qui repousse les créatures magiques de Feu, inflige <strong>-2d6</strong> aux opérations magiques de Feu, et permet à l'alchimiste de commander un tourbillon de feuilles mortes pendant une semaine.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Onction du Saint Crème de l'Ombilic Chloryque",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Métal d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Sim, Nep",
+      "portee": "1 individu",
+      "duree": "Ka-Feu heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Ange à la Fenêtre de l'Occident (conversations avec l'empereur)</p><p>Déposé sur le front d'un compagnon, garantit sa loyauté absolue : s'il trahit ou désobéit, le métal devient un acide brûlant son cerveau (2d6 en 1E / <strong>3 niveaux de dommages</strong> en 2E, mort sous 5 mn sans soin).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Consomption des Gueules de Sable",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Métal de feu",
+      "dosesDisponibles": 2,
+      "seuil": 20,
+      "support": "Cible",
+      "cibles": "Feu",
+      "portee": "Ka-Feu m de diamètre",
+      "duree": "Ka-Feu heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Ange à la Fenêtre de l'Occident (description du Lion hermétique)</p><p>Mêlé à un feu existant, permet d'en prolonger la durée et d'en amplifier les flammes d'un geste des mains jusqu'aux limites de la portée.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Dissolution des Rumeurs Éthérées",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Métal d'air",
+      "dosesDisponibles": 2,
+      "seuil": 40,
+      "support": "Cible",
+      "cibles": "Sim, Nep",
+      "portee": "1 individu",
+      "duree": "Ka-Air minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Ange à la Fenêtre de l'Occident (description de la fenêtre)</p><p>Absorbé par la peau de la victime, permet à l'alchimiste de contrôler sa respiration (asphyxie, apaisement ou apnée prolongée).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Cercle Évanescent du Chaudron de Bronze",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Métal de feu",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Feu",
+      "portee": "Ka-Feu m de diamètre",
+      "duree": "Ka-Feu minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Ange à la Fenêtre de l'Occident (incendie de l'évasion de Kelly)</p><p>Permet de circonscrire un incendie par une barrière invisible (30 s par tour) ou d'immobiliser totalement un brasier en sautant au cœur des flammes sans brûler.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Transmission des Croiseurs Forestiers",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Métal de terre",
+      "dosesDisponibles": 2,
+      "seuil": 30,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "1d3 végétaux",
+      "duree": "Ka-Terre Passes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Figures Hiéroglyphiques (texture d'écorce des lettrines)</p><p>Anime et place sous le contrôle concentré de l'alchimiste <strong>1d3 arbres ou plantes</strong> (déplacement, entrave, frappe à 20–40 %).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Émission des Bestes Métallifères",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Métal de terre",
+      "dosesDisponibles": 2,
+      "seuil": 40,
+      "support": "Le sol",
+      "cibles": "Objet",
+      "portee": "50 kg max.",
+      "duree": "Ka-Terre Passes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Figures Hiéroglyphiques (gargouilles de la Tour Saint-Jacques)</p><p>Modelé en glaise sur le sol naturel, le métal s'anime en 10 mn sous forme d'un animal réel (téléporté depuis son lieu d'origine) qui obéit à l'alchimiste tant que sa vie n'est pas en danger.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Fusion des Ambassadeurs Léonins",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Métal d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Message",
+      "cibles": "Nep",
+      "portee": "Illimitée",
+      "duree": "Message : Ka-Feu j / Lions : Ka-Feu Passes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Figures Hiéroglyphiques (cuivre de la couverture)</p><p>Encre métallique sur support noble transformant une convocation en emblème de deux lions verts. Tout Nephilim qui le voit comprend le rendez-vous et doit s'y rendre, sous peine d'être attaqué à l'heure dite par les deux lions (vision-Ka uniquement, <strong>Morsure 60 %</strong>, 2d10 en 1E / <strong>3 niveaux</strong> en 2E).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Élection du Roi de Dorure",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Métal de feu",
+      "dosesDisponibles": 2,
+      "seuil": 10,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Feu heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Figures Hiéroglyphiques (envoi d'Abraham le Juif)</p><p>Roche en étoile placée dans les mains d'un candidat : elle se désagrège s'il est effectivement le plus apte ou le chef légitime d'un groupe.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Projection de l'Arsenic Sépulcral",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Métal de lune",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 000 km",
+      "duree": "1 an",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Figures Hiéroglyphiques (arche du Cimetière des Innocents)</p><p>Si la personne touchée se trouve en danger de mort dans l'année, l'alchimiste reçoit une vision mentale d'une seconde par ses yeux, tandis que la victime voit le visage de l'alchimiste (qui la hantera en rêve jusqu'à le retrouver).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Verbe Indélétère des Beaux Clercs",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Métal d'air",
+      "dosesDisponibles": 2,
+      "seuil": 20,
+      "support": "Cible",
+      "cibles": "Sim, Nep",
+      "portee": "1 individu",
+      "duree": "INT de la victime (en jours)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Figures Hiéroglyphiques (récit de la trouvaille du livre)</p><p>Au contact du métal, l'alchimiste prononce une phrase (max. l'âge du simulacre en mots) qui s'implante durablement dans l'esprit de la victime pendant un nombre de jours égal à son INT, sans qu'elle en connaisse l'origine.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Évaporation des Humeurs Antiques",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Vapeur de terre",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "20 kg",
+      "duree": "Instantanée",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Splendor Solis (soleil rouge au-dessus d'un marécage)</p><p>Baigne un objet de volutes vertes pour révéler au choix l'un de trois moments : sa fabrication, une naissance/mort liée à l'objet, ou son contact passé avec une créature magique (max. 3 fois par objet).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Sublimation des Stellaires de l'Autre Graal",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Vapeur d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Nep, Sel, Objet",
+      "portee": "1 individu ou 1 m",
+      "duree": "Ka-Eau secondes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Splendor Solis (Adepte portant un matras)</p><p>Vapeur turquoise qui prend la couleur du Ka-élément dominant d'un Nephilim proche (même sans transmutation) ou révèle la nature élémentaire du Ka d'un objet.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Exaltation de l'Épervier de Braise",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Vapeur de feu",
+      "dosesDisponibles": 2,
+      "seuil": 30,
+      "support": "Zone",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "10 mètres de diamètre",
+      "duree": "Jusqu'à la fin du combat",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Splendor Solis (guerrier dressé sur deux fontaines)</p><p>Révèle instantanément la tactique et les embuscades des combattants dans la zone ; si leur seule tactique est de foncer, l'alchimiste agit automatiquement en premier jusqu'à la fin du combat.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Évaporation des Scories Spirites",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Vapeur d'air",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "La tête d'un individu",
+      "duree": "1 minute",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Splendor Solis (couple de la reine-lune et du roi-soleil)</p><p>Répandue autour de la tête d'une cible, la vapeur projette comme dans une boule de cristal des scènes subjectives des <strong>douze dernières heures</strong> vécues par la victime.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Ébullition du Secret Abyssal",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Vapeur de lune",
+      "dosesDisponibles": 2,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Sim défunt",
+      "portee": "1 cadavre (ou crâne)",
+      "duree": "1 minute",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Splendor Solis (soleil d'or sur un écu bleu)</p><p>Inhalée puis expirée dans la bouche d'un mort (quel que soit l'âge du cadavre ou du crâne), fait prononcer au défunt sa dernière phrase.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Rumeurs Ammoniaques de l'Envieux",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Vapeur de lune",
+      "dosesDisponibles": 2,
+      "seuil": 30,
+      "support": "Cible",
+      "cibles": "Sim, Nep",
+      "portee": "1 individu",
+      "duree": "1 minute",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Splendor Solis (ange royal accueillant une créature noire)</p><p>Soufflée au visage d'un interlocuteur : s'il ment ou fait preuve d'hypocrisie dans la minute, de minuscules champignons et lichens poussent instantanément entre eux.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Précipitation des Éclats Aurifères",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Vapeur de terre",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Zone",
+      "cibles": "Objet",
+      "portee": "500 mètres",
+      "duree": "2 minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Nouvelle Lumière Chymique (l'aimant au centre caché)</p><p>Vapeur visible uniquement en vision-Ka qui file en flèche vers le plus proche <strong>Plexus</strong> dans les 500 m (quel que soit son élément). Si aucun Plexus n'est actif, octroie +1d6 en Terre sur la prochaine formule dans l'heure.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Dislocation des Horizons d'Enluminure",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Vapeur de terre",
+      "dosesDisponibles": 2,
+      "seuil": 30,
+      "support": "Soi",
+      "cibles": "Objet",
+      "portee": "500 m",
+      "duree": "30 minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Nouvelle Lumière Chymique (progression de l'Occident vers l'Orient)</p><p>Inhalée, met l'alchimiste en phase avec les éléments naturels du paysage et octroie <strong>+40 % en Orientation</strong> pour localiser un repère naturel (source, rocher, arbre...).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Exhalaison de l'Odeur de Sainteté",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Vapeur d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Objet",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "1 objet personnel",
+      "duree": "Instantané",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Nouvelle Lumière Chymique (union du mari rouge et de l'épouse blanche)</p><p>Répandue sur un objet cher à un individu (en se concentrant sur lui), la vapeur se colore pour révéler sa nature : <strong>dorée</strong> (humain), couleur du <strong>Ka dominant</strong> (Nephilim) ou <strong>noire</strong> (Selenim).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Intuition des Effluves Passionnels",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Vapeur de feu",
+      "dosesDisponibles": 2,
+      "seuil": 20,
+      "support": "Objet",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "1 objet (max. 50 kg)",
+      "duree": "Instantané",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Nouvelle Lumière Chymique (digestion de l'Alkaest au bois de cèdre)</p><p>Soufflée sur un objet, fait ressentir à l'alchimiste les émotions et passions dominantes de la dernière personne qui l'a tenu en main.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Oblitération de l'Emblème Charitable",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Vapeur de lune",
+      "dosesDisponibles": 2,
+      "seuil": 40,
+      "support": "Objet",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "1 page",
+      "duree": "1 mois",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Nouvelle Lumière Chymique (ténèbres dispersées)</p><p>Dépose un voile invisible sur un texte ou une image : tout lecteur « saute » inconsciemment le passage (résistance possible sur Ka-Lune). Seul un <em>Dissolvant de Lune</em> nettoie la page.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Empreinte du Lézard Héraldique",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Ambre de terre",
+      "dosesDisponibles": 2,
+      "seuil": 30,
+      "support": "Zone",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "100 mètres",
+      "duree": "30 minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Somme des Perfections du Magistère (ligne en forme de lézard)</p><p>Crée sur 100 m de fausses traces (pas, pneus, ski...) indétectables comme illusions, accordant même malgré eux <strong>+40 % en Pister/Découvrir</strong> aux poursuivants pour qu'ils les suivent.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Moisson d'Étoiles d'Argent",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Ambre d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 40,
+      "support": "Zone",
+      "cibles": "Sim, Nep",
+      "portee": "20 mètres de diamètre",
+      "duree": "Ka-Eau minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Somme des Perfections du Magistère (symbole circulaire de l'ambre)</p><p>Éclate en l'air en une pluie argentée hypnotique : toute personne dans la zone échouant un <strong>jet d'Idée</strong> reste fascinée, oublie ses différends et sourit béatement jusqu'à la fin de la formule.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Explosion de l'Œil de la Salamandre",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Ambre de feu",
+      "dosesDisponibles": 2,
+      "seuil": 70,
+      "support": "-",
+      "cibles": "Objet",
+      "portee": "1 m de diamètre (6 m vertical)",
+      "duree": "Instantanée",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Somme des Perfections du Magistère (intervalles musicaux)</p><p>Posée immobile (transmutation sous 3 s), explose en un rayon vertical de 3 m vers le haut et 3 m vers le bas qui détruit uniquement la <strong>matière inerte</strong> (3d10 en 1E / <strong>POT 20</strong> en 2E), épargnant directement les êtres vivants (hors débris).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Tissage des Violents Zéphyrs",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Ambre d'air",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Air minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Somme des Perfections du Magistère (mouvements des cordelettes)</p><p>Des courants d'air denses et physiquement indestructibles ligotent intégralement la victime en 2 Passes (seuls doigts et bouche restent libres).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Sanguine Solution de Rubis",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Ambre de lune",
+      "dosesDisponibles": 2,
+      "seuil": 20,
+      "support": "Soi",
+      "cibles": "Sim, Objet",
+      "portee": "20 cm de diamètre",
+      "duree": "10 minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Somme des Perfections du Magistère (mines de rubis)</p><p>Dissoute en bouche, fait apparaître sur une cible à vue un épanchement de vrai sang (même groupe sanguin) sans blessure. Les Selenim y sont immunisés et peuvent retourner la formule pour évanouir l'alchimiste 5 mn.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Envol de l'Aigle Anthracite",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Ambre de terre",
+      "dosesDisponibles": 2,
+      "seuil": 80,
+      "support": "-",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "500 mètres de diamètre",
+      "duree": "4 minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Somme des Perfections du Magistère (hymne à l'oiseau prophète)</p><p>Libère un aigle de pierre noire qui plonge une zone de 500 m dans le <strong>noir absolu</strong> (même en plein jour, toutes lumières éteintes) et inflige aux humains un malus d'oppression de <strong>-20 %</strong> à toutes leurs compétences.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Sublimation Féline au Lait d'Afrique",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Liqueur de terre",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Soi, Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Terre minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Amphithéâtre de l'Éternelle Sapience (paysage tropical)</p><p>Bue, confère les capacités d'un félin : vision nocturne (+30 % Vigilance), sens (+40 %), souplesse/rapidité, saut (+40 % Athlétisme), griffes/dents (1d6 en 1E / <strong>+1 niveau</strong> en 2E), mais empêche de parler.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Dilatation de la Pupille Limpide",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Vapeur d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 20,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "1 mètre de diamètre",
+      "duree": "1 minute",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Amphithéâtre de l'Éternelle Sapience (région de lacs)</p><p>Mêlée à une étendue d'eau, permet de l'interroger pendant 1 minute sur ce qui a été en contact avec elle jusqu'à <strong>Ka-Eau jours</strong> en arrière (réponse sous forme de sculpture de sel au fond).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Mystification de l'Ardente Nuit",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Métal de feu",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Zone",
+      "cibles": "Nep de Lune, Sel",
+      "portee": "10 mètres de diamètre",
+      "duree": "Ka-Feu heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Amphithéâtre de l'Éternelle Sapience (montagne couverte de textes)</p><p>Aseptise la zone contre la Lune : bloque physiquement l'entrée des Onirim, Selenim et Effets-Dragon de Lune/Lune Noire, et inflige <strong>-2d6</strong> à tous les sorts de Ka-Lune.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Sanglot de l'Astre d'Isis",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Liqueur de lune",
+      "dosesDisponibles": 2,
+      "seuil": 10,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 à 3 individus",
+      "duree": "1 Passe",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Amphithéâtre de l'Éternelle Sapience (caverne d'Isis)</p><p>Aspergée sur 1 à 3 cibles (-10 %/cible), leur fait oublier le sens de leur action en cours pendant 1 Passe (interrompant une attaque). Leurs cheveux blanchissent définitivement.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Diplôme du Maistre des Nues",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Métal d'air",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Soi",
+      "cibles": "Objet",
+      "portee": "10 mètres de diamètre",
+      "duree": "Ka-Air minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Amphithéâtre de l'Éternelle Sapience (monts et vallées)</p><p>Permet de diriger le vent (8 points cardinaux), d'en doubler la vitesse ou de la réduire de moitié dans la zone.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Irruption de la Fontaine Originelle",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Ambre d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 20,
+      "support": "-",
+      "cibles": "Sim, Nep (Sel : spécial)",
+      "portee": "2 mètres",
+      "duree": "3 Passes (débit) / 1 h (bien-être)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> L'Amphithéâtre de l'Éternelle Sapience (cascade des montagnes)</p><p>Crée une source d'eau potable très pure (1 L/Passe) octroyant <strong>+1d3 CON</strong> pendant 1 heure. Une coupe de cette eau permet à un Selenim d'échapper à l'Entropie pendant <strong>3 mois</strong>.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Pulvérisation Baveuse du Dragon de Suif",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Liqueur d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 40,
+      "support": "Zone / Cible",
+      "cibles": "Sim",
+      "portee": "10 mètres de diamètre",
+      "duree": "2 Passes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Douze Portes (opuscule au sceau ovale)</p><p>Sous la pluie, deux usages au choix : (1) transforme la pluie en huile gluante qui <strong>divise la DEX par 2</strong> ; ou (2) change les gouttes en éclats de silex coupants (1d8/action en 1E / <strong>2 niveaux</strong> en 2E).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Révélation des Teintures Triples",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Vapeur d'air",
+      "dosesDisponibles": 2,
+      "seuil": 70,
+      "support": "Zone",
+      "cibles": "Nep",
+      "portee": "10 mètres de diamètre",
+      "duree": "2 minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Douze Portes (opuscule aux trois bandes métalliques)</p><p>Révèle en vision-Ka la dernière des trois sciences occultes pratiquée dans le lieu (spirale + indice pour la Magie, silhouette pour la Kabbale, processus pour l'Alchimie).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Diplôme de Maistre des Ondes",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Métal d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 90,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "30 kg / 5 m de diamètre",
+      "duree": "Ka-Eau minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Douze Portes (opuscule à la surface ondulante)</p><p>Permet de sculpter et solidifier jusqu'à 30 kg d'eau en n'importe quelle forme manipulable comme un objet solide.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Navigateur des Lions Écarlates",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Métal de lune",
+      "dosesDisponibles": 2,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Soi, Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Lune minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Douze Portes (anatomie astrologique)</p><p>Aiguilles argentées pénétrant sans effort dans la chair : permet de contrôler mentalement la circulation sanguine (aggraver ou stopper une hémorragie, provoquer une fatigue cardiaque).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Transmutation du Fauve d'Orfèvrerie",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Liqueur de feu",
+      "dosesDisponibles": 2,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Feu minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Douze Portes (opuscule qui grogne)</p><p>Couvre la cible d'une fourrure métallique précieuse conférant une forte protection (POT 8 en 1E / <strong>3 niveaux</strong> en 2E), mais inflige <strong>-30 % aux actions physiques</strong>, empêche de nager et double le POT des décharges électriques.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Dévoration du Lichen Grouillant",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Ambre de lune",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Zone",
+      "cibles": "Sim, Nep",
+      "portee": "5 mètres",
+      "duree": "6 Passes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des Douze Portes (opuscule couvert de mousse)</p><p>Libère un tapis de lichen carnivore dirigé par concentration (<strong>% = Ka-Lune de l'athanor</strong>) qui dévore toute chair vive au contact (1d6/action en 1E / <strong>1 à 2 niveaux/Passe</strong> en 2E). Dispersable par le feu ou l'eau.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Éclosion de la Trame Arachnéenne",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Ambre de lune",
+      "dosesDisponibles": 2,
+      "seuil": 80,
+      "support": "-",
+      "cibles": "Toutes",
+      "portee": "10 mètres de diamètre",
+      "duree": "13 heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Les Demeures Philosophales (porche de la cathédrale de Beauvais)</p><p>Libère une araignée de pierre noire qui tisse en 1 Passe une toile invisible (vision-Ka uniquement) engluant toute cible (<strong>FOR vs POT 15</strong> pour s'en libérer ; jet d'Idée ou terreur pour qui ne voit pas la toile).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Érection des Passerelles Élémentaires",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Ambre d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 40,
+      "support": "-",
+      "cibles": "-",
+      "portee": "10 mètres",
+      "duree": "10 secondes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Les Demeures Philosophales (Château de Terre-Neuve à Fontenay-le-Comte)</p><p>Déploie entre deux points séparés par le vide un pont d'eau mouvant invisible aux humains, capable de supporter n'importe quel poids pendant 10 secondes.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Perle de la Teinture Linguale",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Ambre d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Soi",
+      "portee": "L'alchimiste",
+      "duree": "1 heure",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Les Demeures Philosophales (Maison de la Ferté-Bernard)</p><p>Placée sous la langue, permet de reproduire exactement la voix, l'accent et les intonations de toute personne déjà entendue (même dans une langue inconnue). Risque de perte de métamorphe si utilisée pour masquer une Voix ≥ 10.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Sel du Soufre Estrange",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Ambre de feu",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Objet, Sim",
+      "portee": "10 cm de diamètre",
+      "duree": "Selon résistance",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Les Demeures Philosophales (lucarne du Manoir de la Salamandre)</p><p>Brisée, libère un feu minuscule mais hyper-concentré (<strong>POT 20</strong>) qui fond cadenas ou portes blindées (ou détruit une main). Placée sous un construct, octroie <strong>+1d6 en Ka-Feu d'athanor</strong> tout un mardi (avec retrait d'1d6 ensuite).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Résurrection du Souverain en Gloire",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Ambre d'air",
+      "dosesDisponibles": 2,
+      "seuil": 70,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "1 objet",
+      "duree": "13 minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Les Demeures Philosophales (poteau cormier du Manoir de la Salamandre)</p><p>Formule inverse de l'<em>Incinération de l'Ancestre Souverain</em> : permet de lire intuitivement au toucher (indépendamment de la langue) les cendres d'un document ou focus incinéré (1 lancer par tranche de 10 % de seuil pour un focus).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Purification de l'Eau Sélène",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Poudre de lune",
+      "dosesDisponibles": 2,
+      "seuil": 80,
+      "support": "Zone",
+      "cibles": "Objet, Sim",
+      "portee": "50 mètres de rayon",
+      "duree": "10 minutes",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Flûte Enchantée (épreuves du temple d'Isis)</p><p>Transmute la zone en eau magique (vision-Ka uniquement) : les objets coulent et les personnes doivent nager pour éviter la noyade et sortir de la zone.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Noces Chymiques de l'Androgyne",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "-",
+      "cibles": "-",
+      "portee": "500 mètres de rayon",
+      "duree": "1 trimestre",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Flûte Enchantée (mariage de Tamino et Pamina)</p><p>Crée un serviteur humanoïde de poudre noire (caractéristiques = Ka-Terre de l'athanor) obéissant à un ordre simple de 7 mots max. dans un rayon de 500 m. Ne peut faire couler le sang (qui le dissocierait).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Signe Adamantique de la Résurrection de la Rose",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Poudre de terre",
+      "dosesDisponibles": 2,
+      "seuil": 10,
+      "support": "Objet",
+      "cibles": "Sim",
+      "portee": "Illimitée",
+      "duree": "Prochain lundi",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Flûte Enchantée (rencontre de Papageno et Papagena)</p><p>Grave (au prix d'1 pt de Ka-Terre d'athanor) un symbole sur une plaque de cuivre qui soigne au toucher toute personne blessée (1d6 en 1E / <strong>1 niveau</strong> en 2E). Les blessures non soignées autrement réapparaissent au prochain lundi.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Vaisseau de l'Androgyne Sacré",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Poudre d'eau",
+      "dosesDisponibles": 2,
+      "seuil": 65,
+      "support": "Cible",
+      "cibles": "Objet",
+      "portee": "2 m × 2 m",
+      "duree": "24 heures",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> La Flûte Enchantée (errances de Papageno)</p><p>Transforme une statuette en une armure-statue métallique creuse (Nephilim uniquement). Immobile : protège de tous dommages physiques < 30, noyade et asphyxie (vulnérable à la magie). Mobile : court à <strong>100 km/h</strong> (requiert 10 h de sommeil après la course).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Consomption Crépusculaire du Jugement",
+    "type": "formule",
+    "img": "icons/consumables/materials/powder-pouch-brown.webp",
+    "system": {
+      "cercle": "oeuvreRouge",
+      "element": "feu",
+      "substance": "Poudre de feu (Escarboucle)",
+      "dosesDisponibles": 3,
+      "seuil": 80,
+      "support": "Zone",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "1 km de diamètre",
+      "duree": "3 heures",
+      "multiplicateurJour": 1,
+      "description": "<p><strong>Focus :</strong> L'Atalante Fugitive (Atalante)</p><p>Utilisable une fois par an. Assombrit le ciel d'éclairs (les Nephilim non-alchimistes proches perdent 1 pt de Ka, résistance Ka-Feu pour les Pyrim) et permet de nommer <strong>trois victimes</strong> dans le km : la 1re est foudroyée (<strong>POT 30</strong>), la 2e perd définitivement tout trait d'identité physique (visage lisse), la 3e devient servile 1 h puis incapable de se battre à vie.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Liquéfaction Métabolique des Compagnons de Voyage",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreRouge",
+      "element": "terre",
+      "substance": "Liqueur de terre (Cinabre)",
+      "dosesDisponibles": 3,
+      "seuil": 50,
+      "support": "Cible",
+      "cibles": "Sim",
+      "portee": "1 individu",
+      "duree": "Ka-Terre heures",
+      "multiplicateurJour": 1,
+      "description": "<p><strong>Focus :</strong> La Table d'Émeraude (Esmeralda)</p><p>Plonge un être vivant dans une torpeur consciente puis remodèle à volonté sa composition organique (membres, viscères, apparence et facultés nouvelles, à la manière des créatures de Bosch).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Céleste Emblème des Septièmes Cieux",
+    "type": "formule",
+    "img": "icons/consumables/potions/potion-flask-corked-blue.webp",
+    "system": {
+      "cercle": "oeuvreRouge",
+      "element": "air",
+      "substance": "Liqueur d'air (Cinabre)",
+      "dosesDisponibles": 3,
+      "seuil": 30,
+      "support": "Zone",
+      "cibles": "Zone",
+      "portee": "Rayon de 100 km",
+      "duree": "Ka-Air heures",
+      "multiplicateurJour": 1,
+      "description": "<p><strong>Focus :</strong> La Table d'Émeraude (Esmeralda)</p><p>Évaporée à l'air libre, modifie totalement la saison et le climat (soleil, tempête, neige, canicule...) sur un rayon de <strong>100 km</strong> pendant Ka-Air heures.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Portail Nébuleux d'Années-Lumières",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreRouge",
+      "element": "lune",
+      "substance": "Vapeur de lune (Alkaest)",
+      "dosesDisponibles": 3,
+      "seuil": 50,
+      "support": "Soi",
+      "cibles": "Nep",
+      "portee": "50 km",
+      "duree": "Ka-Lune secondes",
+      "multiplicateurJour": 1,
+      "description": "<p><strong>Focus :</strong> Hermès Dévoilé (Hermès Trismégiste)</p><p>Transforme l'alchimiste en <strong>porte de téléportation</strong> pour un autre Nephilim (objets portés inclus, hors orichalque) vers tout lieu décrit dans un rayon de <strong>50 km</strong>. Substance très instable (10 % de risque d'échappée à la production).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Infusion Spectrale du Minuit d'Occident",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreRouge",
+      "element": "eau",
+      "substance": "Vapeur d'eau (Alkaest)",
+      "dosesDisponibles": 3,
+      "seuil": 20,
+      "support": "Zone",
+      "cibles": "Soi",
+      "portee": "50 km",
+      "duree": "3 minutes",
+      "multiplicateurJour": 1,
+      "description": "<p><strong>Focus :</strong> Hermès Dévoilé (Hermès Trismégiste)</p><p>Projette l'hologramme lumineux et parlant de l'alchimiste (immobile, visible des humains) en un lieu précis jusqu'à <strong>50 km</strong> pendant 3 minutes (l'alchimiste ne voit pas le lieu de destination).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Nef Optique aux Lucides Étendards",
+    "type": "formule",
+    "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+    "system": {
+      "cercle": "oeuvreRouge",
+      "element": "air",
+      "substance": "Vapeur d'air (Alkaest)",
+      "dosesDisponibles": 3,
+      "seuil": 10,
+      "support": "Soi",
+      "cibles": "Soi",
+      "portee": "Ka-Air km",
+      "duree": "10 minutes",
+      "multiplicateurJour": 1,
+      "description": "<p><strong>Focus :</strong> Hermès Dévoilé (Hermès Trismégiste)</p><p>Projette le regard de l'alchimiste comme une caméra subjective à <strong>50 km/h</strong> jusqu'à Ka-Air km (bloqué par les murs/portes fermées, franchit rivières et fossés). Les personnes observées se sentent vaguement épiées.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Dissolution des Esprits Lourds d'Alcoolia",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreRouge",
+      "element": "terre",
+      "substance": "Métal de terre (Chrysoppée)",
+      "dosesDisponibles": 3,
+      "seuil": 70,
+      "support": "Objet",
+      "cibles": "Créatures de Kabbale (Terre)",
+      "portee": "Ka-Terre m de diamètre",
+      "duree": "Ka-Terre minutes",
+      "multiplicateurJour": 1,
+      "description": "<p><strong>Focus :</strong> Traité du Songe Vert (Le Lion Vert)</p><p>Piège une zone contre les créatures de Kabbale de Terre : elles doivent opposer leur Contrat au Ka-Terre de l'athanor ou se dissoudre en (Contrat) secondes. <em>Variantes élémentaires existantes : Esprits Marins (Eau), Ignés (Feu), Éoliens (Air), Lunaires (Lune).</em></p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Fermentation des Grumeaux du Brouet Tellurique",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreRouge",
+      "element": "terre",
+      "substance": "Métal de terre (Chrysoppée)",
+      "dosesDisponibles": 3,
+      "seuil": 50,
+      "support": "Objet",
+      "cibles": "Effets-Dragon (Terre)",
+      "portee": "Ka-Terre m de diamètre",
+      "duree": "Ka-Terre minutes",
+      "multiplicateurJour": 1,
+      "description": "<p><strong>Focus :</strong> Traité du Songe Vert (Le Lion Vert)</p><p>Immobilise un Effet-Dragon de Terre dans la zone puis, au toucher de la main gauche, le réduit en magma qui <strong>double la production de Substances de Terre</strong> de l'athanor pendant une semaine. <em>Variantes : Varech (Eau), Foyer (Feu), Nuées (Air), Linceul (Lune).</em></p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Baiser Hermétique du Judas Minéral",
+    "type": "formule",
+    "img": "icons/commodities/metal/ingot-stamped-gold.webp",
+    "system": {
+      "cercle": "oeuvreRouge",
+      "element": "terre",
+      "substance": "Métal de terre (Chrysoppée)",
+      "dosesDisponibles": 3,
+      "seuil": 60,
+      "support": "Cible",
+      "cibles": "Nep",
+      "portee": "1 individu",
+      "duree": "Ka-Terre minutes",
+      "multiplicateurJour": 1,
+      "description": "<p><strong>Focus :</strong> Traité du Songe Vert (Le Lion Vert)</p><p>Immobilise 2 Passes un Nephilim (résistance Ka-Terre) le temps de l'embrasser, lui interdisant ensuite de lancer tout sortilège de Magie de Terre pendant Ka-Terre minutes. <em>Variantes : Judas Aquatique (Eau), Flamboyant (Feu), Aérien (Air), Lunatique (Lune).</em></p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Or du Millième Matin",
+    "type": "formule",
+    "img": "icons/commodities/gems/gem-faceted-round-amber.webp",
+    "system": {
+      "cercle": "oeuvreRouge",
+      "element": "feu",
+      "substance": "Ambre de feu ou de terre (Androgyne)",
+      "dosesDisponibles": 3,
+      "seuil": 30,
+      "support": "Cible / Zone",
+      "cibles": "Objet / Sim",
+      "portee": "Rayon de 10 km",
+      "duree": "Ka-Feu ou Ka-Terre jours",
+      "multiplicateurJour": 1,
+      "description": "<p><strong>Focus :</strong> L'Entrée Ouverte au Palais Fermé du Roi (Rebis)</p><p>Formule à double sens : (1) transmute le plomb ou le mercure en <strong>or pur</strong> authentifiable ; ou (2) fait lever un soleil alchimique sur 10 km créant un <strong>Plexus de l'élément choisi</strong> pour toute la durée (et anime le Microcosme de l'Adepte).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Mérelle Carbonique de Saint-Jacques",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "terre",
+      "substance": "Construct de terre (Spagyrie)",
+      "dosesDisponibles": 1,
+      "seuil": 60,
+      "support": "Laboratoire",
+      "cibles": "Poudres",
+      "portee": "Athanor",
+      "duree": "Permanent (Lien)",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Statue de Saint Jacques le Majeur, Abbaye de Westminster</p><p><strong>Étude :</strong> 1 semaine | <strong>Ka :</strong> Lien | <strong>Détection :</strong> Compétence.</p><p>Vase opaque en forme de coquille Saint-Jacques permettant de <strong>doubler la puissance</strong> (portée, durée, dommages) d'une formule d'Œuvre au Noir en y consommant davantage de doses (ex. 9 doses pour doubler). Nécessite une Mérelle par Ka-élément.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Coagulation Limpide de la Cornue",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "eau",
+      "substance": "Construct d'eau (Spagyrie)",
+      "dosesDisponibles": 1,
+      "seuil": 80,
+      "support": "Laboratoire",
+      "cibles": "Liqueurs et Vapeurs",
+      "portee": "Alambic",
+      "duree": "Permanent (Lien)",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Chapiteau du Musée de Cluny à Paris</p><p><strong>Étude :</strong> 3 semaines | <strong>Ka :</strong> Lien | <strong>Détection :</strong> Compétence.</p><p>Fuseau de cristal fixé à l'alambic permettant par distillation de <strong>doubler les effets</strong> d'une liqueur ou d'une vapeur (au prix de doses supplémentaires). Nécessite une Cornue par Ka-élément.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Calebasse Enzymique de Digestion",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "feu",
+      "substance": "Construct de feu (Spagyrie)",
+      "dosesDisponibles": 1,
+      "seuil": 80,
+      "support": "Laboratoire",
+      "cibles": "Métaux et Ambres",
+      "portee": "Creuset",
+      "duree": "Permanent (Lien)",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Grande fenêtre du Prieur Bolton, église Saint-Barthélemy à Londres</p><p><strong>Étude :</strong> 3 semaines | <strong>Ka :</strong> Lien | <strong>Détection :</strong> Compétence.</p><p>Vasque de cuivre moulée sur le creuset permettant de <strong>doubler les capacités</strong> des métaux et des ambres (au prix de doses supplémentaires). Nécessite une Calebasse par Ka-élément.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Miroir de la Mer Hermétique",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "lune",
+      "substance": "Construct de lune (Spagyrie)",
+      "dosesDisponibles": 1,
+      "seuil": 70,
+      "support": "Laboratoire",
+      "cibles": "Objet",
+      "portee": "Athanor",
+      "duree": "Permanent (Lien)",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Tombeau de François II, cathédrale Saint-Pierre de Nantes</p><p><strong>Étude :</strong> 10 semaines | <strong>Ka :</strong> Lien | <strong>Détection :</strong> Compétence.</p><p>Miroir ondulant permettant de <strong>dupliquer une dose de Substance</strong> (le jour de son élément) ou de dissimuler une Substance à l'intérieur d'un objet ordinaire (ex. une pièce d'or).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Divin Régule de Spagyrie",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreNoir",
+      "element": "air",
+      "substance": "Construct d'air (Spagyrie)",
+      "dosesDisponibles": 1,
+      "seuil": 90,
+      "support": "Laboratoire",
+      "cibles": "Objet, Zone",
+      "portee": "Laboratoire",
+      "duree": "Permanent (Lien)",
+      "multiplicateurJour": 3,
+      "description": "<p><strong>Focus :</strong> Statue de Saint Pierre, église Saint-Étheldreda à Londres</p><p><strong>Étude :</strong> 12 semaines | <strong>Ka :</strong> Lien | <strong>Détection :</strong> Compétence.</p><p>Mécanisme d'horlogerie en cuivre qui, accordé pendant 24 h, mesure exactement la charge en Ka d'un artefact, d'un Plexus, d'un Nexus ou d'orichalque. Utilisé sur l'athanor, octroie <strong>+2d6</strong> au jet de Ka d'athanor de la prochaine formule.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Bast de Blasons Serti",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Automaton de feu (Spagyrie)",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Objet",
+      "cibles": "Sim, Nep",
+      "portee": "Contact",
+      "duree": "Permanent (Ka 1d6)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Paracelse — Paragranum / Canon de la médecine</p><p><strong>Étude :</strong> 6 semaines | <strong>Ka :</strong> 1d6 | <strong>Détection :</strong> Vision-Ka.</p><p>Bâton gravé des blasons de l'alchimiste : frappé trois fois au sol, il protège l'athanor d'une aura brûlante (<strong>POT 13</strong>). En combat, inflige des dommages et imprime le blason sur la cible, l'affaiblissant pendant 5 jours.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Azoth, l'Épée Philosophale de Paracelse",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Automaton d'air (Spagyrie)",
+      "dosesDisponibles": 2,
+      "seuil": 80,
+      "support": "Objet",
+      "cibles": "Sim, Nep",
+      "portee": "Contact",
+      "duree": "Permanent (Ka 2d10+4)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Paracelse — fermoir central au grain de mercure</p><p><strong>Étude :</strong> 19 semaines | <strong>Ka :</strong> 2d10+4 | <strong>Détection :</strong> Compétence. Forge en 3 étapes.</p><p>Épée veinée de mercure servant de focus pour <strong>1d6 formules d'Air</strong>, infligeant des dommages magiques (3d6 en 1E / <strong>3 niveaux</strong> en 2E), rendant totalement amnésique qui elle blesse, et permettant de léviter à 10 m pendant 10 mn.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Cœur Rubis de Résonance Millénaire",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "terre",
+      "substance": "Simulacron de terre (Spagyrie)",
+      "dosesDisponibles": 2,
+      "seuil": 100,
+      "support": "Soi",
+      "cibles": "Soi",
+      "portee": "L'alchimiste",
+      "duree": "Permanent (Ka 4d20)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Paracelse — chapitre « Lutrin Solaire de Myriadel »</p><p><strong>Étude :</strong> 52 semaines | <strong>Ka :</strong> 4d20 | <strong>Détection :</strong> Compétence. Exige un suicide rituel à l'orichalque.</p><p>Transmute le cœur du Nephilim en gemme rubis sur un plan subtil : tempête de cendres sur 20 m, transfert d'objet sur un plan subtil (1 h), retour en stase garanti à la mort avec réveil dans le même simulacre sous 1d12 jours, et immunité à la narcose.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Éclosion du Vaisseau de Cristal",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "eau",
+      "substance": "Automaton d'eau (Spagyrie)",
+      "dosesDisponibles": 2,
+      "seuil": 50,
+      "support": "Objet",
+      "cibles": "Objet",
+      "portee": "Laboratoire",
+      "duree": "Permanent (Ka = POT Orichalque)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Cyrano de Bergerac — cadran solaire d'Holyrood à Édimbourg</p><p><strong>Étude :</strong> 5 semaines | <strong>Ka :</strong> POT Orichalque | <strong>Détection :</strong> Compétence & Vision-Ka.</p><p>Récipient de cristal de roche : toute lame trempée dedans gagne <strong>+20 % au maniement</strong> et, au contact d'une arme en orichalque, acquiert temporairement un POT magique égal au POT de cet orichalque (1 trempage par lame).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Globules Concaves des Deux Lunes",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Automaton de lune (Spagyrie)",
+      "dosesDisponibles": 2,
+      "seuil": 70,
+      "support": "Objet",
+      "cibles": "Sim, Nep, Sel",
+      "portee": "1 km",
+      "duree": "Permanent (Ka 1d8+2 chacun)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Cyrano de Bergerac — récit du Démon protecteur</p><p><strong>Étude :</strong> 15 semaines | <strong>Ka :</strong> 1d8+2 chacun | <strong>Détection :</strong> Compétence.</p><p>Paire de globes lumineux (ne jamais les séparer) éclairant sur 1 km, révélant la véritable apparence de tout individu déguisé, mettant en fuite les Selenim à 100 m, ou changeant une victime en statue de quartz si un globe est brisé sur elle.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Cristallisation de l'Icosaèdre Spiritueux",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "lune",
+      "substance": "Simulacron de lune (Spagyrie)",
+      "dosesDisponibles": 2,
+      "seuil": 90,
+      "support": "Laboratoire",
+      "cibles": "Sim, Nep",
+      "portee": "Laboratoire",
+      "duree": "Permanent (Lien)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Cyrano de Bergerac — moteur de la machine spatiale</p><p><strong>Étude :</strong> 27 semaines | <strong>Ka :</strong> Lien | <strong>Détection :</strong> Compétence (40 jours de forge).</p><p>Cristal géant à 77 facettes servant d'alambic spécial (requis pour les Pierres de Vie des golems) et générant en l'absence de l'alchimiste le <em>Spirist Cristallin</em> (gardien illusoire qui terrorise les intrus et désintègre l'orichalque jusqu'à POT 20).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Mains d'Obsidienne du Compost de Pyrite",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Simulacron de feu (Spagyrie)",
+      "dosesDisponibles": 2,
+      "seuil": 60,
+      "support": "Soi",
+      "cibles": "Objet, Soi, Sim",
+      "portee": "Contact",
+      "duree": "Mardi (ou permanent en prothèse)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Cyrano de Bergerac — dédicace au pestiféré</p><p><strong>Étude :</strong> 8 semaines | <strong>Ka :</strong> 1d6 par Main | <strong>Détection :</strong> Vision-Ka. Réalisable uniquement le mardi.</p><p>Gants d'obsidienne (à retirer avant l'aube du mercredi) : dommages accrus (+2d10 en 1E / <strong>+2 niveaux</strong> en 2E), éteignent toute lumière au passage, arrêtent les balles, peuvent mener une mission autonome (1 h/mois) ou servir de prothèse permanente.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Mirobole Obsédante à l'Harmonium de Judée",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "air",
+      "substance": "Simulacron d'air (Spagyrie)",
+      "dosesDisponibles": 2,
+      "seuil": 80,
+      "support": "Objet",
+      "cibles": "Sim, Sel",
+      "portee": "Vue",
+      "duree": "Permanent (Ka 2d10)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Cyrano de Bergerac — souvenirs d'un voyageur du Sahara</p><p><strong>Étude :</strong> 31 semaines | <strong>Ka :</strong> 2d10 | <strong>Détection :</strong> Compétence.</p><p>Lentille optique mesurant exactement le <strong>Ka-Soleil</strong> d'un humain ou d'un Selenim (qui ne supporte pas sa présence). En observant un humain endormi 7 nuits, permet de lui voler <strong>1d10 %</strong> d'une compétence théorique par semaine (jet de Khaïba).</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Creuset de Fer du Construct Spirituel",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Golem de feu (Spagyrie)",
+      "dosesDisponibles": 2,
+      "seuil": 75,
+      "support": "Laboratoire",
+      "cibles": "Spécial",
+      "portee": "Laboratoire",
+      "duree": "Permanent (Ka 2d20)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des machines humaines et inhumaines de Trebualf</p><p><strong>Étude :</strong> 24 semaines | <strong>Ka :</strong> 2d20 | <strong>Détection :</strong> Compétence.</p><p>Façonne en 24 h un moule de 10 kg de fer pur pour un Golem de Feu ; en y demeurant couché 24 h (comptant comme un Plexus de Feu), l'alchimiste y imprime sa marque personnelle.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Pierre de Vérité du Golem de Feu",
+    "type": "formule",
+    "img": "icons/tools/laboratory/alembic-glass-green.webp",
+    "system": {
+      "cercle": "oeuvreBlanc",
+      "element": "feu",
+      "substance": "Golem de feu (Spagyrie)",
+      "dosesDisponibles": 2,
+      "seuil": 80,
+      "support": "Objet",
+      "cibles": "Spécial",
+      "portee": "Golem de feu",
+      "duree": "Permanent (Ka 4d10)",
+      "multiplicateurJour": 2,
+      "description": "<p><strong>Focus :</strong> Le Livre des machines humaines et inhumaines de Trebualf</p><p><strong>Étude :</strong> 50 semaines | <strong>Ka :</strong> 4d10 | <strong>Détection :</strong> Compétence.</p><p>Implante une intelligence dans un Golem de Feu en sacrifiant des points de Ka-Feu sur un rubis enchâssé dans son front : chaque point sacrifié grave un ordre simple que le golem exécutera.</p><p><em>Source : Les Sciences Occultes — L'Alchimie (1E)</em></p>"
+    }
+  }
+]

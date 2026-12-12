@@ -1,0 +1,173 @@
+<section class="tab {{tab.cssClass}}" data-group="sheet" data-tab="equipement">
+  <div class="two-col-grid">
+    <div class="neph-card">
+      <header class="card-title-row">
+        <h3>Armes</h3>
+        <button type="button" class="icon-btn" data-action="createItem" data-type="arme"><i class="fa-solid fa-plus"></i></button>
+      </header>
+      <ul class="item-list">
+        {{#each itemsByType.arme as |item|}}
+          <li class="item-row {{#if item.isExpanded}}is-expanded{{/if}}">
+            <div class="item-row-header">
+              <div class="item-main-info">
+                <button type="button" class="occult-cast-btn" data-action="attackArme" data-item-id="{{item.id}}" title="Attaquer avec {{item.name}}">
+                  <i class="fa-solid fa-swords"></i> {{item.name}}
+                </button>
+                <span class="item-meta">
+                  Dom. {{item.system.dommagesBase}} | POT {{#if item.system.armeNaturelle}}FOR{{else}}{{item.system.potGravite}}{{/if}}
+                  {{#if item.system.parade}} | Par. {{item.system.parade}}{{/if}}
+                  {{#if item.system.munitionsMax}} | Mun. {{item.system.munitions}}/{{item.system.munitionsMax}}{{/if}}
+                </span>
+              </div>
+              <div class="item-controls">
+                <button type="button" class="icon-btn item-expand-btn {{#if item.isExpanded}}is-active{{/if}}"
+                        data-action="toggleItemDescription" data-item-id="{{item.id}}" data-part="equipement"
+                        title="{{#if item.isExpanded}}Replier la description{{else}}Déplier la description{{/if}}">
+                  <i class="fa-solid {{#if item.isExpanded}}fa-chevron-up{{else}}fa-chevron-down{{/if}}"></i>
+                </button>
+                <button type="button" class="icon-btn" data-action="editItem" data-item-id="{{item.id}}" title="Éditer"><i class="fa-solid fa-pen"></i></button>
+                <button type="button" class="icon-btn danger" data-action="deleteItem" data-item-id="{{item.id}}" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+              </div>
+            </div>
+            {{#if item.isExpanded}}
+              <div class="item-description-drawer">
+                <div class="item-drawer-specs">
+                  {{#if item.system.porteeMoyenne}}<span><strong>Portée moy. :</strong> {{item.system.porteeMoyenne}}</span>{{/if}}
+                  {{#if item.system.porteeLongue}}<span><strong>Portée longue :</strong> {{item.system.porteeLongue}}</span>{{/if}}
+                  {{#if item.system.cadence}}<span><strong>Cadence :</strong> {{item.system.cadence}}</span>{{/if}}
+                </div>
+                <div class="item-drawer-body">
+                  {{#if item.enrichedDescription}}{{{item.enrichedDescription}}}{{else}}<p class="empty-list-hint">Aucune description.</p>{{/if}}
+                </div>
+              </div>
+            {{/if}}
+          </li>
+        {{/each}}
+      </ul>
+    </div>
+
+    <div class="neph-card">
+      <header class="card-title-row">
+        <h3>Armures &amp; Protections</h3>
+        <button type="button" class="icon-btn" data-action="createItem" data-type="armure"><i class="fa-solid fa-plus"></i></button>
+      </header>
+      <ul class="item-list">
+        {{#each itemsByType.armure as |item|}}
+          <li class="item-row {{#if item.isExpanded}}is-expanded{{/if}}">
+            <div class="item-row-header">
+              <div class="item-main-info">
+                <button type="button" class="icon-btn {{#if item.system.equipe}}is-equipped{{/if}}" data-action="toggleEquipItem" data-item-id="{{item.id}}" title="{{#if item.system.equipe}}Équipée (cliquer pour retirer){{else}}Non équipée (cliquer pour équiper){{/if}}">
+                  <i class="fa-solid fa-shield-halved"></i>
+                </button>
+                <span class="item-name">{{item.name}}</span>
+                <span class="item-meta">Phys {{item.system.protectionPhysique}} / Feu {{item.system.protectionFeu}} / Mag {{item.system.protectionMagique}}{{#if item.system.malus}} ({{item.system.malus}}%){{/if}}</span>
+              </div>
+              <div class="item-controls">
+                <button type="button" class="icon-btn item-expand-btn {{#if item.isExpanded}}is-active{{/if}}"
+                        data-action="toggleItemDescription" data-item-id="{{item.id}}" data-part="equipement"
+                        title="{{#if item.isExpanded}}Replier la description{{else}}Déplier la description{{/if}}">
+                  <i class="fa-solid {{#if item.isExpanded}}fa-chevron-up{{else}}fa-chevron-down{{/if}}"></i>
+                </button>
+                <button type="button" class="icon-btn" data-action="editItem" data-item-id="{{item.id}}" title="Éditer"><i class="fa-solid fa-pen"></i></button>
+                <button type="button" class="icon-btn danger" data-action="deleteItem" data-item-id="{{item.id}}" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+              </div>
+            </div>
+            {{#if item.isExpanded}}
+              <div class="item-description-drawer">
+                <div class="item-drawer-body">
+                  {{#if item.enrichedDescription}}{{{item.enrichedDescription}}}{{else}}<p class="empty-list-hint">Aucune description.</p>{{/if}}
+                </div>
+              </div>
+            {{/if}}
+          </li>
+        {{/each}}
+      </ul>
+    </div>
+  </div>
+
+  <div class="two-col-grid">
+    <div class="neph-card">
+      <header class="card-title-row">
+        <h3>Incarnations passées</h3>
+        <div class="item-controls">
+          <button type="button" class="icon-btn" data-action="openIncarnationWizard" title="Ouvrir l'Assistant d'Incarnation">
+            <i class="fa-solid fa-hourglass-half"></i> Assistant
+          </button>
+          <button type="button" class="icon-btn" data-action="createItem" data-type="incarnation" title="Ajouter une incarnation"><i class="fa-solid fa-plus"></i></button>
+        </div>
+      </header>
+      <ul class="item-list">
+        {{#each itemsByType.incarnation as |item|}}
+          <li class="item-row {{#if item.isExpanded}}is-expanded{{/if}}">
+            <div class="item-row-header">
+              <div class="item-main-info">
+                <span class="item-name">{{item.name}}{{#if item.system.epoque}} ({{item.system.epoque}}){{/if}}</span>
+                <span class="item-meta">Vécu {{item.system.vecu}} (Cult. {{item.system.culture}}%) | Sap. {{item.system.sapience}}</span>
+              </div>
+              <div class="item-controls">
+                <button type="button" class="icon-btn item-expand-btn {{#if item.isExpanded}}is-active{{/if}}"
+                        data-action="toggleItemDescription" data-item-id="{{item.id}}" data-part="equipement"
+                        title="{{#if item.isExpanded}}Replier la description{{else}}Déplier la description{{/if}}">
+                  <i class="fa-solid {{#if item.isExpanded}}fa-chevron-up{{else}}fa-chevron-down{{/if}}"></i>
+                </button>
+                <button type="button" class="icon-btn" data-action="openIncarnationWizard" data-item-id="{{item.id}}" title="Ouvrir l'Assistant d'Incarnation"><i class="fa-solid fa-hourglass-half"></i></button>
+                <button type="button" class="icon-btn" data-action="editItem" data-item-id="{{item.id}}" title="Éditer"><i class="fa-solid fa-pen"></i></button>
+                <button type="button" class="icon-btn danger" data-action="deleteItem" data-item-id="{{item.id}}" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+              </div>
+            </div>
+            {{#if item.isExpanded}}
+              <div class="item-description-drawer">
+                <div class="item-drawer-specs">
+                  {{#if item.system.simulacre}}<span><strong>Simulacre :</strong> {{item.system.simulacre}}</span>{{/if}}
+                  {{#if item.system.effetMnemos}}<span><strong>Effet Mnémos :</strong> {{item.system.effetMnemos}}</span>{{/if}}
+                </div>
+                <div class="item-drawer-body">
+                  {{#if item.enrichedDescription}}{{{item.enrichedDescription}}}{{else}}<p class="empty-list-hint">Aucune description.</p>{{/if}}
+                </div>
+              </div>
+            {{/if}}
+          </li>
+        {{/each}}
+      </ul>
+    </div>
+
+    <div class="neph-card">
+      <header class="card-title-row">
+        <h3>Équipements, Artefacts &amp; Refuges</h3>
+        <button type="button" class="icon-btn" data-action="createItem" data-type="equipement"><i class="fa-solid fa-plus"></i></button>
+      </header>
+      <ul class="item-list">
+        {{#each itemsByType.equipement as |item|}}
+          <li class="item-row {{#if item.isExpanded}}is-expanded{{/if}}">
+            <div class="item-row-header">
+              <div class="item-main-info">
+                <span class="item-name">{{item.name}}</span>
+                <span class="item-meta">{{item.system.categorie}} ×{{item.system.quantite}}</span>
+              </div>
+              <div class="item-controls">
+                <button type="button" class="icon-btn item-expand-btn {{#if item.isExpanded}}is-active{{/if}}"
+                        data-action="toggleItemDescription" data-item-id="{{item.id}}" data-part="equipement"
+                        title="{{#if item.isExpanded}}Replier la description{{else}}Déplier la description{{/if}}">
+                  <i class="fa-solid {{#if item.isExpanded}}fa-chevron-up{{else}}fa-chevron-down{{/if}}"></i>
+                </button>
+                <button type="button" class="icon-btn" data-action="editItem" data-item-id="{{item.id}}" title="Éditer"><i class="fa-solid fa-pen"></i></button>
+                <button type="button" class="icon-btn danger" data-action="deleteItem" data-item-id="{{item.id}}" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+              </div>
+            </div>
+            {{#if item.isExpanded}}
+              <div class="item-description-drawer">
+                <div class="item-drawer-specs">
+                  {{#if item.system.potRichesse}}<span><strong>POT Richesse / Rareté :</strong> {{item.system.potRichesse}}</span>{{/if}}
+                </div>
+                <div class="item-drawer-body">
+                  {{#if item.enrichedDescription}}{{{item.enrichedDescription}}}{{else}}<p class="empty-list-hint">Aucune description.</p>{{/if}}
+                </div>
+              </div>
+            {{/if}}
+          </li>
+        {{/each}}
+      </ul>
+    </div>
+  </div>
+
+</section>

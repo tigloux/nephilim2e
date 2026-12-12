@@ -1,0 +1,53 @@
+<header class="neph-sheet-header">
+  <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" />
+  <div class="header-main">
+    <div class="header-name-row">
+      <input class="char-name" name="name" type="text" value="{{actor.name}}" placeholder="Nom du personnage" />
+      <div class="header-quick-tools">
+        <button type="button" class="quick-tool-btn" data-action="openTableUniverselle" title="Ouvrir la Table de Résolution Universelle (Opposition &amp; conversion POT)">
+          <i class="fa-solid fa-scale-balanced"></i> Table Univ.
+        </button>
+        <button type="button" class="quick-tool-btn" data-action="openJetPotentiel" title="Effectuer un jet de Potentiel (POT × 3)">
+          <i class="fa-solid fa-bolt"></i> Potentiel
+        </button>
+      </div>
+    </div>
+    <div class="header-meta-grid">
+      <label>
+        <span>Métamorphe</span>
+        <input type="text" name="system.identite.metamorphe" value="{{system.identite.metamorphe}}" placeholder="Ex: Phénix, Ondine..." />
+      </label>
+      <label>
+        <span>Arcane</span>
+        <input type="text" name="system.identite.arcane" value="{{system.identite.arcane}}" placeholder="Ex: L'Hermite (IX)" />
+      </label>
+      <label>
+        <span>Simulacre</span>
+        <input type="text" name="system.simulacre.nom" value="{{system.simulacre.nom}}" placeholder="Identité humaine" />
+      </label>
+      <label>
+        <span>Époque</span>
+        <input type="text" name="system.identite.epoqueActuelle" value="{{system.identite.epoqueActuelle}}" />
+      </label>
+    </div>
+  </div>
+  <div class="header-badges">
+    <div class="badge-box ka-box">
+      <span class="badge-label">Ka</span>
+      <input type="number" name="system.ka.valeur" value="{{system.ka.valeur}}" min="0" />
+      <button type="button" class="mini-roll-btn" data-action="rollVisionKa" title="Lancer Vision-Ka (Ka × 3)">
+        <i class="fa-solid fa-eye"></i> {{system.ka.visionKa}}%
+      </button>
+    </div>
+    <div class="badge-box khaiba-box">
+      <button type="button" class="badge-roll-link" data-action="rollKhaiba" title="Tester le Khaïba (p. 299)">
+        <i class="fa-solid fa-biohazard"></i> Khaïba %
+      </button>
+      <input type="number" name="system.ka.khaiba" value="{{system.ka.khaiba}}" min="0" max="100" />
+      <span class="sub-stat">
+        <button type="button" class="badge-roll-link small" data-action="rollNarcose" title="Tester la Narcose (Éviter Ka×3 / Sortir 10% Ka)">Narcose</button>
+        : <input class="inline-num" type="number" name="system.ka.narcose" value="{{system.ka.narcose}}" min="0" max="100" />%
+      </span>
+    </div>
+  </div>
+</header>

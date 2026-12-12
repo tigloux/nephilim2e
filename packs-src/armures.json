@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Vêtement de cuir renforcé",
+    "type": "armure",
+    "img": "icons/equipment/chest/coat-leather-brown.webp",
+    "system": {
+      "protectionPhysique": 1,
+      "protectionFeu": 0,
+      "protectionMagique": 0,
+      "malus": -10,
+      "equipe": true,
+      "description": "<p>Combinaison de motard ou blouson de cuir épais. Protection 1 contre les coups et armes blanches, 0 contre les armes à feu. Malus de -10 % en Confrontation et Discrétion.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Gilet pare-balles",
+    "type": "armure",
+    "img": "icons/equipment/chest/vest-leather-tattered-brown.webp",
+    "system": {
+      "protectionPhysique": 1,
+      "protectionFeu": 2,
+      "protectionMagique": 0,
+      "malus": -10,
+      "equipe": true,
+      "description": "<p>Gilet de protection discret pouvant se porter sous un manteau. Protection 1 au corps à corps, 2 contre les armes à feu. Malus de -10 % en Confrontation et Discrétion.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Veste en kevlar",
+    "type": "armure",
+    "img": "icons/equipment/chest/breastplate-banded-steel.webp",
+    "system": {
+      "protectionPhysique": 2,
+      "protectionFeu": 3,
+      "protectionMagique": 0,
+      "malus": -20,
+      "equipe": true,
+      "description": "<p>Équipement tactique lourd (police d'intervention, commandos templiers). Protection 2 au corps à corps, 3 contre les armes à feu. Malus de -20 % en Confrontation et Discrétion.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Bouclier rond",
+    "type": "armure",
+    "img": "icons/equipment/shield/round-wooden-boss-brown.webp",
+    "system": {
+      "protectionPhysique": 2,
+      "protectionFeu": 1,
+      "protectionMagique": 0,
+      "malus": -10,
+      "equipe": true,
+      "description": "<p>Bouclier traditionnel ou anti-émeute. Protection 2 au corps à corps, 1 contre les armes à feu. Malus de -10 % en Confrontation et Discrétion.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Manteau Élémentaire (Sortilège)",
+    "type": "armure",
+    "img": "icons/magic/defensive/armor-shield-barrier-steel.webp",
+    "system": {
+      "protectionPhysique": 3,
+      "protectionFeu": 3,
+      "protectionMagique": 3,
+      "malus": 0,
+      "equipe": true,
+      "description": "<p>Armure matérialisée par le sortilège de Haute Magie <em>Manteau Élémentaire</em> (durée 1 mn). Protège de <strong>3 niveaux</strong> contre les dommages physiques et de <strong>3 niveaux</strong> contre les dommages magiques de l'élément choisi (inefficace contre les autres éléments).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Armure d'Avallon (Kabbale — 5 éléments)",
+    "type": "armure",
+    "img": "icons/equipment/chest/breastplate-scale-silver.webp",
+    "system": {
+      "protectionPhysique": 3,
+      "protectionFeu": 3,
+      "protectionMagique": 3,
+      "malus": 0,
+      "equipe": true,
+      "description": "<p>Représente l'une des cinq armures invoquées de Zakaï (<em>Écailles d'Argent</em>, <em>Cuirasses de Feu</em>, <em>Boucliers Célestes</em>, <em>Tissus Impérissables</em> ou <em>Armure des Dents Semées</em>). Légère comme des vêtements d'hiver (aucun malus), <strong>3 niveaux</strong> contre tous dommages physiques (armes à feu incluses) et magiques, et <strong>+5 en Ka</strong> pour résister aux deux éléments opposés.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Eau de Vie du Métal Ensommeillé (Alchimie)",
+    "type": "armure",
+    "img": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
+    "system": {
+      "protectionPhysique": 3,
+      "protectionFeu": 3,
+      "protectionMagique": 0,
+      "malus": 0,
+      "equipe": true,
+      "description": "<p>Vêtements transmutés en vif-argent souple par la formule d'Œuvre au Blanc (durée 1 h). Confère <strong>3 niveaux de protection</strong> contre tous les chocs et dommages physiques (ne protège pas contre la magie).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Cuirasse / Talisman en Orichalque",
+    "type": "armure",
+    "img": "icons/equipment/chest/breastplate-cuirass-steel-grey.webp",
+    "system": {
+      "protectionPhysique": 1,
+      "protectionFeu": 0,
+      "protectionMagique": 2,
+      "malus": 0,
+      "equipe": true,
+      "description": "<p><strong>Protection anti-magie des Sociétés Secrètes (POT Orichalque : 5 à 10).</strong> Le porteur oppose le POT d'orichalque au Ka-élément du sortilège lancé contre lui : en cas de réussite, le sort est totalement éradiqué. En cas d'échec critique, l'artefact perd autant de points d'orichalque que le Ka de l'attaque (explose s'il atteint 0).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  }
+]

@@ -1,0 +1,49 @@
+<section class="tab progression-tab-pane {{tab.cssClass}}" data-group="progression" data-tab="experience">
+  <div class="neph-card">
+    <header class="card-title-row">
+      <h3>Compétences marquées ({{marquees.length}})</h3>
+      <div class="item-controls">
+        <button type="button" class="quick-tool-btn" data-action="effacerMarques" title="Effacer toutes les marques sans appliquer">
+          <i class="fa-solid fa-eraser"></i> Effacer
+        </button>
+        <button type="button" class="occult-cast-btn" data-action="appliquerFinScenario" {{#unless marquees.length}}disabled{{/unless}}>
+          <i class="fa-solid fa-award"></i> Appliquer la progression
+        </button>
+      </div>
+    </header>
+
+    <p class="dialog-hint">
+      <strong>✓ Coche</strong> (+1 % Nep) | <strong>○ Cercle</strong> (+2 % Nep) | <strong>✕ Croix Nep</strong> (+3 % Nep) | <strong>★ Croix Sim</strong> (Transfert bonus Sim → Nep, Sim passe à 0).
+    </p>
+
+    {{#if marquees.length}}
+      <table class="neph-compact-table">
+        <thead>
+          <tr>
+            <th>Compétence</th>
+            <th>Marque</th>
+            <th>Évolution</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each marquees as |m|}}
+            <tr>
+              <td><strong>{{m.label}}</strong> <small class="rang-hint">({{m.groupeLabel}})</small></td>
+              <td><span class="xp-badge xp-{{m.marque}}">{{m.symbole}}</span> {{m.marqueLabel}}</td>
+              <td>{{m.gainResume}}</td>
+              <td>
+                <button type="button" class="icon-btn danger" data-action="retirerMarque"
+                        data-kind="{{m.kind}}" data-group="{{m.group}}" data-skill="{{m.skill}}" data-index="{{m.index}}" title="Retirer la marque">
+                  <i class="fa-solid fa-xmark"></i>
+                </button>
+              </td>
+            </tr>
+          {{/each}}
+        </tbody>
+      </table>
+    {{else}}
+      <p class="empty-favorites-card">Aucune compétence n'est actuellement marquée. Marquez-les depuis le chat après un jet sous stress ou directement dans la colonne XP de la fiche.</p>
+    {{/if}}
+  </div>
+</section>

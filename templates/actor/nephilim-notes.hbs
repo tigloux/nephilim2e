@@ -1,0 +1,26 @@
+<section class="tab {{tab.cssClass}} neph-notes-tab" data-group="sheet" data-tab="notes">
+  <div class="neph-card">
+    <h3>Stase</h3>
+    <div class="two-col-grid">
+      <label>
+        <span>Description de la Stase</span>
+        <input type="text" name="system.stase.description" value="{{system.stase.description}}" placeholder="Objet, matériau, apparence..." />
+      </label>
+      <label>
+        <span>Localisation de la Stase</span>
+        <input type="text" name="system.stase.localisation" value="{{system.stase.localisation}}" placeholder="Lieu où elle est conservée..." />
+      </label>
+    </div>
+  </div>
+
+  <div class="neph-card neph-notes-card">
+    <h3>Notes &amp; Journal de bord</h3>
+    <prose-mirror name="system.notes"
+                  value="{{system.notes}}"
+                  document-uuid="{{actor.uuid}}"
+                  compact="false"
+                  {{#unless editable}}disabled{{/unless}}>
+      {{{enrichedNotes}}}
+    </prose-mirror>
+  </div>
+</section>

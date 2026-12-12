@@ -1,0 +1,155 @@
+{
+  "id": "nephilim2e",
+  "title": "Nephilim (2e Édition)",
+  "description": "Système Foundry VTT V14 pour Nephilim 2e Édition (Pentacle, Conjonctions astrologiques, Cycles basaltiques, Assistant d'Incarnation, Progression XP, Compendiums et visionneuse zoomable).",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Gilles"
+    }
+  ],
+  "esmodules": [
+    "nephilim2e.mjs"
+  ],
+  "styles": [
+    "styles/nephilim2e.css"
+  ],
+  "languages": [
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "nephilim": {},
+      "humain": {},
+      "creature": {}
+    },
+    "Item": {
+      "arme": {},
+      "armure": {},
+      "sortilege": {},
+      "invocation": {},
+      "formule": {},
+      "incarnation": {},
+      "equipement": {}
+    }
+  },
+  "packs": [
+    {
+      "name": "sortileges",
+      "label": "Magie — Sortilèges",
+      "path": "packs/sortileges",
+      "type": "Item",
+      "system": "nephilim2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "invocations",
+      "label": "Kabbale — Invocations",
+      "path": "packs/invocations",
+      "type": "Item",
+      "system": "nephilim2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "formules",
+      "label": "Alchimie — Formules & Spagyrie",
+      "path": "packs/formules",
+      "type": "Item",
+      "system": "nephilim2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armes",
+      "label": "Armes & Orichalque",
+      "path": "packs/armes",
+      "type": "Item",
+      "system": "nephilim2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armures",
+      "label": "Armures & Protections",
+      "path": "packs/armures",
+      "type": "Item",
+      "system": "nephilim2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipements",
+      "label": "Équipement, Focus & Artefacts",
+      "path": "packs/equipements",
+      "type": "Item",
+      "system": "nephilim2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "incarnations",
+      "label": "Époques d'Incarnation",
+      "path": "packs/incarnations",
+      "type": "Item",
+      "system": "nephilim2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Nephilim 2E — Sciences Occultes",
+      "sorting": "m",
+      "color": "#4a2c6b",
+      "packs": [
+        "sortileges",
+        "invocations",
+        "formules"
+      ]
+    },
+    {
+      "name": "Nephilim 2E — Équipement & Incarnations",
+      "sorting": "m",
+      "color": "#6b4a2c",
+      "packs": [
+        "armes",
+        "armures",
+        "equipements",
+        "incarnations"
+      ]
+    }
+  ],
+  "grid": {
+    "distance": 1,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "sante.niveau",
+  "secondaryTokenAttribute": "ka.valeur",
+  "url": "https://github.com/tigloux/nephilim2e",
+  "manifest": "https://github.com/tigloux/nephilim2e/releases/latest/download/system.json",
+  "download": "https://github.com/tigloux/nephilim2e/releases/latest/download/nephilim2e.zip"
+}

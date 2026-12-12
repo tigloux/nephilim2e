@@ -1,0 +1,52 @@
+<section class="tab progression-tab-pane {{tab.cssClass}}" data-group="progression" data-tab="etude">
+  <div class="neph-card">
+    <h3>Progression par l'Étude (Sources documentaires)</h3>
+    <p class="dialog-hint">
+      Oppose le <strong>POT de Richesse</strong> de la source (Actif) au <strong>POT S'informer</strong> du personnage (<strong>{{scoreSInformer}}% → POT {{potSInformer}}</strong>, Passif). Compétences physiques plafonnées à <strong>50 %</strong> (base comprise).
+    </p>
+
+    <div class="neph-dialog-row">
+      <label>Compétence étudiée</label>
+      <select name="etudeCible">
+        {{#each cibles as |c|}}
+          <option value="{{c.value}}">{{c.groupe}} — {{c.nom}} (Nep : {{c.scoreNep}}% / Total : {{c.totalNep}}%)</option>
+        {{/each}}
+      </select>
+    </div>
+
+    <div class="neph-dialog-row">
+      <label>POT Richesse Source</label>
+      <input type="number" name="potSource" value="12" min="1" max="30" />
+    </div>
+
+    <div class="neph-dialog-row">
+      <label>% de la Source (1–20)</label>
+      <input type="number" name="pctSource" value="6" min="1" max="20" />
+    </div>
+
+    <div class="neph-dialog-row">
+      <label>Palier de temps</label>
+      <select name="palierEtude">
+        {{#each paliersEtude as |p idx|}}
+          <option value="{{idx}}" {{#if (eq idx 1)}}selected{{/if}}>{{p.label}}</option>
+        {{/each}}
+      </select>
+    </div>
+
+    <div class="neph-dialog-row">
+      <label>Nature du support</label>
+      <select name="multSupport">
+        <option value="1" selected>Standard (×1)</option>
+        <option value="0.5">Audiovisuel / Initiation (÷2)</option>
+        <option value="2">Peu lisible / Complexe / Manuscrit (×2)</option>
+        <option value="4">Très gros volume dense (×4)</option>
+      </select>
+    </div>
+
+    <div class="ephem-actions-row">
+      <button type="button" class="occult-cast-btn" data-action="lancerEtude">
+        <i class="fa-solid fa-book-open"></i> Résoudre la période d'Étude (T.U.)
+      </button>
+    </div>
+  </div>
+</section>

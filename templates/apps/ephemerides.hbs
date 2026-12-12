@@ -1,0 +1,84 @@
+<div class="ephemerides-body">
+  <div class="neph-card">
+    <header class="card-title-row">
+      <h3>Calendrier Planétaire</h3>
+      <label class="checkbox-inline">
+        <input type="checkbox" name="activerConjonctions" {{checked activerConjonctions}} />
+        <span>Conjonctions actives</span>
+      </label>
+    </header>
+
+    <div class="neph-dialog-row">
+      <label>Mois zodiacal</label>
+      <select name="moisZodiacal">
+        {{selectOptions moisChoices selected=moisZodiacal}}
+      </select>
+    </div>
+
+    <div class="neph-dialog-row">
+      <label>Jour planétaire</label>
+      <div class="ephem-day-row">
+        <select name="jourPlanetaire">
+          {{selectOptions jourChoices selected=jourPlanetaire}}
+        </select>
+        <button type="button" class="quick-tool-btn" data-action="jourSuivant" title="Passer au jour suivant">
+          <i class="fa-solid fa-forward-step"></i> +1 jour
+        </button>
+      </div>
+    </div>
+
+    <div class="neph-occult-summary">
+      <div>Type détecté : <strong>{{regle.label}}</strong> (Dé : <strong>{{regle.formule}}</strong>)</div>
+    </div>
+
+    <div class="ephem-actions-row">
+      <button type="button" class="occult-cast-btn" data-action="tirerConjonction">
+        <i class="fa-solid fa-dice"></i> Tirer la conjonction du jour ({{regle.formule}})
+      </button>
+      <button type="button" class="quick-tool-btn" data-action="annoncerChat" title="Partager les Éphémérides du jour dans le chat">
+        <i class="fa-solid fa-bullhorn"></i> Annoncer
+      </button>
+    </div>
+  </div>
+
+  <div class="neph-card">
+    <h3>Réglage manuel &amp; Effets sur le Pentacle</h3>
+    <div class="neph-dialog-row">
+      <label>Champ dominant</label>
+      <select name="champDominantJour">
+        {{selectOptions champChoices selected=champDominantJour}}
+      </select>
+    </div>
+    <div class="neph-dialog-row">
+      <label>Force du modificateur</label>
+      <input type="number" name="modificateurAstrologique" value="{{modificateurAstrologique}}" min="0" max="10" />
+    </div>
+
+    <div class="ephem-preview-grid">
+      {{#each apercuElements as |el|}}
+        <div class="ephem-elem-badge {{el.css}}" style="--elem-color: {{el.couleur}};">
+          <span class="ephem-elem-name">{{el.label}}</span>
+          <span class="ephem-elem-val">{{el.modText}}</span>
+        </div>
+      {{/each}}
+    </div>
+
+    {{#if alerteKhaiba}}
+      <p class="neph-alert danger">
+        <i class="fa-solid fa-skull"></i> <strong>Grande Conjonction maximale (10) :</strong> les Nephilim dont l'élément dominant est opposé risquent un jet de <strong>Khaïba</strong> (p. 176).
+      </p>
+    {{/if}}
+  </div>
+
+  {{#if peutPlexusNexus}}
+    <div class="neph-card">
+      <header class="card-title-row">
+        <h3>Conjonctions hors normes (Bonus &ge; 6)</h3>
+        <button type="button" class="occult-cast-btn" data-action="testerPlexusNexus">
+          <i class="fa-solid fa-sparkles"></i> Tester Plexus / Nexus (1d100)
+        </button>
+      </header>
+      <p class="dialog-hint">Unités = {{modificateurAstrologique}} → <strong>Plexus</strong> (Stase 1 pt/h) | Jet &lt; {{modificateurAstrologique}} → <strong>Nexus</strong> (Stase 5 pts/h) | Jet = {{modificateurAstrologique}} → <strong>Nexus &gt; 10 ans</strong>.</p>
+    </div>
+  {{/if}}
+</div>

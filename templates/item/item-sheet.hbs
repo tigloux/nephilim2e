@@ -1,0 +1,95 @@
+<div class="item-sheet-body">
+  <header class="neph-sheet-header">
+    <img class="profile-img small" src="{{item.img}}" data-action="editImage" data-edit="img" alt="{{item.name}}" />
+    <div class="header-main">
+      <input class="char-name" name="name" type="text" value="{{item.name}}" />
+    </div>
+  </header>
+
+  <div class="neph-card">
+    {{#if (eq item.type "arme")}}
+      <div class="two-col-grid">
+        <label><span>Type d'arme</span><select name="system.typeArme">{{selectOptions typeArmeChoices selected=system.typeArme}}</select></label>
+        <label><span>Compétence</span><select name="system.competence">{{selectOptions competencesCombatChoices selected=system.competence}}</select></label>
+        <label><span>Dommages de base</span><input type="number" name="system.dommagesBase" value="{{system.dommagesBase}}" min="0" /></label>
+        <label><span>POT de Gravité</span><input type="number" name="system.potGravite" value="{{system.potGravite}}" min="0" /></label>
+        <label><span>Potentiel de Parade</span><input type="number" name="system.parade" value="{{system.parade}}" min="0" /></label>
+        <label><span>Cadence</span><input type="text" name="system.cadence" value="{{system.cadence}}" /></label>
+        <label><span>Munitions (actuel)</span><input type="number" name="system.munitions" value="{{system.munitions}}" min="0" /></label>
+        <label><span>Munitions (max)</span><input type="number" name="system.munitionsMax" value="{{system.munitionsMax}}" min="0" /></label>
+        <label><span>Portée moyenne</span><input type="text" name="system.porteeMoyenne" value="{{system.porteeMoyenne}}" /></label>
+        <label><span>Portée longue</span><input type="text" name="system.porteeLongue" value="{{system.porteeLongue}}" /></label>
+        <label class="checkbox-inline"><input type="checkbox" name="system.armeNaturelle" {{checked system.armeNaturelle}} /><span>Arme naturelle (POT = FOR)</span></label>
+        <label class="checkbox-inline"><input type="checkbox" name="system.equipe" {{checked system.equipe}} /><span>Équipée</span></label>
+      </div>
+    {{/if}}
+
+    {{#if (eq item.type "armure")}}
+      <div class="two-col-grid">
+        <label><span>Prot. Physique</span><input type="number" name="system.protectionPhysique" value="{{system.protectionPhysique}}" min="0" /></label>
+        <label><span>Prot. Armes à feu</span><input type="number" name="system.protectionFeu" value="{{system.protectionFeu}}" min="0" /></label>
+        <label><span>Prot. Magique</span><input type="number" name="system.protectionMagique" value="{{system.protectionMagique}}" min="0" /></label>
+        <label><span>Malus Confront./Discr. (%)</span><input type="number" name="system.malus" value="{{system.malus}}" max="0" /></label>
+        <label class="checkbox-inline"><input type="checkbox" name="system.equipe" {{checked system.equipe}} /><span>Équipée</span></label>
+      </div>
+    {{/if}}
+
+    {{#if (eq item.type "sortilege")}}
+      <div class="two-col-grid">
+        <label><span>Cercle</span><select name="system.cercle">{{selectOptions cerclesMagie selected=system.cercle}}</select></label>
+        <label><span>Ka-Élément</span><select name="system.element">{{selectOptions elementChoices selected=system.element}}</select></label>
+        <label><span>Seuil (%)</span><input type="number" name="system.seuil" value="{{system.seuil}}" /></label>
+        <label><span>Portée</span><input type="text" name="system.portee" value="{{system.portee}}" /></label>
+        <label><span>Durée</span><input type="text" name="system.duree" value="{{system.duree}}" /></label>
+        <label><span>Focus</span><input type="text" name="system.focus" value="{{system.focus}}" /></label>
+      </div>
+    {{/if}}
+
+    {{#if (eq item.type "invocation")}}
+      <div class="two-col-grid">
+        <label><span>Cercle</span><select name="system.cercle">{{selectOptions cerclesKabbale selected=system.cercle}}</select></label>
+        <label><span>Ka-Élément</span><select name="system.element">{{selectOptions elementChoices selected=system.element}}</select></label>
+        <label><span>Monde</span><input type="text" name="system.monde" value="{{system.monde}}" /></label>
+        <label><span>Séphirah</span><input type="text" name="system.sephirah" value="{{system.sephirah}}" /></label>
+        <label><span>Seuil (%)</span><input type="number" name="system.seuil" value="{{system.seuil}}" /></label>
+        <label><span>Contrat</span><input type="number" name="system.contrat" value="{{system.contrat}}" /></label>
+        <label><span>Rupture</span><input type="text" name="system.rupture" value="{{system.rupture}}" /></label>
+        <label><span>Durée</span><input type="text" name="system.duree" value="{{system.duree}}" /></label>
+      </div>
+    {{/if}}
+
+    {{#if (eq item.type "formule")}}
+      <div class="two-col-grid">
+        <label><span>Cercle</span><select name="system.cercle">{{selectOptions cerclesAlchimie selected=system.cercle}}</select></label>
+        <label><span>Ka-Élément</span><select name="system.element">{{selectOptions elementChoices selected=system.element}}</select></label>
+        <label><span>Substance</span><input type="text" name="system.substance" value="{{system.substance}}" /></label>
+        <label><span>Doses disponibles</span><input type="number" name="system.dosesDisponibles" value="{{system.dosesDisponibles}}" /></label>
+        <label><span>Seuil (%)</span><input type="number" name="system.seuil" value="{{system.seuil}}" /></label>
+        <label><span>Support</span><input type="text" name="system.support" value="{{system.support}}" /></label>
+      </div>
+    {{/if}}
+
+    {{#if (eq item.type "incarnation")}}
+      <div class="two-col-grid">
+        <label><span>Époque</span><input type="text" name="system.epoque" value="{{system.epoque}}" /></label>
+        <label><span>Simulacre</span><input type="text" name="system.simulacre" value="{{system.simulacre}}" /></label>
+        <label><span>Vécu</span><input type="number" name="system.vecu" value="{{system.vecu}}" /></label>
+        <label><span>Sapience</span><input type="number" name="system.sapience" value="{{system.sapience}}" /></label>
+        <label><span>Effet Mnémos</span><input type="number" name="system.effetMnemos" value="{{system.effetMnemos}}" /></label>
+      </div>
+    {{/if}}
+
+    {{#if (eq item.type "equipement")}}
+      <div class="two-col-grid">
+        <label><span>Catégorie</span><input type="text" name="system.categorie" value="{{system.categorie}}" /></label>
+        <label><span>Quantité</span><input type="number" name="system.quantite" value="{{system.quantite}}" /></label>
+        <label><span>POT Richesse</span><input type="number" name="system.potRichesse" value="{{system.potRichesse}}" /></label>
+      </div>
+    {{/if}}
+  </div>
+
+  <div class="neph-card">
+    <h3>Description</h3>
+    <prose-mirror name="system.description" value="{{system.description}}" compact="false">{{{enrichedDescription}}}</prose-mirror>
+  </div>
+</div>

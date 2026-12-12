@@ -1,0 +1,363 @@
+<div class="incarnation-wizard-body">
+  <!-- Barre de mode : Création standard vs Nephilim préexistant -->
+  <div class="neph-card wizard-mode-bar">
+    <div class="wizard-mode-buttons">
+      <button type="button" class="toolbar-btn {{#if isCreation}}fav-toggle-btn is-active{{/if}}"
+              data-action="setMode" data-mode="creation">
+        <i class="fa-solid fa-dice"></i> Mode Création standard (2d6)
+      </button>
+      <button type="button" class="toolbar-btn {{#if isPreexistant}}fav-toggle-btn is-active{{/if}}"
+              data-action="setMode" data-mode="preexistant">
+        <i class="fa-solid fa-user-check"></i> Mode Nephilim préexistant (Saisie libre)
+      </button>
+    </div>
+    {{#if isPreexistant}}
+      <p class="neph-alert info">
+        <strong>Mode préexistant actif :</strong> aucune limite de points de Vécu ou de Sapience. Vous pouvez remplir la Sapience manuellement (ou la laisser à 0) et cocher librement vos simulacres, compétences, intrigues et sorts.
+      </p>
+    {{/if}}
+  </div>
+
+  <!-- Choix de l'époque & options d'application -->
+  <div class="neph-card">
+    <div class="wizard-era-row">
+      <label class="wizard-era-select">
+        <span>Époque d'Incarnation</span>
+        <select name="eraId">
+          {{#each eraChoices as |e|}}
+            <option value="{{e.id}}" {{#if e.selected}}selected{{/if}}>{{e.label}}</option>
+          {{/each}}
+        </select>
+      </label>
+    </div>
+
+    {{#unless era}}
+      <div class="two-col-grid">
+        <label><span>Nom de l'Incarnation</span><input type="text" name="customName" value="{{state.customName}}" /></label>
+        <label><span>Époque / Dates</span><input type="text" name="customEpoque" value="{{state.customEpoque}}" /></label>
+      </div>
+      <label><span>Simulacre(s)</span><input type="text" name="customSimulacre" value="{{state.customSimulacre}}" placeholder="ex. Érudit, Chevalier..." /></label>
+    {{/unless}}
+
+    <div class="wizard-apply-toggles">
+      <label class="wizard-check">
+        <input type="checkbox" name="appliquerKa" {{#if state.appliquerKa}}checked{{/if}} />
+        <span>Retirer 2 points de Ka (règle d'incarnation 2E)</span>
+      </label>
+      <label class="wizard-check">
+        <input type="checkbox" name="appliquerBonus" {{#if state.appliquerBonus}}checked{{/if}} />
+        <span>Appliquer les compétences, sciences occultes &amp; sorts sur la fiche</span>
+      </label>
+      <label class="wizard-check">
+        <input type="checkbox" name="creerItemsEquipement" {{#if state.creerItemsEquipement}}checked{{/if}} />
+        <span>Créer les objets Refuge / Artefact dans Équipement</span>
+      </label>
+    </div>
+  </div>
+
+  <!-- Étape 1 : Vécu & Simulacres -->
+  <div class="neph-card">
+    <header class="card-title-row">
+      <h3>1. Vécu &amp; Simulacres</h3>
+      <div class="wizard-budget-bar">
+        <button type="button" class="icon-btn" data-action="rollVecu" title="Lancer 2d6 pour le Vécu">
+          <i class="fa-solid fa-dice"></i> 2d6
+        </button>
+        <label class="inline-field">
+          <span>Vécu</span>
+          <input type="number" name="vecu" value="{{state.vecu}}" min="0" class="inline-num" />
+        </label>
+        <span class="item-meta">Culture : <strong>{{culturePreview}}%</strong></span>
+        <span class="wizard-budget-pill {{#if vecuOver}}is-over{{/if}}">
+          Dépensé : {{budgets.vecuSpent}}{{#if isCreation}} / {{state.vecu}} (reste {{budgets.vecuRemaining}}){{else}} (libre){{/if}}
+        </span>
+      </div>
+    </header>
+
+    {{#if simulacres.length}}
+      <div class="wizard-sim-grid">
+        {{#each simulacres as |sim|}}
+          <div class="wizard-sim-card {{#if sim.isSelected}}is-selected{{/if}}">
+            <div class="wizard-sim-header">
+              <button type="button" class="occult-cast-btn" data-action="toggleSimulacre" data-sim-id="{{sim.id}}">
+                <i class="fa-solid {{#if sim.isSelected}}fa-square-check{{else}}fa-square{{/if}}"></i>
+                {{sim.nom}}
+              </button>
+              <span class="item-meta">{{sim.costDisplay}} pts</span>
+            </div>
+
+            <div class="wizard-skill-section">
+              <span class="wizard-sublabel">Base (incluses — cliquer pour doubler +1 pt) :</span>
+              <div class="wizard-chip-list">
+                {{#each sim.base as |sk|}}
+                  <button type="button"
+                          class="wizard-chip {{#if ../isSelected}}is-included{{/if}} {{#if sk.isDoubled}}is-doubled{{/if}}"
+                          data-action="toggleBaseDouble" data-sim-id="{{../id}}" data-label="{{sk.label}}"
+                          {{#unless ../isSelected}}disabled{{/unless}}
+                          title="Cliquer pour doubler cette compétence (+1 pt de Vécu)">
+                    {{sk.label}} +{{sk.val}}{{#if sk.isDoubled}} (×2){{/if}}
+                  </button>
+                {{/each}}
+              </div>
+            </div>
+
+            {{#if sim.options.length}}
+              <div class="wizard-skill-section">
+                <span class="wizard-sublabel">Options (+1 pt chacune) :</span>
+                <div class="wizard-chip-list">
+                  {{#each sim.options as |sk|}}
+                    <button type="button"
+                            class="wizard-chip is-option {{#if sk.isChosen}}is-chosen{{/if}}"
+                            data-action="toggleOptionSkill" data-sim-id="{{../id}}" data-label="{{sk.label}}"
+                            {{#unless ../isSelected}}disabled{{/unless}}>
+                      {{sk.label}} +{{sk.val}}
+                    </button>
+                  {{/each}}
+                </div>
+              </div>
+            {{/if}}
+          </div>
+        {{/each}}
+      </div>
+    {{else}}
+      <p class="empty-list-hint">Mode époque personnalisée : saisissez votre Vécu et le nom du simulacre ci-dessus.</p>
+    {{/if}}
+  </div>
+
+  <!-- Étape 2 : Sapience & Intrigues occultes -->
+  <div class="neph-card">
+    <header class="card-title-row">
+      <h3>2. Sapience &amp; Intrigues occultes</h3>
+      <div class="wizard-budget-bar">
+        <button type="button" class="icon-btn" data-action="rollSapience" title="Lancer 2d6 pour la Sapience">
+          <i class="fa-solid fa-dice"></i> 2d6
+        </button>
+        <label class="inline-field">
+          <span>Sapience</span>
+          <input type="number" name="sapience" value="{{state.sapience}}" min="0" class="inline-num" />
+        </label>
+        <label class="inline-field">
+          <span>Mnémos</span>
+          <input type="number" name="effetMnemos" value="{{state.effetMnemos}}" min="0" class="inline-num" />
+        </label>
+        <span class="wizard-budget-pill {{#if sapienceOver}}is-over{{/if}}">
+          Dépensé : {{budgets.sapienceSpent}}{{#if isCreation}} / {{state.sapience}} (reste {{budgets.sapienceRemaining}}){{else}} (libre){{/if}}
+        </span>
+      </div>
+    </header>
+
+    <div class="wizard-apply-toggles">
+      <label class="wizard-check"><input type="checkbox" name="creerRefuge" {{#if state.creerRefuge}}checked{{/if}} /> <span>Créer un Refuge (1 pt)</span></label>
+      <label class="wizard-check"><input type="checkbox" name="retrouverRefuge" {{#if state.retrouverRefuge}}checked{{/if}} /> <span>Retrouver un Refuge (1 pt)</span></label>
+      <label class="wizard-check"><input type="checkbox" name="creerFraternite" {{#if state.creerFraternite}}checked{{/if}} /> <span>Constituer une Fraternité (1 pt)</span></label>
+    </div>
+
+    {{#if intrigues.length}}
+      <div class="wizard-intrigue-list">
+        {{#each intrigues as |intr|}}
+          <div class="wizard-intrigue-card {{#if intr.niveauActuel}}is-selected{{/if}}">
+            <div class="wizard-intrigue-header">
+              <div>
+                <strong>{{intr.nom}}</strong>
+                <span class="item-meta">({{intr.cout}} pt{{#if (gt intr.cout 1)}}s{{/if}})</span>
+                {{#if intr.note}}<span class="item-meta"> — <em>{{intr.note}}</em></span>{{/if}}
+              </div>
+              {{#if intr.niveauActuel}}
+                <div class="item-controls">
+                  <button type="button" class="icon-btn" data-action="rollStaseCheck" data-int-id="{{intr.id}}"
+                          title="Tester la remise en stase (1d6 ≤ {{intr.staseMax}})">
+                    <i class="fa-solid fa-dice-d6"></i> Stase (1–{{intr.staseMax}})
+                  </button>
+                  {{#if intr.staseTriggered}}
+                    <button type="button" class="icon-btn {{#if intr.staseEvitee}}is-equipped{{/if}}"
+                            data-action="toggleEviterStase" data-int-id="{{intr.id}}"
+                            title="Dépenser 1 pt de Sapience pour éviter la remise en stase">
+                      {{#if intr.staseEvitee}}Stase évitée (-1 pt){{else}}Éviter (-1 pt){{/if}}
+                    </button>
+                  {{/if}}
+                </div>
+              {{/if}}
+            </div>
+
+            <div class="wizard-levels">
+              {{#each intr.niveaux as |lvl|}}
+                <button type="button"
+                        class="wizard-level-btn {{#if lvl.isActive}}is-active{{/if}} {{#if lvl.isSelectedLevel}}is-chosen{{/if}}"
+                        data-action="setIntrigueLevel" data-int-id="{{../id}}" data-niveau="{{lvl.niveau}}">
+                  <span class="lvl-badge">Niv. {{lvl.niveau}} ({{lvl.stase}})</span>
+                  <span class="lvl-text">{{lvl.effet}}</span>
+                </button>
+              {{/each}}
+            </div>
+
+            {{#if intr.activeDecisions.length}}
+              <div class="wizard-intrigue-choices">
+                {{#each intr.activeDecisions as |dec|}}
+                  <div class="wizard-choice-row">
+                    <span class="wizard-choice-lvl">Niv. {{dec.niveau}} :</span>
+
+                    {{#if dec.isSortOuMagie}}
+                      <div class="wizard-choice-toggle">
+                        <button type="button" class="wizard-chip {{#if dec.pickedMagie}}is-chosen{{/if}}"
+                                data-action="setLevelChoice" data-decision-key="{{dec.key}}" data-choice="magie">
+                          <i class="fa-solid fa-arrow-trend-up"></i> Magie +{{dec.choiceMagieVal}}%
+                        </button>
+                        <button type="button" class="wizard-chip {{#if dec.pickedSort}}is-chosen{{/if}}"
+                                data-action="setLevelChoice" data-decision-key="{{dec.key}}" data-choice="sort">
+                          <i class="fa-solid fa-wand-sparkles"></i> {{dec.sortBtnLabel}}
+                        </button>
+                      </div>
+                    {{/if}}
+
+                    {{#if dec.isMagieOuKabbale}}
+                      <div class="wizard-choice-toggle">
+                        <button type="button" class="wizard-chip {{#if dec.pickedMagie}}is-chosen{{/if}}"
+                                data-action="setLevelChoice" data-decision-key="{{dec.key}}" data-choice="magie">
+                          Magie +{{dec.choiceMagieVal}}%
+                        </button>
+                        <button type="button" class="wizard-chip {{#if dec.pickedKabbale}}is-chosen{{/if}}"
+                                data-action="setLevelChoice" data-decision-key="{{dec.key}}" data-choice="kabbale">
+                          Kabbale +{{dec.choiceMagieVal}}%
+                        </button>
+                      </div>
+                    {{/if}}
+
+                    {{#each dec.spellSelectors as |sel|}}
+                      <div class="wizard-spell-picker">
+                        <label>{{sel.label}} :</label>
+                        {{#if sel.hasOptions}}
+                          <select class="wizard-spell-select" data-slot-key="{{sel.slotKey}}">
+                            <option value="">— Choisir dans le compendium —</option>
+                            {{#each sel.groups as |grp|}}
+                              <optgroup label="{{grp.label}}">
+                                {{#each grp.options as |opt|}}
+                                  <option value="{{opt.uuid}}" {{#if opt.selected}}selected{{/if}}>{{opt.label}}</option>
+                                {{/each}}
+                              </optgroup>
+                            {{/each}}
+                          </select>
+                        {{else}}
+                          <span class="empty-list-hint">Compendium vide — importez les compendiums pour choisir ici.</span>
+                        {{/if}}
+                      </div>
+                    {{/each}}
+                  </div>
+                {{/each}}
+              </div>
+            {{/if}}
+
+            {{#if intr.staseRoll}}
+              <p class="neph-alert {{#if intr.staseTriggered}}{{#if intr.staseEvitee}}info{{else}}danger{{/if}}{{else}}success{{/if}}">
+                Jet de Stase : <strong>{{intr.staseRoll}}</strong> (seuil 1–{{intr.staseMax}}) —
+                {{#if intr.staseTriggered}}
+                  {{#if intr.staseEvitee}}Remise en stase évitée (-1 pt Sapience).{{else}}Remise en stase déclenchée !{{/if}}
+                {{else}}
+                  Évitée !
+                {{/if}}
+              </p>
+            {{/if}}
+          </div>
+        {{/each}}
+      </div>
+    {{/if}}
+  </div>
+
+  <!-- Étape 3 : Sciences occultes, Stase, Artefact, Akasha & Récapitulatif -->
+  <div class="neph-card">
+    <h3>3. Affectations &amp; Récapitulatif</h3>
+
+    <div class="two-col-grid">
+      <label>
+        <span>Cercle Magie (pour bonus Magie)</span>
+        <select name="cercleMagie">
+          <option value="basse" {{#if (eq state.cercleMagie "basse")}}selected{{/if}}>Basse Magie (1er)</option>
+          <option value="haute" {{#if (eq state.cercleMagie "haute")}}selected{{/if}}>Haute Magie (2e)</option>
+          <option value="grandSecret" {{#if (eq state.cercleMagie "grandSecret")}}selected{{/if}}>Grand Secret (3e)</option>
+        </select>
+      </label>
+      <label>
+        <span>Cercle Kabbale (pour bonus Kabbale)</span>
+        <select name="cercleKabbale">
+          <option value="premier" {{#if (eq state.cercleKabbale "premier")}}selected{{/if}}>Sceaux (1er)</option>
+          <option value="deuxieme" {{#if (eq state.cercleKabbale "deuxieme")}}selected{{/if}}>Pentacles (2e)</option>
+          <option value="troisieme" {{#if (eq state.cercleKabbale "troisieme")}}selected{{/if}}>Clés (3e)</option>
+        </select>
+      </label>
+      <label>
+        <span>Cercle Alchimie (pour bonus Alchimie)</span>
+        <select name="cercleAlchimie">
+          <option value="oeuvreNoir" {{#if (eq state.cercleAlchimie "oeuvreNoir")}}selected{{/if}}>Œuvre au Noir (1er)</option>
+          <option value="oeuvreBlanc" {{#if (eq state.cercleAlchimie "oeuvreBlanc")}}selected{{/if}}>Œuvre au Blanc (2e)</option>
+          <option value="oeuvreRouge" {{#if (eq state.cercleAlchimie "oeuvreRouge")}}selected{{/if}}>Grand Œuvre (3e)</option>
+        </select>
+      </label>
+      {{#if hasScienceChoice}}
+        <label>
+          <span>Science occulte au choix (+{{summary.occultTotals.choix}}%)</span>
+          <select name="scienceLibre">
+            <option value="magie" {{#if (eq state.scienceLibre "magie")}}selected{{/if}}>Magie</option>
+            <option value="kabbale" {{#if (eq state.scienceLibre "kabbale")}}selected{{/if}}>Kabbale</option>
+            <option value="alchimie" {{#if (eq state.scienceLibre "alchimie")}}selected{{/if}}>Alchimie</option>
+          </select>
+        </label>
+      {{/if}}
+    </div>
+
+    <div class="two-col-grid">
+      <label>
+        <span>Stase d'époque {{#if era.stases.length}}<button type="button" class="mini-dice-btn" data-action="rollTableD6" data-table="stases" title="Tirer 1d6 sur la table des Stases"><i class="fa-solid fa-dice-d6"></i></button>{{/if}}</span>
+        <input type="text" name="staseChoisie" value="{{state.staseChoisie}}" placeholder="Ex. Même stase ou objet..." />
+      </label>
+      <label>
+        <span>Arcane Majeur (si Adoption)</span>
+        <input type="text" name="arcaneChoisi" value="{{arcaneDisplay}}" placeholder="Ex. Arcane II — La Papesse" />
+      </label>
+      {{#if era.artefacts.length}}
+        <label>
+          <span>Artefact / Tatouage <button type="button" class="mini-dice-btn" data-action="rollTableD6" data-table="artefacts" title="Tirer 1d6 sur la table des Artefacts"><i class="fa-solid fa-dice-d6"></i></button></span>
+          <input type="text" name="artefactChoisi" value="{{state.artefactChoisi}}" placeholder="Cliquer sur le dé pour tirer..." />
+        </label>
+      {{/if}}
+      {{#if era.akasha.length}}
+        <label>
+          <span>Akasha <button type="button" class="mini-dice-btn" data-action="rollTableD6" data-table="akasha" title="Tirer 1d6 sur la table des Akasha"><i class="fa-solid fa-dice-d6"></i></button></span>
+          <input type="text" name="akashaChoisi" value="{{state.akashaChoisi}}" placeholder="Cliquer sur le dé pour tirer..." />
+        </label>
+      {{/if}}
+    </div>
+
+    {{#if summary.skills.length}}
+      <div class="neph-occult-summary">
+        <strong>Aperçu des compétences cumulées (colonne Nephilim) :</strong>
+        <span>{{#each summary.skills as |sk|}}{{sk.label}} +{{sk.val}}%{{#unless @last}}, {{/unless}}{{/each}}</span>
+      </div>
+    {{/if}}
+
+    {{#if hasOccultPreview}}
+      <div class="neph-occult-summary">
+        <strong>Aperçu des Sciences Occultes :</strong>
+        <span>
+          {{#if summary.occultTotals.magie}}Magie {{summary.occultTotals.magie}}% {{/if}}
+          {{#if summary.occultTotals.kabbale}}Kabbale {{summary.occultTotals.kabbale}}% {{/if}}
+          {{#if summary.occultTotals.alchimie}}Alchimie {{summary.occultTotals.alchimie}}% {{/if}}
+          {{#if summary.occultTotals.choix}}Science au choix +{{summary.occultTotals.choix}}%{{/if}}
+        </span>
+      </div>
+    {{/if}}
+
+    {{#if summary.selectedSpells.length}}
+      <div class="neph-occult-summary">
+        <strong>Sorts sélectionnés à ajouter sur la fiche :</strong>
+        <span>{{#each summary.selectedSpells as |sp|}}{{sp.name}}{{#unless @last}}, {{/unless}}{{/each}}</span>
+      </div>
+    {{/if}}
+  </div>
+
+  <!-- Pied de page -->
+  <footer class="wizard-footer">
+    <button type="button" class="toolbar-btn" data-action="cancelWizard">Annuler</button>
+    <button type="button" class="occult-cast-btn wizard-submit-btn" data-action="applyIncarnation">
+      <i class="fa-solid fa-check"></i> Appliquer l'Incarnation sur {{actor.name}}
+    </button>
+  </footer>
+</div>

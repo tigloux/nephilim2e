@@ -1,0 +1,41 @@
+<div class="nephilim2e chat-card">
+  <header class="card-header">
+    <h3>
+      {{#if icon}}<i class="{{icon}}"></i> {{/if}}{{label}}
+    </h3>
+    {{#if badge}}
+      <span class="seuil-badge">{{badge}}</span>
+    {{/if}}
+  </header>
+
+  {{#if detail}}
+    <p class="card-detail">{{detail}}</p>
+  {{/if}}
+
+  <div class="card-result {{cssClass}}">
+    <div class="roll-main">
+      <span class="roll-total">{{total}}</span>
+      {{#if margeText}}
+        <span class="roll-marge">{{margeText}}</span>
+      {{/if}}
+    </div>
+    <span class="roll-outcome">{{outcome}}</span>
+  </div>
+
+  {{#if actions.length}}
+    <div class="card-actions">
+      {{#each actions as |act|}}
+        <button type="button"
+                class="neph-chat-btn {{act.cssClass}}"
+                data-action="{{act.action}}"
+                data-actor-uuid="{{../actorUuid}}"
+                {{#if act.resKey}}data-res-key="{{act.resKey}}"{{/if}}
+                {{#if act.nextDie}}data-next-die="{{act.nextDie}}"{{/if}}
+                {{#if act.xpPath}}data-xp-path="{{act.xpPath}}"{{/if}}
+                {{#if act.specIndex}}data-spec-index="{{act.specIndex}}"{{/if}}>
+          {{#if act.icon}}<i class="{{act.icon}}"></i> {{/if}}{{act.label}}
+        </button>
+      {{/each}}
+    </div>
+  {{/if}}
+</div>

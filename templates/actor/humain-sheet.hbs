@@ -1,0 +1,106 @@
+<div class="humain-sheet-body">
+  <header class="neph-sheet-header">
+    <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" />
+    <div class="header-main">
+      <input class="char-name" name="name" type="text" value="{{actor.name}}" placeholder="Nom du PNJ" />
+      <div class="header-meta-grid">
+        <label><span>Profession</span><input type="text" name="system.identite.profession" value="{{system.identite.profession}}" /></label>
+        <label><span>Affiliation</span><input type="text" name="system.identite.affiliation" value="{{system.identite.affiliation}}" /></label>
+      </div>
+    </div>
+  </header>
+
+  <div class="neph-card">
+    <h3>Caractéristiques</h3>
+    <div class="simulacre-substats">
+      <label><span>FOR</span><input type="number" name="system.caracteristiques.for" value="{{system.caracteristiques.for}}" /></label>
+      <label><span>CON</span><input type="number" name="system.caracteristiques.con" value="{{system.caracteristiques.con}}" /></label>
+      <label><span>DEX</span><input type="number" name="system.caracteristiques.dex" value="{{system.caracteristiques.dex}}" /></label>
+      <label><span>INT</span><input type="number" name="system.caracteristiques.int" value="{{system.caracteristiques.int}}" /></label>
+      <label><span>CHA</span><input type="number" name="system.caracteristiques.cha" value="{{system.caracteristiques.cha}}" /></label>
+      <label><span>Ka-Soleil</span><input type="number" name="system.caracteristiques.kaSoleil" value="{{system.caracteristiques.kaSoleil}}" /></label>
+    </div>
+  </div>
+
+  <div class="neph-card">
+    <header class="card-title-row">
+      <h3>Santé</h3>
+      <div class="sante-row">
+        <select name="system.sante.niveau">{{selectOptions santeChoices selected=system.sante.niveau}}</select>
+        <label class="checkbox-inline"><input type="checkbox" name="system.sante.soigne" {{checked system.sante.soigne}} /><span>Soigné</span></label>
+        <button type="button" class="quick-tool-btn" data-action="rollResistanceDouleur"><i class="fa-solid fa-heart-pulse"></i> Douleur</button>
+      </div>
+    </header>
+  </div>
+
+  <div class="two-col-grid">
+    <div class="neph-card">
+      <header class="card-title-row">
+        <h3>Armes</h3>
+        <button type="button" class="icon-btn" data-action="createItem" data-type="arme"><i class="fa-solid fa-plus"></i></button>
+      </header>
+      <ul class="item-list">
+        {{#each armes as |item|}}
+          <li class="item-row">
+            <div class="item-main-info">
+              <button type="button" class="occult-cast-btn" data-action="attackArme" data-item-id="{{item.id}}">
+                <i class="fa-solid fa-swords"></i> {{item.name}}
+              </button>
+              <span class="item-meta">Dom. {{item.system.dommagesBase}} | POT {{item.system.potGravite}}</span>
+            </div>
+            <div class="item-controls">
+              <button type="button" class="icon-btn" data-action="editItem" data-item-id="{{item.id}}"><i class="fa-solid fa-pen"></i></button>
+              <button type="button" class="icon-btn danger" data-action="deleteItem" data-item-id="{{item.id}}"><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </li>
+        {{/each}}
+      </ul>
+    </div>
+
+    <div class="neph-card">
+      <header class="card-title-row">
+        <h3>Armures</h3>
+        <button type="button" class="icon-btn" data-action="createItem" data-type="armure"><i class="fa-solid fa-plus"></i></button>
+      </header>
+      <ul class="item-list">
+        {{#each armures as |item|}}
+          <li class="item-row">
+            <div class="item-main-info">
+              <button type="button" class="icon-btn {{#if item.system.equipe}}is-equipped{{/if}}" data-action="toggleEquipItem" data-item-id="{{item.id}}">
+                <i class="fa-solid fa-shield-halved"></i>
+              </button>
+              <span class="item-name">{{item.name}}</span>
+              <span class="item-meta">{{item.system.protectionPhysique}}/{{item.system.protectionFeu}}</span>
+            </div>
+            <div class="item-controls">
+              <button type="button" class="icon-btn" data-action="editItem" data-item-id="{{item.id}}"><i class="fa-solid fa-pen"></i></button>
+              <button type="button" class="icon-btn danger" data-action="deleteItem" data-item-id="{{item.id}}"><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </li>
+        {{/each}}
+      </ul>
+    </div>
+  </div>
+
+  <div class="neph-card">
+    <header class="card-title-row">
+      <h3>Compétences</h3>
+      <button type="button" class="icon-btn" data-action="addCompetence"><i class="fa-solid fa-plus"></i></button>
+    </header>
+    <ul class="item-list">
+      {{#each system.competences as |comp idx|}}
+        <li class="item-row">
+          <button type="button" class="icon-btn" data-action="rollCompetence" data-index="{{idx}}"><i class="fa-solid fa-dice-d10"></i></button>
+          <input type="text" name="system.competences.{{idx}}.nom" value="{{comp.nom}}" />
+          <input class="inline-num" type="number" name="system.competences.{{idx}}.valeur" value="{{comp.valeur}}" />%
+          <button type="button" class="icon-btn danger" data-action="deleteCompetence" data-index="{{idx}}"><i class="fa-solid fa-trash"></i></button>
+        </li>
+      {{/each}}
+    </ul>
+  </div>
+
+  <div class="neph-card">
+    <h3>Notes</h3>
+    <prose-mirror name="system.notes" value="{{system.notes}}" compact="true">{{{enrichedNotes}}}</prose-mirror>
+  </div>
+</div>

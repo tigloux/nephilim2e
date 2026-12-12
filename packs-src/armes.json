@@ -1,0 +1,742 @@
+[
+  {
+    "name": "Coup de poing",
+    "type": "arme",
+    "img": "icons/skills/melee/unarmed-punch-fist.webp",
+    "system": {
+      "competence": "bagarre",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": true,
+      "dommagesBase": 1,
+      "potGravite": 0,
+      "parade": 0,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Attaque à mains nues (blessure non ouverte). Le POT de gravité est égal à la <strong>FOR</strong> du combattant.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Coup de pied",
+    "type": "arme",
+    "img": "icons/skills/melee/unarmed-kick-yellow.webp",
+    "system": {
+      "competence": "bagarre",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": true,
+      "dommagesBase": 1,
+      "potGravite": 2,
+      "parade": 0,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Attaque à mains nues (blessure non ouverte). Le POT de gravité est égal à <strong>FOR + 2</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Poing américain",
+    "type": "arme",
+    "img": "icons/weapons/fist/claw-gauntlet-gray.webp",
+    "system": {
+      "competence": "bagarre",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": true,
+      "dommagesBase": 2,
+      "potGravite": 0,
+      "parade": 0,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Arme de bagarre renforcée. Le POT de gravité est égal à la <strong>FOR</strong> du combattant.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Matraque",
+    "type": "arme",
+    "img": "icons/weapons/clubs/club-baton-blue.webp",
+    "system": {
+      "competence": "melee",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": true,
+      "dommagesBase": 1,
+      "potGravite": 0,
+      "parade": 1,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Arme contondante (blessure non ouverte). Le POT de gravité est égal à la <strong>FOR</strong> du combattant.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Batte de baseball",
+    "type": "arme",
+    "img": "icons/weapons/clubs/club-simple-brown.webp",
+    "system": {
+      "competence": "melee",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": true,
+      "dommagesBase": 2,
+      "potGravite": 3,
+      "parade": 1,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Arme contondante lourde (blessure non ouverte). Le POT de gravité est égal à <strong>FOR + 3</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Cran d'arrêt",
+    "type": "arme",
+    "img": "icons/weapons/daggers/dagger-simple-steel.webp",
+    "system": {
+      "competence": "couteau",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": false,
+      "dommagesBase": 1,
+      "potGravite": 8,
+      "parade": 0,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Petite lame dissimulable (blessure ouverte).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Poignard / Couteau de boucher",
+    "type": "arme",
+    "img": "icons/weapons/daggers/dagger-straight-steel.webp",
+    "system": {
+      "competence": "couteau",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 10,
+      "parade": 1,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Arme blanche à lame courte mais robuste (blessure ouverte). Parade : réduit les dommages de 1 niveau.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Rapière",
+    "type": "arme",
+    "img": "icons/weapons/swords/sword-guard-steel-blue.webp",
+    "system": {
+      "competence": "escrime",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 12,
+      "parade": 2,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Épée d'estoc élégante, prisée des Templiers et des duellistes (blessure ouverte). Parade : 2 niveaux.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Épée",
+    "type": "arme",
+    "img": "icons/weapons/swords/sword-broad-steel.webp",
+    "system": {
+      "competence": "escrime",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 14,
+      "parade": 2,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Épée longue classique à une main (blessure ouverte). Parade : 2 niveaux.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Épée de chevalier",
+    "type": "arme",
+    "img": "icons/weapons/swords/greatsword-crossguard-steel.webp",
+    "system": {
+      "competence": "escrime",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": false,
+      "dommagesBase": 3,
+      "potGravite": 16,
+      "parade": 2,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Lourde épée médiévale à deux mains (blessure ouverte). Parade : 2 niveaux.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Hachette",
+    "type": "arme",
+    "img": "icons/weapons/axes/shortaxe-simple-steel.webp",
+    "system": {
+      "competence": "melee",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 12,
+      "parade": 1,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Petite hache maniable à une main (blessure ouverte).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Hache",
+    "type": "arme",
+    "img": "icons/weapons/axes/axe-battle-steel.webp",
+    "system": {
+      "competence": "melee",
+      "typeArme": "corpsACorps",
+      "armeNaturelle": false,
+      "dommagesBase": 3,
+      "potGravite": 15,
+      "parade": 1,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Grande hache de combat ou de bûcheron (blessure ouverte).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Derringer",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-pistol-flintlock-metal.webp",
+    "system": {
+      "competence": "armesPoing",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 10,
+      "parade": 0,
+      "porteeMoyenne": "10 m",
+      "porteeLongue": "20 m",
+      "cadence": "2",
+      "munitions": 2,
+      "munitionsMax": 2,
+      "equipe": true,
+      "description": "<p>Pistolet de poche à deux coups, très facile à dissimuler. Marché noir : POT 1–4.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Revolver 7.65 mm",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-pistol-brass.webp",
+    "system": {
+      "competence": "armesPoing",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 12,
+      "parade": 0,
+      "porteeMoyenne": "10 m",
+      "porteeLongue": "30 m",
+      "cadence": "2",
+      "munitions": 6,
+      "munitionsMax": 6,
+      "equipe": true,
+      "description": "<p>Revolver léger de petit calibre. Marché noir : POT 1–4.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Revolver 9 mm",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-pistol-brass.webp",
+    "system": {
+      "competence": "armesPoing",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 13,
+      "parade": 0,
+      "porteeMoyenne": "20 m",
+      "porteeLongue": "40 m",
+      "cadence": "2",
+      "munitions": 6,
+      "munitionsMax": 6,
+      "equipe": true,
+      "description": "<p>Revolver de service standard. Marché noir : POT 5–8.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Revolver .45",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-pistol-brass.webp",
+    "system": {
+      "competence": "armesPoing",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 14,
+      "parade": 0,
+      "porteeMoyenne": "30 m",
+      "porteeLongue": "50 m",
+      "cadence": "2",
+      "munitions": 6,
+      "munitionsMax": 6,
+      "equipe": true,
+      "description": "<p>Revolver de gros calibre à fort pouvoir d'arrêt. Marché noir : POT 5–8.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Revolver .357 Magnum",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-pistol-brass.webp",
+    "system": {
+      "competence": "armesPoing",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 3,
+      "potGravite": 15,
+      "parade": 0,
+      "porteeMoyenne": "50 m",
+      "porteeLongue": "80 m",
+      "cadence": "2",
+      "munitions": 6,
+      "munitionsMax": 6,
+      "equipe": true,
+      "description": "<p>Revolver lourd de police et d'intervention. Marché noir : POT 9–12.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Pistolet 9 mm",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-pistol-brown.webp",
+    "system": {
+      "competence": "armesPoing",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 13,
+      "parade": 0,
+      "porteeMoyenne": "20 m",
+      "porteeLongue": "40 m",
+      "cadence": "Auto",
+      "munitions": 17,
+      "munitionsMax": 17,
+      "equipe": true,
+      "description": "<p>Pistolet semi-automatique à grande capacité (type Glock / Beretta). Marché noir : POT 13–16.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Pistolet .45",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-pistol-brown.webp",
+    "system": {
+      "competence": "armesPoing",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 14,
+      "parade": 0,
+      "porteeMoyenne": "30 m",
+      "porteeLongue": "50 m",
+      "cadence": "Auto",
+      "munitions": 12,
+      "munitionsMax": 12,
+      "equipe": true,
+      "description": "<p>Pistolet automatique de gros calibre (rafale de 3 balles : +1 niveau et +3 POT de gravité). Marché noir : POT 13–16.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Fusil de chasse",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-wood-brown.webp",
+    "system": {
+      "competence": "armesEpaule",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 3,
+      "potGravite": 16,
+      "parade": 0,
+      "porteeMoyenne": "50 m",
+      "porteeLongue": "80 m",
+      "cadence": "2",
+      "munitions": 2,
+      "munitionsMax": 2,
+      "equipe": true,
+      "description": "<p>Fusil à double canon disponible légalement dans le commerce sur présentation d'une pièce d'identité.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Fusil à pompe",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-blunderbuss-gold.webp",
+    "system": {
+      "competence": "armesEpaule",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 3,
+      "potGravite": 16,
+      "parade": 0,
+      "porteeMoyenne": "30 m",
+      "porteeLongue": "60 m",
+      "cadence": "2",
+      "munitions": 6,
+      "munitionsMax": 6,
+      "equipe": true,
+      "description": "<p>Fusil à répétition très dévastateur à courte et moyenne portée.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Canon scié",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-blunderbuss-gold.webp",
+    "system": {
+      "competence": "armesEpaule",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 3,
+      "potGravite": 18,
+      "parade": 0,
+      "porteeMoyenne": "10 m",
+      "porteeLongue": "20 m",
+      "cadence": "2",
+      "munitions": 2,
+      "munitionsMax": 2,
+      "equipe": true,
+      "description": "<p>Fusil de chasse raccourci, facile à dissimuler sous un manteau et meurtrier à bout portant. Marché noir : POT 9–12.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Fusil Sniper",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-red.webp",
+    "system": {
+      "competence": "armesEpaule",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 3,
+      "potGravite": 18,
+      "parade": 0,
+      "porteeMoyenne": "200 m",
+      "porteeLongue": "500 m",
+      "cadence": "1",
+      "munitions": 6,
+      "munitionsMax": 6,
+      "equipe": true,
+      "description": "<p>Fusil de précision avec lunette de visée (divise par 2 le malus de distance si l'on vise une Passe). Marché noir : POT 13–16.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Pistolet mitrailleur",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-topbarrel.webp",
+    "system": {
+      "competence": "armesEpaule",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 14,
+      "parade": 0,
+      "porteeMoyenne": "30 m",
+      "porteeLongue": "50 m",
+      "cadence": "Auto",
+      "munitions": 30,
+      "munitionsMax": 30,
+      "equipe": true,
+      "description": "<p>Arme automatique compacte (type Uzi / MP5). Rafale de 3 balles ou tir automatique pleine cadence (arc de 45°, POT -5). Marché noir : POT 17–19.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Fusil d'assaut",
+    "type": "arme",
+    "img": "icons/weapons/guns/gun-topbarrel.webp",
+    "system": {
+      "competence": "armesEpaule",
+      "typeArme": "feu",
+      "armeNaturelle": false,
+      "dommagesBase": 3,
+      "potGravite": 16,
+      "parade": 0,
+      "porteeMoyenne": "100 m",
+      "porteeLongue": "200 m",
+      "cadence": "Auto",
+      "munitions": 30,
+      "munitionsMax": 30,
+      "equipe": true,
+      "description": "<p>Arme militaire automatique (type FAMAS / AK-47). Rafale de 3 balles ou tir automatique pleine cadence. Marché noir : POT 17–19.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Arc",
+    "type": "arme",
+    "img": "icons/weapons/bows/shortbow-recurve-brown.webp",
+    "system": {
+      "competence": "tir",
+      "typeArme": "jet",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 12,
+      "parade": 0,
+      "porteeMoyenne": "30 m",
+      "porteeLongue": "80 m",
+      "cadence": "1",
+      "munitions": 12,
+      "munitionsMax": 12,
+      "equipe": true,
+      "description": "<p>Arc de chasse ou de sport silencieux.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Arbalète",
+    "type": "arme",
+    "img": "icons/weapons/crossbows/crossbow-simple-brown.webp",
+    "system": {
+      "competence": "tir",
+      "typeArme": "jet",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 14,
+      "parade": 0,
+      "porteeMoyenne": "60 m",
+      "porteeLongue": "150 m",
+      "cadence": "1/2",
+      "munitions": 1,
+      "munitionsMax": 1,
+      "equipe": true,
+      "description": "<p>Arme silencieuse à forte pénétration (prisée des Mystères). Nécessite <strong>2 Passes</strong> pour être rechargée.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Couteau de lancer",
+    "type": "arme",
+    "img": "icons/weapons/thrown/dagger-thrown-steel.webp",
+    "system": {
+      "competence": "jet",
+      "typeArme": "jet",
+      "armeNaturelle": false,
+      "dommagesBase": 1,
+      "potGravite": 12,
+      "parade": 0,
+      "porteeMoyenne": "5 m",
+      "porteeLongue": "10 m",
+      "cadence": "1",
+      "munitions": 1,
+      "munitionsMax": 1,
+      "equipe": true,
+      "description": "<p>Couteau équilibré pour le lancer.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Hache de lancer",
+    "type": "arme",
+    "img": "icons/weapons/thrown/axe-thrown-steel.webp",
+    "system": {
+      "competence": "jet",
+      "typeArme": "jet",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 8,
+      "parade": 0,
+      "porteeMoyenne": "5 m",
+      "porteeLongue": "15 m",
+      "cadence": "1",
+      "munitions": 1,
+      "munitionsMax": 1,
+      "equipe": true,
+      "description": "<p>Hachette équilibrée pour le lancer.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Javelot",
+    "type": "arme",
+    "img": "icons/weapons/polearms/spear-simple-wood.webp",
+    "system": {
+      "competence": "jet",
+      "typeArme": "jet",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 12,
+      "parade": 0,
+      "porteeMoyenne": "10 m",
+      "porteeLongue": "25 m",
+      "cadence": "1",
+      "munitions": 1,
+      "munitionsMax": 1,
+      "equipe": true,
+      "description": "<p>Lance légère de jet.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Grenade défensive",
+    "type": "arme",
+    "img": "icons/weapons/thrown/grenade-round-iron.webp",
+    "system": {
+      "competence": "jet",
+      "typeArme": "jet",
+      "armeNaturelle": false,
+      "dommagesBase": 4,
+      "potGravite": 26,
+      "parade": 0,
+      "porteeMoyenne": "10 m",
+      "porteeLongue": "25 m",
+      "cadence": "1",
+      "munitions": 1,
+      "munitionsMax": 1,
+      "equipe": true,
+      "description": "<p>Explosif militaire : le POT de gravité baisse de <strong>2 par mètre</strong> au-delà du centre de l'explosion. Marché noir : POT 13–16.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Bâton de dynamite (200 g)",
+    "type": "arme",
+    "img": "icons/weapons/thrown/bomb-fuse-red.webp",
+    "system": {
+      "competence": "jet",
+      "typeArme": "jet",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 15,
+      "parade": 0,
+      "porteeMoyenne": "5 m",
+      "porteeLongue": "15 m",
+      "cadence": "1",
+      "munitions": 1,
+      "munitionsMax": 1,
+      "equipe": true,
+      "description": "<p>Explosif (POT 13–16) : centre d'explosion d'1 m de diamètre par tranche de 200 g, puis -2 POT par mètre supplémentaire.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Épée en Orichalque",
+    "type": "arme",
+    "img": "icons/weapons/swords/sword-runed-glowing.webp",
+    "system": {
+      "competence": "escrime",
+      "typeArme": "magique",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 14,
+      "parade": 2,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p><strong>Arme maudite (POT Orichalque : 10, à ajuster par le MJ).</strong> En plus des dommages physiques, le Nephilim touché oppose son Ka au POT d'orichalque sur la Table Universelle : échec = perte définitive de <strong>POT points de Ka</strong> (réussite = moitié). L'orichalque s'épuise d'autant à chaque utilisation et produit des Terres Rares.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Poignard en Orichalque",
+    "type": "arme",
+    "img": "icons/weapons/daggers/dagger-ritual-black.webp",
+    "system": {
+      "competence": "couteau",
+      "typeArme": "magique",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 10,
+      "parade": 1,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p><strong>Arme maudite (POT Orichalque : 6, à ajuster par le MJ).</strong> Inflige des dommages physiques normaux plus une perte définitive de Ka sur opposition Ka vs POT d'orichalque (moitié en cas de résistance réussie). L'orichalque s'épuise d'autant.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Balle en Orichalque (chargeur)",
+    "type": "arme",
+    "img": "icons/weapons/ammunition/bullets-cartridge-shell-gray.webp",
+    "system": {
+      "competence": "armesPoing",
+      "typeArme": "magique",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 13,
+      "parade": 0,
+      "porteeMoyenne": "20 m",
+      "porteeLongue": "40 m",
+      "cadence": "2",
+      "munitions": 6,
+      "munitionsMax": 6,
+      "equipe": true,
+      "description": "<p><strong>Munition anti-Nephilim (POT Orichalque : 4 par balle).</strong> Chaque impact oblige le Nephilim à opposer son Ka au POT d'orichalque de la balle ou à perdre définitivement ces points de Ka (moitié en cas de réussite).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Glaive Élémentaire (Sortilège)",
+    "type": "arme",
+    "img": "icons/magic/fire/dagger-rune-enchant-flame-orange.webp",
+    "system": {
+      "competence": "escrime",
+      "typeArme": "magique",
+      "armeNaturelle": false,
+      "dommagesBase": 2,
+      "potGravite": 15,
+      "parade": 2,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Épée matérialisée par le sortilège de Haute Magie <em>Glaive Élémentaire</em> (durée 1 h). Affecte la matière inerte et les créatures magiques du même élément. <strong>POT de Gravité = Ka-élément du lanceur</strong> (ajustez le POT selon votre fiche).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Fille d'Épée d'Archange (Kabbale)",
+    "type": "arme",
+    "img": "icons/weapons/swords/sword-winged-holy.webp",
+    "system": {
+      "competence": "escrime",
+      "typeArme": "magique",
+      "armeNaturelle": false,
+      "dommagesBase": 3,
+      "potGravite": 18,
+      "parade": 2,
+      "porteeMoyenne": "",
+      "porteeLongue": "",
+      "cadence": "1",
+      "munitions": 0,
+      "munitionsMax": 0,
+      "equipe": true,
+      "description": "<p>Épée vivante et indestructible invoquée grâce au pacte d'un Pentarque de Tipheret (<em>Pâline, Lul de Faltenin, Sainte-Fabeau, Malourène, Noubosse</em>). Inflige des dommages physiques et magiques et renseigne sur le Ka-élément correspondant de l'adversaire.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  }
+]

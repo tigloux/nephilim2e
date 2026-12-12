@@ -1,0 +1,29 @@
+<div class="creature-sheet-body">
+  <header class="neph-sheet-header">
+    <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" />
+    <div class="header-main">
+      <input class="char-name" name="name" type="text" value="{{actor.name}}" placeholder="Nom de l'Entité" />
+      <div class="header-meta-grid">
+        <label><span>Ka / Contrat</span><input type="number" name="system.ka.valeur" value="{{system.ka.valeur}}" /></label>
+        <label><span>Élément</span><select name="system.element">{{selectOptions elementChoices selected=system.element}}</select></label>
+        <label><span>Monde</span><input type="text" name="system.monde" value="{{system.monde}}" /></label>
+        <label><span>Séphirah</span><input type="text" name="system.sephirah" value="{{system.sephirah}}" /></label>
+      </div>
+    </div>
+  </header>
+
+  <div class="neph-card">
+    <div class="simulacre-substats">
+      <label><span>Prot. Physique</span><input type="number" name="system.protectionPhysique" value="{{system.protectionPhysique}}" /></label>
+      <label><span>Prot. Magique</span><input type="number" name="system.protectionMagique" value="{{system.protectionMagique}}" /></label>
+      <label><span>Autonomie</span><input type="text" name="system.autonomie" value="{{system.autonomie}}" /></label>
+      <label class="checkbox-inline"><input type="checkbox" name="system.visible" {{checked system.visible}} /><span>Visible</span></label>
+    </div>
+    <label><span>Rupture</span><input type="text" name="system.rupture" value="{{system.rupture}}" /></label>
+  </div>
+
+  <div class="neph-card">
+    <h3>Pouvoirs &amp; Description</h3>
+    <prose-mirror name="system.pouvoirs" value="{{system.pouvoirs}}" compact="false">{{{enrichedPouvoirs}}}</prose-mirror>
+  </div>
+</div>

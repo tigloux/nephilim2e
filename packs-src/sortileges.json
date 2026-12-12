@@ -1,0 +1,2027 @@
+[
+  {
+    "name": "Adresse du Juste",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "eau",
+      "seuil": 30,
+      "voie": "",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "De Occulta (texte décrivant les hauts faits des héros légendaires)",
+      "description": "<p>Ce sortilège augmente temporairement l'agilité et l'adresse du Nephilim. Sa précision augmente proportionnellement, ses gestes sont plus assurés et il peut se permettre des acrobaties osées.</p><p>La Dextérité du lanceur augmente temporairement de <strong>1d10</strong>. Le MJ peut réduire en conséquence la difficulté des actions liées à l'agilité et à la précision (par exemple +10 % en Armes à feu pour un tir de précision ou en Peinture).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Altération de la Croûte Terrestre",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 20,
+      "voie": "",
+      "portee": "10 m",
+      "duree": "1 mn",
+      "focus": "Kirtimurkha (texte sur la fertilité du sol des rives du Fleuve Sacré)",
+      "description": "<p>Le lanceur peut arracher du sol un morceau de terre (ou de tout élément inerte équivalent) d'un volume équivalent à celui d'un verre d'eau et le déplacer comme par télékinésie, à la vitesse d'un mètre par seconde. Une fois la durée écoulée, le morceau de terre retombe au sol.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Altération de la Surface Marine",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "eau",
+      "seuil": 40,
+      "voie": "",
+      "portee": "10 m",
+      "duree": "1 mn",
+      "focus": "Oko Menkati (dessins visibles par transparence sur les feuilles de soie)",
+      "description": "<p>Le lanceur peut arracher à un milieu aquatique un volume d'eau (ou de tout liquide inerte équivalent) d'un volume équivalent à celui d'une bouteille et le déplacer comme par télékinésie, à la vitesse d'un mètre par seconde. Une fois la durée écoulée, l'eau se répand sur le sol.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Attirance Charismatique",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "lune",
+      "seuil": 20,
+      "voie": "",
+      "portee": "-",
+      "duree": "10 mn",
+      "focus": "Tetrabiblos (analyse des figures géométriques des ornementations)",
+      "description": "<p>Ce sortilège modifie en profondeur la perception de l'entourage immédiat du Nephilim. Ses interlocuteurs le trouvent plus attirant, proche de leur idéal, et ressentent respect et admiration envers lui. Le lanceur ne change pas physiquement, seule la perception d'autrui est altérée.</p><p>Le Charisme du lanceur augmente temporairement de <strong>1d10</strong>, mais l'effet cesse brutalement à la fin de la durée, modifiant tout aussi brusquement la réaction des victimes.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Barrage Fluvial",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "eau",
+      "seuil": 60,
+      "voie": "",
+      "portee": "20 m",
+      "duree": "1 mn",
+      "focus": "Mercuria Principus (humidité naturelle qui imprègne les pages)",
+      "description": "<p>Ce sortilège permet de stopper momentanément le cours d'un ruisseau ou de toute coulée de liquide en dressant une barrière magique cylindrique de <strong>5 mètres de diamètre</strong>. Au bout d'une minute, la barrière disparaît et tout le liquide accumulé derrière jaillit brutalement.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Bouillir & Chauffer",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "feu",
+      "seuil": 20,
+      "voie": "",
+      "portee": "10 m",
+      "duree": "-",
+      "focus": "Die Schwarze Kreuzen (texte en énochéen formé par les lettrines)",
+      "description": "<p>Ce sortilège porte un liquide à ébullition ou un solide à une température d'une centaine de degrés, pouvant provoquer une brûlure au second degré infligeant <strong>1 niveau de dommage</strong>. Le volume affecté est celui d'un verre d'eau. L'objet refroidit ensuite normalement. Le sortilège n'affecte en aucune façon les matières organiques.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Cache-Lumière",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "lune",
+      "seuil": 40,
+      "voie": "",
+      "portee": "Sur soi",
+      "duree": "10 mn",
+      "focus": "El Desdichado (dessin d'un paysage forestier)",
+      "description": "<p>Ce sortilège permet au lanceur d'absorber la lumière ambiante et de se camoufler dans les coins d'ombre des lieux qu'il traverse. Le sortilège ne fonctionne que tant que le lanceur reste immobile.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Cantique des Vents",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "air",
+      "seuil": 20,
+      "voie": "",
+      "portee": "10 m",
+      "duree": "10 mn",
+      "focus": "Adeptat (contenu dans les prières)",
+      "description": "<p>Ce sortilège inspire un état de calme paisible, propre au recueillement, permettant d'apaiser une personne dans un stade d'agressivité naissante ou de léger énervement (sans effet contre un courroux violent). Il octroie de plus un bonus de <strong>+10 %</strong> à toute action reposant sur une activité intellectuelle soutenue.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Cartographie Céleste",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "lune",
+      "seuil": 40,
+      "voie": "",
+      "portee": "2 m",
+      "duree": "1 heure",
+      "focus": "The Three Shining Stars (corrélation des conjonctions et événements du XVe siècle)",
+      "description": "<p>Fait apparaître devant le Nephilim une carte holographique de 4 m sur 2 représentant les constellations, étoiles et planètes dans leur position actuelle. Octroie un bonus de <strong>+10 %</strong> à toute prédiction astrologique, dont la durée est réduite à une demi-heure.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Chariot des Vents",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "air",
+      "seuil": 50,
+      "voie": "",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "Les Fleurs du Mal (« L'Idéal » et sa structure)",
+      "description": "<p>Ce sortilège permet au lanceur d'agir une <strong>seconde fois</strong> après la résolution d'une Passe pendant toute sa durée. De plus, sa vitesse de course est <strong>doublée</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Cicatrisation des Plaies",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 20,
+      "voie": "",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "Les Chants des Sables (épaisseur des feuilles de papyrus)",
+      "description": "<p>Restaure <strong>1 niveau de blessure</strong> à tout être vivant touché. N'affecte pas les dommages internes comme les empoisonnements : la plaie doit être visible en surface. Une période d'une minute est nécessaire entre chaque apport de soins. Empêche également qu'une blessure ouverte ne s'aggrave.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Compréhension Infuse",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "air",
+      "seuil": 70,
+      "voie": "",
+      "portee": "-",
+      "duree": "10 mn",
+      "focus": "Tetrabiblos (chapitres étudiant les langues du bassin méditerranéen)",
+      "description": "<p>Permet de comprendre parfaitement toute parole audible dont l'élocution est intelligible, y compris ses finesses, comme s'il s'agissait de la langue maternelle du lanceur. Se cantonne à la compréhension orale (ne touche ni l'écriture, ni la lecture, ni l'élocution).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Croissant Lumineux",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "lune",
+      "seuil": 20,
+      "voie": "",
+      "portee": "-",
+      "duree": "1 heure",
+      "focus": "The Three Shining Stars (position de la lune tout au long des schémas)",
+      "description": "<p>Un croissant de lune apparaît dans la paume du Nephilim, dégageant une pâle lueur laiteuse équivalente à une lampe de poche, projetée dans toutes les directions (rendant la main translucide) sans dégager de chaleur.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Danse de Louange",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "eau",
+      "seuil": 50,
+      "voie": "",
+      "portee": "-",
+      "duree": "10 mn",
+      "focus": "Adeptat (mouvement et poids respectif des pages feuilletées)",
+      "description": "<p>Inspire au lanceur des mouvements gracieux et une danse presque envoûtante. Toute personne qui regarde volontairement et attentivement cette danse sans être dérangée est partiellement subjuguée et béate d'admiration.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Désaltération Subite",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "eau",
+      "seuil": 40,
+      "voie": "",
+      "portee": "-",
+      "duree": "-",
+      "focus": "Oko Menkati (variations des longueurs des poèmes)",
+      "description": "<p>Régule le niveau d'hydratation du simulacre du Nephilim : il ne subit plus les effets de la soif et est instantanément désaltéré (équivalent à deux litres d'eau absorbés). Le personnage n'a plus à craindre la déshydratation pendant deux jours.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Dialogue Végétal",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 40,
+      "voie": "",
+      "portee": "Toucher",
+      "duree": "5 mn",
+      "focus": "Tetrabiblos (reconstitution de l'ordre chronologique des chapitres)",
+      "description": "<p>Permet de ressentir les vibrations laissées dans le champ magique d'un végétal par un Ka autre que le Ka-Soleil au cours de la semaine écoulée (à moins d'un mètre de la plante). Si le Nephilim passé près de la plante partage le même élément que le lanceur, ce dernier le sait. Ne détecte pas les Selenim (Ka-Lune Noire).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Douceur Calligraphique",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "eau",
+      "seuil": 10,
+      "voie": "",
+      "portee": "-",
+      "duree": "-",
+      "focus": "Tetrabiblos",
+      "description": "<p>Affine la calligraphie du lanceur par des traits délicats qui rendent l'écriture extrêmement agréable au regard. La durée nécessaire à la lecture complète de tout ouvrage rédigé avec ce sortilège est diminuée d'un cinquième (20 %).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Duperie de la Foi",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "lune",
+      "seuil": 60,
+      "voie": "",
+      "portee": "5 m",
+      "duree": "10 mn",
+      "focus": "Adeptat (inscrit dans le corps du texte)",
+      "description": "<p>Fait douter la victime des fondements de sa foi et de ses croyances religieuses, permettant de modifier ses convictions par un discours habile (sans effet sur les fanatiques ou personnes non influençables). Octroie un bonus de <strong>+30 % en Baratin et Éloquence</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Eau & Vapeur",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "eau",
+      "seuil": 20,
+      "voie": "",
+      "portee": "10 m",
+      "duree": "-",
+      "focus": "Oko Menkati (rainures de la couverture de platane)",
+      "description": "<p>Augmente la température de tout liquide (volume équivalent à un verre) jusqu'à 100 °C. L'eau bout pendant environ dix secondes avant de refroidir normalement ; tout autre liquide réagit selon ses propriétés physiques.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Flocons de Feu",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "feu",
+      "seuil": 60,
+      "voie": "",
+      "portee": "-",
+      "duree": "15 mn",
+      "focus": "The Three Shining Stars (textes annotant les représentations astrales)",
+      "description": "<p>Entoure le Nephilim de paillettes incandescentes qui l'illuminent d'une lueur rouge brillante éclairant jusqu'à 10 m. Toute personne à moins de 50 cm a <strong>30 %</strong> de chances chaque Passe de subir une attaque de <strong>POT 5</strong> pour <strong>1 niveau de dommage de base</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Furie des Flammes",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "feu",
+      "seuil": 80,
+      "voie": "",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "De Occulta (allures et grimaces des guerriers dans l'effort)",
+      "description": "<p>Inspire au Nephilim une ardeur proche du berserk tout en lui laissant la pleine initiative et la distinction entre alliés et ennemis. Augmente ses compétences de combat de <strong>+10 %</strong>, annule temporairement la fatigue et les malus de blessures, et permet de continuer à se battre même mortellement blessé. Si le lanceur subit des dommages dans son Ka (notamment par l'orichalque), le sortilège s'arrête brutalement.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Guide des Brises",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "air",
+      "seuil": 30,
+      "voie": "",
+      "portee": "100 m",
+      "duree": "1 mn",
+      "focus": "Les Fleurs du Mal (« L'Albatros »)",
+      "description": "<p>Permet de contrôler les vents existants, de les diriger dans la direction souhaitée et de les condenser vers un point précis (puissance majorée de <strong>50 %</strong>). Ne permet pas de créer du vent ex nihilo.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Danse de Fertilité",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 70,
+      "voie": "",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "El Desdichado (feuilles séchées prises dans le cuir des pages de garde)",
+      "description": "<p>Restaure l'intégralité de la santé d'un Nephilim touché par le lanceur, en échange du <strong>sacrifice définitif d'un point de Ka-élément opposé à la Terre</strong>. Nécessite une danse rituelle d'au moins 5 minutes lors du lancement.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Poison Immatériel",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "feu",
+      "seuil": 60,
+      "voie": "",
+      "portee": "100 m",
+      "duree": "-",
+      "focus": "El Desdichado (dans l'écriture)",
+      "description": "<p>En plaçant ses mains devant sa bouche comme une sarbacane, le mage projette un poison immatériel qui touche automatiquement la victime visée. Ce poison a un <strong>POT de 12</strong> et agit selon les règles normales d'empoisonnement, provoquant une fièvre brûlante et de violents tremblements.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Liquéfaction de la Matière",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "eau",
+      "seuil": 70,
+      "voie": "",
+      "portee": "Toucher",
+      "duree": "1 mn",
+      "focus": "Mercuria Principus (reconstitution du cours des Fleuves de Mercure)",
+      "description": "<p>Liquéfie un solide d'un volume équivalent à un cube de 10 cm d'arête. L'objet conserve sa couleur et sa température. Au bout d'une minute, il reprend instantanément sa forme solide d'origine, que le liquide ait été dispersé ou non.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Localisation du Noyau Aérien",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "air",
+      "seuil": 50,
+      "voie": "",
+      "portee": "-",
+      "duree": "-",
+      "focus": "The Three Shining Stars (superposition des reproductions de la Petite Ourse)",
+      "description": "<p>Permet de repérer le plus proche <strong>Plexus d'Air</strong>. Le Nephilim se sent porté par les courants magiques en ligne droite vers sa destination (sans tenir compte des obstacles). Le sortilège cesse dès qu'il arrête de progresser vers le Plexus.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Localisation du Noyau Infernal",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "feu",
+      "seuil": 50,
+      "voie": "",
+      "portee": "-",
+      "duree": "-",
+      "focus": "Kirtimurkha (fresques en marge du texte)",
+      "description": "<p>Permet de repérer le plus proche <strong>Plexus de Feu</strong>. Le Nephilim se sent porté par les courants magiques en ligne droite vers sa destination (sans tenir compte des obstacles). Le sortilège cesse dès qu'il arrête de progresser vers le Plexus.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Localisation du Noyau Lunaire",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "lune",
+      "seuil": 50,
+      "voie": "",
+      "portee": "-",
+      "duree": "-",
+      "focus": "The Three Shining Stars (superposition des reproductions de la Grande Ourse)",
+      "description": "<p>Permet de repérer le plus proche <strong>Plexus de Lune</strong>. Le Nephilim se sent porté par les courants magiques en ligne droite vers sa destination (sans tenir compte des obstacles). Le sortilège cesse dès qu'il arrête de progresser vers le Plexus.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Localisation du Noyau Marin",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "eau",
+      "seuil": 50,
+      "voie": "",
+      "portee": "-",
+      "duree": "-",
+      "focus": "Mercuria Principus (plan du Temple de Menthouhotep)",
+      "description": "<p>Permet de repérer le plus proche <strong>Plexus d'Eau</strong>. Le Nephilim se sent porté par les courants magiques en ligne droite vers sa destination (sans tenir compte des obstacles). Le sortilège cesse dès qu'il arrête de progresser vers le Plexus.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Localisation du Noyau Terrestre",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 50,
+      "voie": "",
+      "portee": "-",
+      "duree": "-",
+      "focus": "Les Chants des Sables (ordre de classement des papyrus)",
+      "description": "<p>Permet de repérer le plus proche <strong>Plexus de Terre</strong>. Le Nephilim se sent porté par les courants magiques en ligne droite vers sa destination (sans tenir compte des obstacles). Le sortilège cesse dès qu'il arrête de progresser vers le Plexus.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "L'Œil du Guerrier-Faucon",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "air",
+      "seuil": 40,
+      "voie": "",
+      "portee": "5 km",
+      "duree": "5 mn",
+      "focus": "El Desdichado (textes de description des coutumes aztèques)",
+      "description": "<p>Multiplie l'acuité visuelle du lanceur et agrandit tout ce qui se trouve à plus de 50 mètres, lui permettant de distinguer les détails comme s'il n'était qu'à 50 mètres du point visé. L'ajustement automatique provoque souvent de légers maux de tête et vertiges.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Mange-Mémoire",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "lune",
+      "seuil": 70,
+      "voie": "",
+      "portee": "10 m",
+      "duree": "-",
+      "focus": "Les Fleurs du Mal (autoportrait de Baudelaire en 1857)",
+      "description": "<p>Efface des souvenirs de la victime tous les événements s'étant déroulés durant l'heure précédente. Ce laps de temps devient pour elle un grand vide noir, comme si elle avait perdu connaissance.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Mange-Plaies",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 20,
+      "voie": "",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "El Desdichado (interprétation des paroles du vieux prêtre)",
+      "description": "<p>Soigne une blessure externe en refermant les plaies (restaure 1d6 PdV en 1E, soit <strong>1 niveau de blessure</strong> en 2E, une fois par plaie). Ne soigne pas les empoisonnements ni les dommages internes.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Murmures Aériens",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "air",
+      "seuil": 20,
+      "voie": "",
+      "portee": "1 km",
+      "duree": "1 mn",
+      "focus": "Kirtimurkha (évocation du climat de l'Inde et du niveau du Gange)",
+      "description": "<p>Permet d'envoyer un message murmuré (d'une minute maximum) porté par une brise légère jusqu'à une cible située dans le champ de vision du lanceur. La cible entend le message comme par télépathie, mais ne peut répondre par le même moyen.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Nuages Étouffants",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "feu",
+      "seuil": 40,
+      "voie": "",
+      "portee": "50 m",
+      "duree": "2 mn",
+      "focus": "Die Schwarze Kreuzen (en-têtes de chapitres)",
+      "description": "<p>Fait naître une fumée noire d'incendie couvrant une zone de <strong>10 m de diamètre</strong>. Chaque Passe, on oppose <strong>2d10 à la CON</strong> de la victime : chaque échec inflige <strong>1 niveau de blessure</strong>. La fumée se dissipe sous l'effet d'un coup de vent, même léger.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Paume Pyrétique",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "feu",
+      "seuil": 20,
+      "voie": "",
+      "portee": "-",
+      "duree": "1 heure",
+      "focus": "Kirtimurkha (décalages de numérotation des pages)",
+      "description": "<p>Crée dans la paume du lanceur une petite flamme comparable à celle d'un briquet (éclaire sur 60 cm de diamètre) sans blesser le mage. Peut enflammer toute matière combustible (<strong>POT 5</strong>). Il suffit de fermer la main pour l'éteindre.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Présence Sulfureuse",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "lune",
+      "seuil": 30,
+      "voie": "",
+      "portee": "-",
+      "duree": "10 mn",
+      "focus": "Die Schwarze Kreuzen (gravures du dépeçage des nouveau-nés)",
+      "description": "<p>Le lanceur dégage une aura malsaine qui met mal à l'aise son entourage (relents nauséabonds, impressions d'ombres mouvantes). Ne fait pas fuir un interlocuteur mais permet de l'impressionner ou de l'intimider.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Puissance Furieuse",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "feu",
+      "seuil": 30,
+      "voie": "",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "De Occulta (représentations des attributs des grands héros)",
+      "description": "<p>Décuple temporairement la puissance physique du Nephilim : sa <strong>Force augmente de 1d10 points</strong> (modifiant le POT au combat à mains nues), et sa vitesse de course maximale ainsi que la masse soulevable augmentent de <strong>+10 % par point gagné</strong>. Un effort excessif entraîne fatigue et essoufflement à la fin du sort.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Purification Ambiante",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "air",
+      "seuil": 20,
+      "voie": "",
+      "portee": "Cercle de 10 m de rayon",
+      "duree": "5 mn",
+      "focus": "Les Chants des Sables (lamelles formant la feuille de papyrus)",
+      "description": "<p>Purifie instantanément l'atmosphère dans sa zone d'effet en évacuant toute substance nuisible à la respiration. Aucune bulle hermétique n'est créée : l'air purifié se mélange ensuite normalement avec le milieu environnant.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Purification de l'Aliment",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 30,
+      "voie": "",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "Kirtimurkha (contemplation de la carte de l'Inde en couverture)",
+      "description": "<p>Purifie par simple toucher tout aliment des poisons, bactéries ou micro-organismes dangereux qu'il contient, rendant la nourriture comestible sans en altérer le goût.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Putride Flétrissement",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 20,
+      "voie": "",
+      "portee": "10 m",
+      "duree": "-",
+      "focus": "Die Schwarze Kreuzen (dans le corps du texte)",
+      "description": "<p>Fait instantanément pourrir ou flétrir tout organisme végétal situé dans la zone d'effet (10 m). Exemple de perversion d'un Ka-élément par un Nephilim touché par le Khaïba ou la Lune Noire.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Résistance à la Chaleur",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "feu",
+      "seuil": 50,
+      "voie": "",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "Oko Menkati (senteurs printanières de la résine sur les feuilles de soie)",
+      "description": "<p>Rend temporairement le lanceur insensible à toute chaleur extrême, quelle qu'en soit l'intensité. Le personnage est auréolé d'une lueur jaune maladive qui forme une barrière contre le feu jusqu'à expiration du sort.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Ruisseau de Mots",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "air",
+      "seuil": 40,
+      "voie": "",
+      "portee": "-",
+      "duree": "10 mn",
+      "focus": "Tetrabiblos (étude des formes aériennes des lettres)",
+      "description": "<p>Rend le lanceur extrêmement volubile, assuré et captivant. Octroie un bonus de <strong>+30 % à toutes les compétences de Société</strong> nécessitant une expression verbale subtile (Baratin, Éloquence, Négoce, Séduction).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Sanctification du Site Sacré",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 70,
+      "voie": "",
+      "portee": "Cercle de 15 m de diamètre",
+      "duree": "1 heure",
+      "focus": "Adeptat (dessins illustrant les poèmes)",
+      "description": "<p>Enchante temporairement un lieu : toute personne qui le foule ressent un calme et une plénitude intérieure similaires au <em>Cantique des Vents</em> (avec les mêmes limites face à une colère violente).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Savoir Naturel",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 30,
+      "voie": "",
+      "portee": "Toucher",
+      "duree": "1 mn",
+      "focus": "Mercuria Principus (évocation des grottes souterraines du Temple)",
+      "description": "<p>Permet de connaître par simple toucher les origines ou l'âge de tout élément naturel (l'âge d'un arbre, la source d'un fleuve, etc.). Les informations restent générales et le sortilège n'affecte rien d'artificiel.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Souffle Inspirateur",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "air",
+      "seuil": 10,
+      "voie": "",
+      "portee": "-",
+      "duree": "1 heure",
+      "focus": "Adeptat (structure de l'organisation des textes et gravures)",
+      "description": "<p>Inspire un artiste lors de la conception et de la réalisation d'une œuvre. Octroie un bonus de <strong>+20 % à toute compétence artistique</strong> et fait naître de nouvelles idées de réalisation.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Spleen",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "lune",
+      "seuil": 80,
+      "voie": "",
+      "portee": "10 m",
+      "duree": "1 heure",
+      "focus": "Les Fleurs du Mal (structure originelle de l'œuvre)",
+      "description": "<p>Plonge instantanément la victime dans une auto-contemplation introspective qui la rend aveugle à son environnement. Si elle est acculée au combat, elle se défend avec un <strong>malus de -20 %</strong> à toutes ses compétences. À la fin de l'heure, elle n'a aucun souvenir du temps écoulé.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Survie Pélagique",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "eau",
+      "seuil": 20,
+      "voie": "",
+      "portee": "-",
+      "duree": "10 mn",
+      "focus": "Mercuria Principus (tailles des feuilles d'aluminium aux cornes des pages)",
+      "description": "<p>Permet de respirer dans tout milieu liquide contenant ne serait-ce qu'une infime proportion d'eau (ne protège pas contre la toxicité d'un liquide dangereux). À la fin du sortilège, tout le liquide est évacué par la bouche.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Torche de Chair",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "feu",
+      "seuil": 70,
+      "voie": "",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "Les Chants des Sables (utilisation de la couleur dans les fresques)",
+      "description": "<p>Transforme l'un des membres du lanceur (bras ou jambe) en torche ardente sans le blesser ni brûler ses vêtements ou objets tenus. Le feu a un <strong>POT de 10</strong> pour sa propagation, et les attaques à mains nues avec ce membre voient leurs <strong>dégâts majorés de +1 niveau</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Toucher Purificateur",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 70,
+      "voie": "",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "De Occulta (destin des héros et finalité de leurs actions)",
+      "description": "<p>Soigne par simple contact toute maladie contractée par un être vivant. Les symptômes disparaissent immédiatement (une convalescence peut rester nécessaire). Ne protège pas contre les maladies futures.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Translucidité Matérielle",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "air",
+      "seuil": 30,
+      "voie": "",
+      "portee": "10 m",
+      "duree": "1 mn",
+      "focus": "Les Chants des Sables (symboles gravés sur le cylindre)",
+      "description": "<p>Rend translucide un objet d'un volume équivalent à un cube de 10 cm d'arête (perceptible par qui focalise son attention dessus). Si l'objet est brisé pendant la durée du sort, les effets cessent immédiatement.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Vigueur Héroïque",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "terre",
+      "seuil": 30,
+      "voie": "",
+      "portee": "-",
+      "duree": "5 mn",
+      "focus": "De Occulta (fresque ornant la couverture)",
+      "description": "<p>Augmente l'endurance et la vitalité du lanceur : sa <strong>Constitution augmente de 1d10 points</strong> et son temps de sprint de +10 % par point gagné. Il retient son souffle plus longtemps et résiste mieux à la douleur. (En 1E, augmente temporairement les PdV d'autant ; en 2E, le MJ peut accorder un bonus de résistance physique équivalent).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Voile d'Illusion",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "lune",
+      "seuil": 40,
+      "voie": "",
+      "portee": "50 m",
+      "duree": "5 mn",
+      "focus": "Die Schwarze Kreuzen (procédures d'enchantement de la secte)",
+      "description": "<p>Crée une illusion visuelle parfaitement immobile de la taille d'un cube de 10 cm d'arête (n'affecte aucun autre sens). Elle se dissipe dès que la preuve évidente de son immatérialité est apportée.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Voix Trompeuse",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "lune",
+      "seuil": 30,
+      "voie": "",
+      "portee": "50 m",
+      "duree": "1 mn",
+      "focus": "Oko Menkati (sons émis par le feuilletement des pages)",
+      "description": "<p>Crée un bruit ou un ensemble de bruits (intensité équivalente à une sonnerie de téléphone) émanant d'un point choisi à portée pendant une minute.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Yeux de Braise",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "basse",
+      "element": "feu",
+      "seuil": 50,
+      "voie": "",
+      "portee": "-",
+      "duree": "10 mn",
+      "focus": "Les Fleurs du Mal (« Tableaux parisiens »)",
+      "description": "<p>Confère au lanceur une vision thermique active même dans l'obscurité totale (distingue uniquement les sources de chaleur). Inconvénient : ses pupilles deviennent écarlates et brillent de façon terrifiante dans la nuit.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Anticipation Souveraine",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 80,
+      "voie": "Cœur Axial des Principes Égarants",
+      "portee": "10 m",
+      "duree": "1 mn",
+      "focus": "Le Jardin des Courtisanes (évocations des nuits câlines)",
+      "description": "<p>Permet de lire dans les yeux de la victime ses intentions immédiates, Passe par Passe. Octroie au Nephilim un bonus de <strong>+30 % à toute action opposée à celle de la victime</strong> et l'empêche d'être surpris. Défaut : les pupilles de la victime deviennent rouges tant que le sort agit.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Combustion Spontanée",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 60,
+      "voie": "Cœur Primitif de la Spirale d'Élévation",
+      "portee": "10 m",
+      "duree": "-",
+      "focus": "L'Ordalie Édénique (procès d'Ève par Dieu)",
+      "description": "<p>Enflamme tout objet inerte, même naturellement ininflammable, avec un feu de <strong>POT 15</strong> qui le consume en quelques minutes. N'affecte pas directement les matières organiques et ne se propage pas spontanément, sauf contact direct avec les flammes.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Conseils Avisés",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "eau",
+      "seuil": 70,
+      "voie": "Fil Axial des Principes Égarants",
+      "portee": "10 m",
+      "duree": "1 h",
+      "focus": "Tass'On Nainen (torsion des plaques aux endroits brûlés)",
+      "description": "<p>Le Nephilim prononce un mot désignant une catégorie générale d'objet ou d'animal (ex. « fève ») que la victime entend. Pendant une heure, la victime est obsédée par la recherche de l'exemplaire le plus proche de cet objet, quitte à commettre des actes contre nature pour s'en emparer.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Croque-Mémoire",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "lune",
+      "seuil": 80,
+      "voie": "Fil Tortueux du Labyrinthe Schématique",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "Le Musée Hermétique (le pourpre de la couverture)",
+      "description": "<p>Dérober par simple toucher les souvenirs de toute l'année passée d'une victime. La victime devient amnésique sur cette période tandis que le Nephilim revit instantanément ses souvenirs et émotions. Une utilisation trop fréquente expose au risque de dédoublement de personnalité.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Danse des Pierres",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "terre",
+      "seuil": 90,
+      "voie": "Épreuve Sinueuse des Sentiers Naturels",
+      "portee": "100 m",
+      "duree": "1 mn",
+      "focus": "L'Ordalie Édénique (titre sur la couverture)",
+      "description": "<p>Toutes les pierres dans un rayon de <strong>100 m</strong> s'élèvent jusqu'à 25 m de haut et se déplacent à 50 km/h sous le contrôle individuel du lanceur (barrière défensive ou projection meurtrière : 1d2 à 5d6 en 1E, dommages mortels en 2E). À la fin de la minute, les pierres retombent brutalement au sol.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Danse la Pluie",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "eau",
+      "seuil": 50,
+      "voie": "Cœur Primitif de la Spirale d'Élévation",
+      "portee": "10 km",
+      "duree": "1 heure minimum",
+      "focus": "Corpus Hermeticum (tranches des tablettes)",
+      "description": "<p>Engendre un amoncellement nuageux (nécessite une couverture nuageuse préalable) qui déverse une averse diluvienne pendant au moins une heure, pouvant se prolonger selon la météo.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "D'Eau à Glace",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "eau",
+      "seuil": 40,
+      "voie": "Carrefour Primitif de la Spirale d'Élévation",
+      "portee": "10 m",
+      "duree": "-",
+      "focus": "Ab'n-Kabir (texture des pages)",
+      "description": "<p>Transforme instantanément et brutalement un volume d'eau égal à <strong>5 m³</strong> en glace solide. Le résultat est définitif (la glace fond ensuite normalement selon la température ambiante).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Déplacement Chthonien",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "terre",
+      "seuil": 80,
+      "voie": "Fil Sinueux des Sentiers Naturels",
+      "portee": "-",
+      "duree": "30 mn",
+      "focus": "Corpus Hermeticum (gravures des tablettes)",
+      "description": "<p>Permet au lanceur de plonger dans le sol et de s'y déplacer sans repères visuels jusqu'à <strong>10 km/h</strong> (aussi épuisant que la course). Si le lanceur n'est pas sorti de terre à la fin des 30 minutes, il y reste bloqué à tout jamais.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Domination Animale",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "terre",
+      "seuil": 50,
+      "voie": "Cœur Tortueux du Labyrinthe Schématique",
+      "portee": "10 m",
+      "duree": "1 jour",
+      "focus": "Seven Deadly Sins (volume 2 : « Lust »)",
+      "description": "<p>Confère par le regard un contrôle total et un lien empathique sur tout animal évolué (hors insectes et arachnides) pendant une journée entière.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Don Ailé",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "air",
+      "seuil": 80,
+      "voie": "Fil Primitif de la Spirale d'Élévation",
+      "portee": "10 m",
+      "duree": "1 mn",
+      "focus": "Le Jardin des Courtisanes (dans le coffret lui-même)",
+      "description": "<p>Fait voler une cible consentante, nue et sans possession, jusqu'à <strong>30 km/h</strong> sous le contrôle du lanceur. Si quoi que ce soit obstrue le champ de vision du lanceur, la cible chute immédiatement.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Écoute des Vents",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "air",
+      "seuil": 50,
+      "voie": "Cœur Sinueux des Sentiers Naturels",
+      "portee": "Vue",
+      "duree": "10 mn",
+      "focus": "Sanctificazione (cadres des toiles)",
+      "description": "<p>Permet d'entendre tous les sons d'un lieu situé dans le champ de vision du lanceur (ou d'un lieu qu'il a déjà visité même hors de vue), à condition qu'un vent, même très léger, souffle.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Élévation Aérienne",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "air",
+      "seuil": 70,
+      "voie": "Fil Sinueux des Sentiers Naturels",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "Seven Deadly Sins (volume 3 : « Envy »)",
+      "description": "<p>Permet au lanceur seul (nu et sans aucun objet sur lui) de voler à sa convenance jusqu'à <strong>30 km/h</strong>. Dès la fin du sortilège, il chute comme un poids mort.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Enveloppe de Flammes",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 80,
+      "voie": "Fil Primitif de la Spirale d'Élévation",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "Seven Deadly Sins (volume 5 : « Covetousness »)",
+      "description": "<p>Transforme temporairement le simulacre en torche vivante sans endommager ses vêtements ni possessions. Le feu a un <strong>POT de 15</strong> et les dommages à mains nues sont majorés de <strong>+2 niveaux</strong>. Tout objet touché s'enflamme d'un feu magique inextinguible à l'eau jusqu'à la fin de la minute.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Envoûtement de Persécution",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "lune",
+      "seuil": 90,
+      "voie": "Épreuve Axiale des Principes Égarants",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "Ab'n-Kabir (corps du texte et lamentations)",
+      "description": "<p>Peuple les songes d'une victime humaine (sans effet sur les Nephilim) du visage du lanceur jusqu'à l'obsession absolue. La victime finit par rechercher le Nephilim et devenir son esclave servile ; si elle est rejetée ou ne le retrouve pas, elle va jusqu'au suicide.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Extension Élémentaire",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 90,
+      "voie": "Épreuve Primitive de la Spirale d'Élévation",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "Tass'On Nainen (corps du texte)",
+      "description": "<p><strong>Ka-élément :</strong> le même que celui du sortilège affecté.</p><p>Multiplie par <strong>10</strong> la durée et la portée du sortilège lancé ensuite, et amplifie ses effets lorsque c'est possible (par exemple, <em>Don Ailé</em> atteint 60 km/h). Lancer plusieurs fois ce sortilège d'affilée cumule les modificateurs.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Fascinante Terreur",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "lune",
+      "seuil": 20,
+      "voie": "Porche du Dédale de l'Âme",
+      "portee": "10 m",
+      "duree": "1 mn",
+      "focus": "De Profundis Naturae (cire reliant les pages)",
+      "description": "<p>Le lanceur apparaît à la victime sous les traits de ses phobies les plus refoulées, la faisant fuir en hurlant. Acculée, la victime combat avec un <strong>malus de -50 %</strong>. Les Nephilim peuvent y résister par un jet de <strong>Ka × 3</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Fournaise de Témérité",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 60,
+      "voie": "Cœur du Dédale de l'Âme",
+      "portee": "10 m",
+      "duree": "5 mn",
+      "focus": "Ab'n-Kabir (disposition des paragraphes)",
+      "description": "<p>Inspire une fureur guerrière de type berserk à toutes les personnes non hostiles autour du lanceur : elles obtiennent <strong>+20 % à toutes leurs compétences d'attaque</strong> (oubli de la défense) et sont immunisées contre les sortilèges affectant le courage. Cesse immédiatement si le lanceur est blessé ou tué.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Fusion Élémentaire",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "terre",
+      "seuil": 90,
+      "voie": "Épreuve Sinueuse des Sentiers Naturels",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "Ab'n-Kabir (encre sanglante)",
+      "description": "<p>Soude définitivement deux éléments entre eux, qu'ils soient organiques ou inertes (deux arbres, deux hommes, ou organique et inerte), sans blesser les cibles. Impossible de les séparer sans couper le lien et endommager les deux éléments.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Glaive Élémentaire",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 20,
+      "voie": "Porche Sinueux des Sentiers Naturels",
+      "portee": "-",
+      "duree": "1 h",
+      "focus": "Tass'On Nainen (plaques d'acier)",
+      "description": "<p><strong>Ka-élément :</strong> au choix du Nephilim avant l'incantation.</p><p>Fait apparaître dans la main du lanceur une épée matérielle faite de l'élément choisi (flammes, tourbillon, torrent figé, racines entrelacées ou poudre argentée). Affecte la matière inerte et les créatures magiques : <strong>2 niveaux de dommages de base</strong> avec le <strong>Ka-élément du lanceur comme POT de gravité</strong>. N'affecte pas les Effets-Dragon uni-élémentaux d'un autre élément.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Glâm Dicinn",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "lune",
+      "seuil": 90,
+      "voie": "Épreuve Axiale des Principes Égarants",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "Sanctificazione (paysages des toiles)",
+      "description": "<p>Contraint irrévocablement un être à exécuter sur-le-champ une injonction précise, quelle qu'en soit la nature (même tuer ou se suicider). Le lanceur ne peut plus annuler le sort une fois lancé.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Gravure Spirituelle",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "air",
+      "seuil": 60,
+      "voie": "Cœur du Dédale de l'Âme",
+      "portee": "Vue",
+      "duree": "-",
+      "focus": "De Profundis Naturae (texte pris dans son ensemble)",
+      "description": "<p>Permet de mémoriser définitivement un livre lu en l'inscrivant dans le pentacle du Nephilim. À partir du 5e livre mémorisé, coûte <strong>1 point de Ka par tranche de 5 livres</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Inspiration Impromptue",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "air",
+      "seuil": 20,
+      "voie": "Porche Axial des Principes Égarants",
+      "portee": "-",
+      "duree": "-",
+      "focus": "L'Ordalie Édénique (procès de Dieu face à Satan)",
+      "description": "<p>Permet au lanceur d'apporter immédiatement une réponse concise (en quelques mots) à une question de culture générale ou de savoir encyclopédique (histoire, biologie, etc.).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Intrusion Amorcée",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "eau",
+      "seuil": 70,
+      "voie": "Cœur Tortueux du Labyrinthe Schématique",
+      "portee": "Vue",
+      "duree": "1 mn",
+      "focus": "Le Jardin des Courtisanes (récits d'observation des demeures)",
+      "description": "<p>Révèle les failles du système de sécurité d'un bâtiment à vue et dessine mentalement l'itinéraire d'intrusion le plus sûr (angles morts des caméras, rondes des gardes, etc.). N'affecte que les bâtiments.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Invulnérabilité Guerrière",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 80,
+      "voie": "Fil du Dédale de l'Âme",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "Sanctificazione (carnets annotant les œuvres)",
+      "description": "<p>Auréole le lanceur d'une lueur écarlate formant une armure parfaite contre toutes les <strong>attaques physiques et magiques directes</strong> (quel que soit leur élément). Ne protège pas contre les dommages indirects (chutes, noyade, asphyxie).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Langage Universel",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "air",
+      "seuil": 30,
+      "voie": "Carrefour Tortueux du Labyrinthe Schématique",
+      "portee": "Vue",
+      "duree": "10 mn",
+      "focus": "De Profundis Naturae (agencement des schémas)",
+      "description": "<p>Traduit instantanément dans l'esprit du Nephilim (en énochéen) le sens et les finesses de tout langage reposant sur un support écrit. Ne fournit toutefois pas les connaissances techniques particulières éventuellement requises par le texte.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Langue qui Fourche",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 10,
+      "voie": "Porche Axial des Principes Égarants",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "L'Ordalie Édénique (disposition du texte)",
+      "description": "<p>Permet au lanceur de déceler intimement la vérité du mensonge dans les paroles d'une personne, à son insu. Ne fonctionne que si l'interlocuteur est conscient de mentir.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Lecture du Savoir",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "air",
+      "seuil": 40,
+      "voie": "Carrefour Tortueux du Labyrinthe Schématique",
+      "portee": "10 m",
+      "duree": "-",
+      "focus": "Sanctificazione (visages des Saints)",
+      "description": "<p>Permet de visualiser par un système de couleurs les domaines d'expertise et le niveau de maîtrise d'une victime (couleurs vives pour une grande érudition, ternes pour un savoir superficiel). Ne permet pas de s'approprier ces connaissances.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Libération de la Grêle",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "eau",
+      "seuil": 50,
+      "voie": "Cœur Sinueux des Sentiers Naturels",
+      "portee": "1 km",
+      "duree": "-",
+      "focus": "Corpus Hermeticum (motif des tranches des tablettes superposées)",
+      "description": "<p>Nécessite un temps pluvieux. Transforme la pluie en grêlons (jusqu'à 1 cm de diamètre) sur un cercle d'1 km de diamètre pour toute la durée de l'averse. Toute personne exposée subit des dommages continus (1 PdV par demi-heure en 1E, soit environ 1 niveau par heure en 2E).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Manteau Élémentaire",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 10,
+      "voie": "Porche Sinueux des Sentiers Naturels",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "Tass'On Nainen (profondeur des marques du clou chauffé à blanc)",
+      "description": "<p><strong>Ka-élément :</strong> au choix du Nephilim avant l'incantation.</p><p>Fait apparaître autour du lanceur une armure matérielle de l'élément choisi. Protège de <strong>3 niveaux contre les dommages physiques</strong> et de <strong>3 niveaux contre les dommages magiques</strong> de l'élément associé (inefficace contre les autres éléments).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Métamorphose Brumeuse",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "air",
+      "seuil": 90,
+      "voie": "Épreuve Primitive de la Spirale d'Élévation",
+      "portee": "-",
+      "duree": "1 h",
+      "focus": "Le Musée Hermétique (palpage des feuilles)",
+      "description": "<p>Transforme le lanceur en une nappe de brouillard opaque (où brillent ses Ka-éléments) se déplaçant à la vitesse d'un marcheur et pouvant s'infiltrer par les moindres interstices. Invulnérable aux attaques physiques (mais vulnérable à la magie et à l'orichalque). Peut lancer des sortilèges de Magie mais ni Kabbale ni Alchimie.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Miroir Réverbérant",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "lune",
+      "seuil": 30,
+      "voie": "Carrefour Sinueux des Sentiers Naturels",
+      "portee": "-",
+      "duree": "1 mn",
+      "focus": "Le Jardin des Courtisanes (la rose recouvrant la couverture)",
+      "description": "<p>Crée autour du Nephilim une enveloppe de poudre lunaire (visible uniquement en vision-Ka) qui réfléchit tous les sortilèges lancés contre lui vers leur expéditeur (qui conserve son jet de résistance habituel).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Négation de la Gravité",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "lune",
+      "seuil": 40,
+      "voie": "Carrefour du Dédale de l'Âme",
+      "portee": "-",
+      "duree": "1 h",
+      "focus": "Seven Deadly Sins (volume 7 : « Sloth »)",
+      "description": "<p>Divise instantanément par <strong>six</strong> le poids (mais non la masse) du lanceur sans affecter sa force musculaire, permettant des bonds spectaculaires à la manière d'un astronaute sur la Lune, au prix d'une perte de stabilité et d'équilibre.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Œil Inquisiteur",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 20,
+      "voie": "Porche Tortueux du Labyrinthe Schématique",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "Symphonie pour Gabriella (autobiographie de l'auteur)",
+      "description": "<p>Permet de savoir si la personne touchée a déjà transgressé des principes moraux universels (du vol au crime), à condition qu'elle considère elle-même ces actes comme mauvais. Ne révèle pas la nature précise du péché.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Organes Rocailleux",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "terre",
+      "seuil": 20,
+      "voie": "Porche du Dédale de l'Âme",
+      "portee": "-",
+      "duree": "-",
+      "focus": "Sanctificazione (toile de Saint Jean-Baptiste)",
+      "description": "<p>Nettoie instantanément l'organisme du lanceur de toutes les substances nocives artificielles, poisons, virus, maladies et désagréments mineurs (migraines, rhume).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Orgasme Artificiel",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "terre",
+      "seuil": 30,
+      "voie": "Carrefour Primitif de la Spirale d'Élévation",
+      "portee": "Toucher",
+      "duree": "30 mn",
+      "focus": "Seven Deadly Sins (volume 1 : « Pride »)",
+      "description": "<p>Procure à la victime touchée un plaisir intense proche de l'orgasme pendant 30 minutes, la perturbant totalement. Des utilisations répétées peuvent engendrer une dépendance psychologique.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Peau de Caméléon",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "lune",
+      "seuil": 70,
+      "voie": "Fil du Dédale de l'Âme",
+      "portee": "-",
+      "duree": "1 h",
+      "focus": "Corpus Hermeticum (surfaces des tablettes)",
+      "description": "<p>Permet de prendre l'apparence physique extérieure exacte d'une personne de son choix pendant une heure (ne copie pas ses tics ni ses manies).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Philtre Hormonal",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "terre",
+      "seuil": 90,
+      "voie": "Épreuve du Dédale de l'Âme",
+      "portee": "10 m",
+      "duree": "-",
+      "focus": "Le Jardin des Courtisanes (pétales contenus dans le coffret)",
+      "description": "<p>Provoque chez un humain (sans effet sur les créatures magiques) un transfert amoureux absolu envers le Nephilim, au-delà de tout préjugé. La victime est prête à tout pour lui, voire au suicide si elle est rejetée.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Pouvoir de Dieu",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "terre",
+      "seuil": 90,
+      "voie": "Épreuve Tortueuse du Labyrinthe Schématique",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "L'Ordalie Édénique (procès de l'Homme face à Dieu)",
+      "description": "<p>Crée la vie dans le ventre d'une femme touchée, qui tombe immédiatement enceinte sans avoir eu de rapport charnel. Le sortilège ne garantit pas la viabilité ultérieure de la grossesse.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Présence Invisible",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "eau",
+      "seuil": 30,
+      "voie": "Carrefour du Dédale de l'Âme",
+      "portee": "-",
+      "duree": "1 h",
+      "focus": "Le Musée Hermétique (Croix de David ornant la couverture)",
+      "description": "<p>Assure une discrétion parfaite : mouvements et objets portés totalement silencieux, aucune empreinte (digitale ou de pas). Toutes les compétences du groupe <strong>Discrétion</strong> sont <strong>multipliées par 2 ou majorées de +30 %</strong> (prendre l'option la plus bénéfique). Renverser un objet extérieur produit toutefois du bruit.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Pureté du Pentacle",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "lune",
+      "seuil": 80,
+      "voie": "Fil Tortueux du Labyrinthe Schématique",
+      "portee": "-",
+      "duree": "1 jour",
+      "focus": "Corpus Hermeticum (inscriptions énochéennes)",
+      "description": "<p>Maintient une illusion tenace sur le pentacle du lanceur, qui paraît vierge de toute souillure (masque le Khaïba et les marques telles que le <em>Sceau du Condamné</em>). En vision-Ka, le Ka du Nephilim paraît <strong>deux fois plus important</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Purification Aquatique",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "eau",
+      "seuil": 20,
+      "voie": "Porche Primitif de la Spirale d'Élévation",
+      "portee": "10 m",
+      "duree": "-",
+      "focus": "Le Musée Hermétique (description des allées du musée)",
+      "description": "<p>Transforme instantanément un mètre cube de n'importe quel liquide en eau fraîche et pure.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Sceau du Condamné",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 90,
+      "voie": "Épreuve Axiale des Principes Égarants",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "Le Musée Hermétique (comparaison des deux Croix de David)",
+      "description": "<p>Grave une marque indélébile sur le pentacle d'un Nephilim condamné par un <em>Verdict Loyal</em>, signalant ses graves crimes à tous ses pairs. Seul le Grand Secret peut l'effacer (et <em>Pureté du Pentacle</em> la masquer temporairement).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Sculpture Faciale",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "lune",
+      "seuil": 90,
+      "voie": "Épreuve du Dédale de l'Âme",
+      "portee": "-",
+      "duree": "1 jour",
+      "focus": "Symphonie pour Gabriella (notes du crescendo initial)",
+      "description": "<p>Permet au lanceur de modeler définitivement son visage à sa guise en s'appuyant sur une représentation picturale. La ressemblance est parfaite et le Charisme peut être ajusté en conséquence par le MJ.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Source Jaillissante",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "eau",
+      "seuil": 20,
+      "voie": "Porche Primitif de la Spirale d'Élévation",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "De Profundis Naturae (utilisation des couleurs dans l'ouvrage)",
+      "description": "<p>Fait jaillir du point touché une petite source d'eau très pure (débit d'environ 10 litres par heure, hauteur 15 cm). Nécessite la présence d'une nappe phréatique sous le sol.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Suprême Bénédiction Morale",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "terre",
+      "seuil": 50,
+      "voie": "Cœur de la Voie Axiale des Principes Égarants",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "De Profundis Naturae (schémas du visage humain)",
+      "description": "<p>Guérit instantanément toutes les affections mentales d'une personne, qui retrouve un état psychologique normal (en refoulant la période de folie), sans toutefois supprimer sa fragilité psychique sous-jacente.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Tromperie Infâme",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "lune",
+      "seuil": 40,
+      "voie": "Carrefour Axial des Principes Égarants",
+      "portee": "-",
+      "duree": "10 mn",
+      "focus": "Corpus Hermeticum (masses respectives des tablettes)",
+      "description": "<p>Persuade une personne que les intentions du lanceur sont amicales et qu'un lien étroit les unit, tant qu'il ne commet aucun acte hostile. À la fin du sortilège, la victime est emplie d'une farouche animosité et ne songe qu'à se venger.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Verbiage Animal",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "terre",
+      "seuil": 10,
+      "voie": "Porche Tortueux du Labyrinthe Schématique",
+      "portee": "Toucher",
+      "duree": "1 mn",
+      "focus": "Symphonie pour Gabriella (portrait du compositeur)",
+      "description": "<p>Permet de dialoguer avec un animal évolué (hors insectes et arachnides) sous forme de sensations ressenties par l'animal, dont la précision dépend de son intelligence.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Verdict Loyal",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 50,
+      "voie": "Cœur Axial des Principes Égarants",
+      "portee": "-",
+      "duree": "-",
+      "focus": "Symphonie pour Gabriella (écoute d'une représentation de la symphonie)",
+      "description": "<p>Après exposition de l'ensemble des éléments d'une affaire, permet au Nephilim de rendre un jugement parfaitement impartial désignant le coupable (les preuves faussées peuvent toutefois biaiser le verdict). Ces jugements ont valeur légale pour l'ensemble des Nephilim (Arcane VIII : La Justice).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Vérité Calligraphique",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "air",
+      "seuil": 40,
+      "voie": "Carrefour Axial des Principes Égarants",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "Ab'n-Kabir (couverture de l'ouvrage)",
+      "description": "<p>Après lecture et compréhension d'un livre, permet au lanceur de distinguer intimement ce qui est vrai de ce qui est faux dans l'ouvrage, que l'auteur ait volontairement menti ou non.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Vision Décalée",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "terre",
+      "seuil": 90,
+      "voie": "Épreuve Tortueuse du Labyrinthe Schématique",
+      "portee": "Toucher",
+      "duree": "10 mn",
+      "focus": "Tass'On Nainen (superposition des feuilles de métal)",
+      "description": "<p>Le Nephilim choisit un moment précis du passé et assiste, comme s'il se tenait aux côtés des protagonistes, à ce qui s'est déroulé à l'endroit où il se trouve pendant une minute.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Volcan Vocal",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "haute",
+      "element": "feu",
+      "seuil": 30,
+      "voie": "Carrefour Sinueux des Sentiers Naturels",
+      "portee": "20 m",
+      "duree": "2 Passes",
+      "focus": "Symphonie pour Gabriella (partitions de musique)",
+      "description": "<p>Amplifie la voix du lanceur en un hurlement inhumain. Tous ceux qui l'entendent à moins de <strong>20 m</strong> tombent au sol et sont immédiatement <strong>paralysés pendant 2 Passes</strong>, incapables d'agir.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Absorption Tactile",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "air",
+      "seuil": 50,
+      "voie": "Les Palais d'Or et de Jade",
+      "portee": "Toucher",
+      "duree": "10 mn",
+      "focus": "Grande Magie Occulte (soie des feuilles de l'ouvrage)",
+      "description": "<p><strong>POT de purification :</strong> 50</p><p>Permet d'assimiler le contenu d'un ouvrage simplement en le touchant (environ 50 livres en 10 minutes). Ne fonctionne pas sur les focus ni sur les ouvrages nécessitant des renvois externes.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Colère Végétale",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "terre",
+      "seuil": 10,
+      "voie": "Les Paysages Élémentaires",
+      "portee": "Cercle de 1 km de diamètre",
+      "duree": "1 h",
+      "focus": "Secret Gardens of Babylon (disposition des plantes sur les pages)",
+      "description": "<p><strong>POT de purification :</strong> 50</p><p>Permet de contrôler tous les végétaux dans un cercle d'un kilomètre de diamètre : les arbres se déplacent sur leurs racines (compétence 50 %, 2 actions/Passe) et les herbes agrippent et lacèrent les adversaires (40 %).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Contamination de la Combativité",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "feu",
+      "seuil": 30,
+      "voie": "Les Palais d'Or et de Jade",
+      "portee": "10 m (alliés sur 1 km)",
+      "duree": "1 heure",
+      "focus": "Secret Gardens of Babylon (senteurs dégagées par les plantes)",
+      "description": "<p><strong>POT de purification :</strong> 40</p><p>Transfère les compétences de combat du lanceur ainsi que tous les sortilèges qui l'affectent (ex. Manteau Élémentaire) à l'ensemble de ses alliés dans un rayon de <strong>1 km</strong> pendant une heure.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Déshydratation Fatale",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "eau",
+      "seuil": 30,
+      "voie": "Les Cyclopes de Basalte",
+      "portee": "Illimitée (cible connue)",
+      "duree": "-",
+      "focus": "Secret Gardens of Babylon (jeux de lumière du verre de la couverture)",
+      "description": "<p><strong>POT de purification :</strong> 80</p><p>Évacue tout le liquide puis tout le sang du corps d'une victime dont le lanceur connaît l'identité et la localisation approximative, la tuant en quelques minutes dans d'atroces souffrances.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Dichetal do Chennaib Cnaime",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "air",
+      "seuil": 10,
+      "voie": "Les Tours d'Ivoire",
+      "portee": "Illimitée (cible déjà vue)",
+      "duree": "-",
+      "focus": "Secret Gardens of Babylon (cartouches de cuivre)",
+      "description": "<p><strong>POT de purification :</strong> 80</p><p>Révèle instantanément toute l'histoire intime et un portrait psychologique exhaustif d'une victime que le lanceur a déjà vue et dont il connaît la localisation approximative.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Dissimulation des Métamorphoses",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "lune",
+      "seuil": 40,
+      "voie": "Les Paysages Élémentaires",
+      "portee": "Toucher",
+      "duree": "1 jour",
+      "focus": "Grande Magie Occulte (rose de diamants en couverture)",
+      "description": "<p><strong>POT de purification :</strong> 80</p><p>Masque totalement les métamorphoses du lanceur ou d'un autre Nephilim : il paraît humain en apparence et seul le Ka-Soleil de son simulacre est perceptible en vision-Ka, sans perte de points de métamorphose.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Dluie Fulla",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "lune",
+      "seuil": 10,
+      "voie": "Les Cyclopes de Basalte",
+      "portee": "10 m",
+      "duree": "-",
+      "focus": "Les Chants d'Ossian (oghams et leur tracé)",
+      "description": "<p><strong>POT de purification :</strong> 50</p><p>Rend définitivement et irrémédiablement fou un être humain choisi par le lanceur, qui détermine le type exact de folie (« folie de la paille » druidique).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Envol du Dragon",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "feu",
+      "seuil": 80,
+      "voie": "Les Cyclopes de Basalte",
+      "portee": "-",
+      "duree": "À volonté",
+      "focus": "Grande Magie Occulte (numérotation des pages)",
+      "description": "<p><strong>POT de purification :</strong> 70</p><p>Métamorphose immédiatement le lanceur en un immense reptile de feu (FOR 50, CON 50, DEX 30, vol à 20 m/s, invulnérable aux attaques non magiques, Jet de flammes 100 % POT 50). Ne peut pas lancer de sortilèges sous cette forme. Peut reprendre sa forme d'origine à volonté.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Feu Sacré Purificateur",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "feu",
+      "seuil": 10,
+      "voie": "Les Paysages Élémentaires",
+      "portee": "10 m",
+      "duree": "-",
+      "focus": "Les Chants d'Ossian (fresque des tablettes rassemblées)",
+      "description": "<p><strong>POT de purification :</strong> 60</p><p>Réduit instantanément en cendres fumantes tout objet d'une masse maximale de <strong>500 kg</strong>, quelle que soit sa matière.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Fleur des Eaux",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "eau",
+      "seuil": 10,
+      "voie": "Les Paysages Élémentaires",
+      "portee": "1 km",
+      "duree": "À volonté",
+      "focus": "L'Énigme (attitudes des personnages représentés)",
+      "description": "<p><strong>POT de purification :</strong> 40</p><p>Crée un tourbillon de <strong>100 mètres de diamètre</strong> (atteint sa pleine puissance en 10 mn, <strong>POT 120</strong>) qui engloutit tout sur son passage et peut être déplacé à 1 km/h. Disparaît à la volonté du lanceur.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Poète des Rêves",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "lune",
+      "seuil": 40,
+      "voie": "Les Scriptariums d'Ébène",
+      "portee": "10 km",
+      "duree": "10 h",
+      "focus": "Grande Magie Occulte (titres de chapitre)",
+      "description": "<p><strong>POT de purification :</strong> 70</p><p>Permet de hanter les rêves de tous les humains dans un rayon de <strong>10 km</strong> afin de leur inculquer des visions ou de les endoctriner durant leur sommeil.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Présence Éthérale",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "air",
+      "seuil": 40,
+      "voie": "Les Palais d'Or et de Jade",
+      "portee": "-",
+      "duree": "1 heure",
+      "focus": "Les Chants d'Ossian (veinures de l'or coulé sur les tablettes)",
+      "description": "<p><strong>POT de purification :</strong> 70</p><p>Rend le lanceur et ses possessions totalement invisibles et éthérés (traverse toute matière) tout en lui permettant d'interagir normalement avec la matière, de combattre et de communiquer avec son entourage.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Recomposition du Savoir",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "air",
+      "seuil": 10,
+      "voie": "Les Cyclopes de Basalte",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "Les Chants d'Ossian (surface des tablettes d'écorce)",
+      "description": "<p><strong>POT de purification :</strong> 40</p><p>Efface définitivement toutes les connaissances et souvenirs de la victime (jusqu'au langage) et les remplace par ceux choisis par le lanceur, sans altérer directement sa personnalité de base.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Relever d'Entre les Morts",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "terre",
+      "seuil": 60,
+      "voie": "Les Palais d'Or et de Jade",
+      "portee": "Toucher",
+      "duree": "-",
+      "focus": "L'Énigme (pierres précieuses entourant les plaques)",
+      "description": "<p><strong>POT de purification :</strong> 80</p><p>Ressuscite un être vivant décédé depuis le dernier vendredi (jour de Vénus) en guérissant toutes ses blessures.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Savoir Infus",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "air",
+      "seuil": 10,
+      "voie": "Les Scriptariums d'Ébène",
+      "portee": "-",
+      "duree": "1 h",
+      "focus": "L'Énigme (dispositions des pierres précieuses)",
+      "description": "<p><strong>POT de purification :</strong> 60</p><p>Confère au Nephilim la connaissance absolue d'un sujet précis de son choix (histoire, médecine, etc.) pendant une heure. Passé ce délai, tout souvenir de ce savoir disparaît.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Suprême Métamorphose",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "terre",
+      "seuil": 50,
+      "voie": "Les Cyclopes de Basalte",
+      "portee": "Vue",
+      "duree": "À volonté",
+      "focus": "Les Chants d'Ossian (récit des combats entre Tuatha et Fomoires)",
+      "description": "<p><strong>POT de purification :</strong> 60</p><p>Transforme n'importe quel objet ou être organique (y compris le lanceur) d'une masse maximale d'une tonne en ce que le lanceur désire, lui conférant toutes les propriétés physiques et organiques de sa nouvelle forme tant que le lanceur le souhaite.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Terre de Rédemption",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "feu",
+      "seuil": 50,
+      "voie": "Les Tours d'Ivoire",
+      "portee": "Zone de 1 km²",
+      "duree": "-",
+      "focus": "L'Énigme (armes des combattants)",
+      "description": "<p><strong>POT de purification :</strong> 50</p><p>Enchante une zone d'au plus 1 km² : toute personne qui y profère un mensonge volontaire brûle immédiatement sur place comme sous l'effet d'un <em>Feu Sacré Purificateur</em>.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Transparence Élémentaire",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "lune",
+      "seuil": 70,
+      "voie": "Les Palais d'Or et de Jade",
+      "portee": "-",
+      "duree": "1 h",
+      "focus": "L'Énigme (couleurs des dessins des plaques)",
+      "description": "<p><strong>POT de purification :</strong> 70</p><p>Rend le lanceur invulnérable à toute magie : tout sortilège qui le vise ou dont la zone d'effet l'inclut est annulé et renvoyé à son expéditeur de manière incontrôlée. Le Nephilim conserve l'usage de sa propre magie.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Viol des Sens",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "lune",
+      "seuil": 40,
+      "voie": "Les Tours d'Ivoire",
+      "portee": "1 km",
+      "duree": "1 jour",
+      "focus": "Secret Gardens of Babylon (agates composant le titre en couverture)",
+      "description": "<p><strong>POT de purification :</strong> 40</p><p>Crée une illusion statique de <strong>50 m³</strong> affectant tous les sens (vue, ouïe, odorat, toucher, goût). Seul celui qui y résiste en perçoit l'irréalité, sans pouvoir en convaincre les autres témoins.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Voyageur des Vents",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "air",
+      "seuil": 60,
+      "voie": "Les Paysages Élémentaires",
+      "portee": "-",
+      "duree": "À volonté",
+      "focus": "Grande Magie Occulte (lettrines de début de paragraphe)",
+      "description": "<p><strong>POT de purification :</strong> 70</p><p>Invoque un vent dans lequel le lanceur se fond en se dématérialisant, progressant à <strong>100 km/h</strong> jusqu'à décider de se rematérialiser.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Éruption Volcanique (Console du Feu)",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "feu",
+      "seuil": 0,
+      "voie": "Fondation — 1re Étape : La Console",
+      "portee": "1 km",
+      "duree": "1 jour",
+      "focus": "Fresque naturelle : volcan en activité (ex. Mont Erebus)",
+      "description": "<p><strong>Fondation — 1re Étape (La Console) :</strong> rituel de 3 jours et 3 nuits sous une conjonction de +10.</p><p>Fait jaillir d'un point choisi une immense fontaine de lave qui se répand dans un rayon de <strong>100 m</strong> (<strong>POT de feu 100</strong>, anéantit tout dans la zone).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Cyclone Dévastateur (Console de l'Air)",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "air",
+      "seuil": 0,
+      "voie": "Fondation — 1re Étape : La Console",
+      "portee": "1 km",
+      "duree": "1 jour",
+      "focus": "Fresque naturelle : grand bouleversement aérien (ex. le Khamsin)",
+      "description": "<p><strong>Fondation — 1re Étape (La Console) :</strong> rituel de 3 jours et 3 nuits sous une conjonction de +10.</p><p>Fait naître autour du point choisi un cyclone de <strong>200 m de diamètre</strong> pouvant atteindre force 12, qui se déplace ensuite naturellement.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Tremblement de Terre (Console de la Terre)",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "terre",
+      "seuil": 0,
+      "voie": "Fondation — 1re Étape : La Console",
+      "portee": "1 km",
+      "duree": "10 secondes",
+      "focus": "Fresque naturelle : grand bouleversement souterrain ou haute montagne (ex. Lascaux, K2)",
+      "description": "<p><strong>Fondation — 1re Étape (La Console) :</strong> rituel de 3 jours et 3 nuits sous une conjonction de +10.</p><p>Déclenche un séisme d'amplitude <strong>9 sur l'échelle de Richter</strong> dans un rayon de <strong>100 m</strong> autour du point désigné.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Raz-de-Marée (Console de l'Eau)",
+    "type": "sortilege",
+    "img": "icons/magic/water/wave-water-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "eau",
+      "seuil": 0,
+      "voie": "Fondation — 1re Étape : La Console",
+      "portee": "1 km",
+      "duree": "-",
+      "focus": "Fresque naturelle : grands mouvements maritimes ou cascades (ex. chutes d'Angel)",
+      "description": "<p><strong>Fondation — 1re Étape (La Console) :</strong> rituel de 3 jours et 3 nuits sous une conjonction de +10.</p><p>Crée une vague de <strong>20 m de haut sur 100 m de large</strong> (<strong>POT de destruction 50</strong>) qui s'abat sur la côte au point choisi.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Éclipse Durable (Console de la Lune)",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "lune",
+      "seuil": 0,
+      "voie": "Fondation — 1re Étape : La Console",
+      "portee": "1 km",
+      "duree": "1 jour",
+      "focus": "Fresque naturelle : lieu marginal ou maudit (ex. Witch Cross, Yorkshire)",
+      "description": "<p><strong>Fondation — 1re Étape (La Console) :</strong> rituel de 3 jours et 3 nuits sous une conjonction de +10.</p><p>Crée une zone d'obscurité totale et impénétrable de <strong>100 m de rayon</strong> qu'aucune source lumineuse (naturelle, artificielle ou magique) ne peut percer.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Purification Élémentaire (Les Piliers)",
+    "type": "sortilege",
+    "img": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "terre",
+      "seuil": 0,
+      "voie": "Fondation — 2e Étape : Les Piliers",
+      "portee": "Zone de 1 km²",
+      "duree": "-",
+      "focus": "Fresque naturelle : lieu d'une grande pureté (ex. presqu'île de Taïmyr)",
+      "description": "<p><strong>Fondation — 2e Étape (Les Piliers) :</strong> Ka-élément dominant du lanceur, rituel de 3 jours et 3 nuits sous +10.</p><p>Purifie une zone d'<strong>1 km²</strong> de tout résidu de Lune Noire et d'Orichalque et la rend hermétique à ces champs (20 % de chances de faire naître un Effet-Dragon du même élément).</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Élévation Céleste (La Voûte)",
+    "type": "sortilege",
+    "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "air",
+      "seuil": 0,
+      "voie": "Fondation — 3e Étape : La Voûte",
+      "portee": "-",
+      "duree": "-",
+      "focus": "Fresque naturelle : contemplation astrale et planète liée à l'élément",
+      "description": "<p><strong>Fondation — 3e Étape (La Voûte) :</strong> Ka-élément dominant du lanceur, rituel de 3 jours et 3 nuits sous +10.</p><p>Élève mystiquement les champs magiques purifiés pour former l'Akasha de la parcelle d'Atlantide Céleste. Tous les Nephilim à moins d'1 km sentent leur pentacle vibrer.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Création de l'Effet-Dragon (La Nef)",
+    "type": "sortilege",
+    "img": "icons/magic/fire/flame-burning-embers-orange.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "feu",
+      "seuil": 0,
+      "voie": "Fondation — 4e Étape : La Nef",
+      "portee": "-",
+      "duree": "-",
+      "focus": "Fresque naturelle : grandes migrations animales (ex. bisons de l'Ontario)",
+      "description": "<p><strong>Fondation — 4e Étape (La Nef) :</strong> Ka-élément dominant du lanceur, rituel de 3 jours et 3 nuits sous +10.</p><p>Crée un puissant Effet-Dragon non hostile du même élément et du même Ka que le Magistère, qui peuple la parcelle d'Atlantide Céleste et y attire d'autres Effets-Dragon.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Création du Noyau (Le Dôme)",
+    "type": "sortilege",
+    "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
+    "system": {
+      "cercle": "grandSecret",
+      "element": "lune",
+      "seuil": 0,
+      "voie": "Fondation — 5e Étape : Le Dôme",
+      "portee": "10 km",
+      "duree": "-",
+      "focus": "Fresque naturelle : bouleversement élémentaire majeur (ex. écroulement d'un fjord)",
+      "description": "<p><strong>Fondation — 5e Étape (Le Dôme) :</strong> Ka-élément au choix (à accomplir 5 fois dans l'ordre du Pentacle : Dominant → Neutre fav. → Neutre déf. → Opposé min. → Opposé maj.).</p><p>Crée un Plexus permanent à l'emplacement choisi ; la réunion des cinq Plexus forme un <strong>Nexus</strong> qui achève la parcelle d'Atlantide Céleste et ouvre les portes de l'Agartha au Magistère.</p><p><em>Source : Les Sciences Occultes — La Magie (1E)</em></p>"
+    }
+  }
+]

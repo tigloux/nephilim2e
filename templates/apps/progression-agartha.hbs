@@ -1,0 +1,35 @@
+<section class="tab progression-tab-pane {{tab.cssClass}}" data-group="progression" data-tab="agartha">
+  <div class="neph-card">
+    <header class="card-title-row">
+      <h3>Intégrité : Ka &amp; Métamorphose</h3>
+      <button type="button" class="occult-cast-btn" data-action="augmenterKa">
+        <i class="fa-solid fa-arrow-up"></i> +1 Point de Ka
+      </button>
+    </header>
+    <p class="dialog-hint">
+      Ka actuel : <strong>{{system.ka.valeur}} / 90</strong> | Total Métamorphose : <strong>{{totalMeta}} / 100</strong> (5 aspects à 20 pour l'Agartha). Chaque point de Ka gagné recalcule automatiquement le Pentacle et accorde +1 point à répartir dans la Métamorphose.
+    </p>
+  </div>
+
+  <div class="neph-card">
+    <h3>Élévation des Cercles Occultes (&ge; 90 %)</h3>
+    {{#if cerclesDeblocables.length}}
+      <ul class="item-list">
+        {{#each cerclesDeblocables as |c|}}
+          <li class="item-row">
+            <div>
+              <strong>{{c.label}}</strong>
+              <span class="item-meta">({{c.prerequis}})</span>
+            </div>
+            <button type="button" class="occult-cast-btn" data-action="debloquerCercle"
+                    data-science="{{c.science}}" data-cercle="{{c.cercle}}" data-label="{{c.label}}">
+              <i class="fa-solid fa-sun"></i> Ouvrir (10 + 1d6 %)
+            </button>
+          </li>
+        {{/each}}
+      </ul>
+    {{else}}
+      <p class="dialog-hint">Aucun cercle supérieur à débloquer pour le moment (atteignez 90 % dans un cercle pour ouvrir le suivant à 10 + 1d6 %).</p>
+    {{/if}}
+  </div>
+</section>

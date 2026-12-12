@@ -1,0 +1,2111 @@
+[
+  {
+    "name": "Les Fleurs de Jade, Mystères des Forêts Sombres",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "lune",
+      "monde": "Zakaï",
+      "sephirah": "Malkut",
+      "seuil": 20,
+      "contrat": 14,
+      "rupture": "Immobilité",
+      "portee": "Pentacle",
+      "duree": "Jusqu'à la fin de la vision",
+      "autonomie": "guidée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> De Verbo Mirifico (texte en vers décrivant les fumigations de Jésus)</p><p>Des fleurs d'un vert lumineux naissent du pentacle. Leur parfum capiteux plonge le Nephilim dans un état second lui permettant de voir dans le passé dans un rayon de <strong>20 mètres</strong> autour du pentacle. La transe dure une demi-heure par jour visité dans le passé.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Petits Esprits du Silence",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "lune",
+      "monde": "Pachad",
+      "sephirah": "Malkut",
+      "seuil": 20,
+      "contrat": 7,
+      "rupture": "L'insecte tente de se faire avaler par le kabbaliste",
+      "portee": "500 m",
+      "duree": "Jusqu'au prochain lundi",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Elucidaurius Cabalisticus (4e panneau verso)</p><p>Un insecte vert métallisé qui se cache dans la nourriture de la cible (il ne craint pas les morsures) ou profite de sa bouche ouverte pour se faire avaler. Une fois avalé, chaque fois que la victime ouvre la bouche pour parler, elle vomit plusieurs kilos de vers blancs jusqu'à la fin de l'invocation.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Ashim, Portes d'Adamante aux Pieds de Métal",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "terre",
+      "monde": "Sohar",
+      "sephirah": "Malkut",
+      "seuil": 10,
+      "contrat": 7,
+      "rupture": "Immobilité",
+      "portee": "100 m",
+      "duree": "Jusqu'au prochain mercredi",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Les Tablettes de Ben-Ur Kenobi (1re tablette)</p><p>Des créatures diaphanes se fondent dans une porte ou une ouverture, la scellant magiquement et la rendant résistante à tous les dommages physiques. En cas de tentative d'effraction, les Ashim murmurent des mises en garde et préviennent automatiquement le lanceur où qu'il soit. Il faut leur infliger l'équivalent de leur Contrat (7) en dommages magiques pour les chasser.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Ceux qui Rampent et qui Grignotent",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "terre",
+      "monde": "Pachad",
+      "sephirah": "Malkut",
+      "seuil": 20,
+      "contrat": 9,
+      "rupture": "Incompréhension",
+      "portee": "500 m",
+      "duree": "Jusqu'au prochain vendredi",
+      "autonomie": "partielle",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Elucidaurius Cabalisticus (montants sculptés du 1er panneau de gauche)</p><p>Une demi-douzaine de créatures de la taille d'un lutin dotées de griffes acérées et d'énormes mâchoires. Elles dévorent exclusivement la matière inanimée au rythme d'<strong>1 kg par Passe</strong>, en produisant des bruits de succion et de mastication peu discrets.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Lumières des Forêts de Feu de Pharphar",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "feu",
+      "monde": "Sohar",
+      "sephirah": "Malkut",
+      "seuil": 10,
+      "contrat": 7,
+      "rupture": "Fuite",
+      "portee": "100 m autour du kabbaliste",
+      "duree": "Jusqu'au prochain mardi",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Les Tablettes de Ben-Ur Kenobi (4e tablette)</p><p>Sept sphères de feu lumineuses (inextinguibles physiquement) décrivent des ellipses autour du kabbaliste, qui peut en contrôler une à la fois et voir par ses yeux en vision thermique. Projetée contre une cible, une sphère inflige <strong>1 niveau de dommage de base</strong> (<strong>POT de Gravité = Contrat</strong>) avant de se consumer.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Véloces des Portails de Flamme",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "feu",
+      "monde": "Meborack",
+      "sephirah": "Malkut",
+      "seuil": 30,
+      "contrat": 14,
+      "rupture": "Fuite",
+      "portee": "Sur l'invocateur",
+      "duree": "Jusqu'au prochain jeudi",
+      "autonomie": "guidée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Le Muir Infernal (passage sur les enfers grecs)</p><p>Un élémentaire de feu enveloppe le Nephilim (en plein air uniquement), l'immunisant au feu et lui permettant de filer jusqu'à <strong>400 km/h</strong> (accélération/décélération de 100 km/h par Passe). Vulnérable à l'eau : chaque Passe au contact de l'eau lui inflige <strong>3 niveaux de dommages de base</strong> sur son Contrat ; s'il tombe à 0, l'élémentaire se dissipe et le kabbaliste est projeté à sa vitesse courante.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Kerubim de l'Exaspération et de la Confusion",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "air",
+      "monde": "Sohar",
+      "sephirah": "Malkut",
+      "seuil": 20,
+      "contrat": 14,
+      "rupture": "Attaquent tous ceux dans leur rayon d'action",
+      "portee": "100 m",
+      "duree": "1 heure",
+      "autonomie": "limitée",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Tablettes de Ben-Ur Kenobi (6e tablette — Guerre des Dieux)</p><p>Invisibles sauf en vision-Ka, ces esprits (environ autant que de personnes à portée) sèment discorde, maladresses et bagarres. Les personnes concentrées (combattants) subissent un <strong>malus de -25 %</strong> à toutes leurs actions et +15 % de risque d'échec critique. Contre les Nephilim, ils doivent vaincre leur Ka-Air sur la Table Universelle.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Spectres aux 700 Bouches, les Esclaves Messagers de Kamaël",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "air",
+      "monde": "Aresh",
+      "sephirah": "Malkut",
+      "seuil": 20,
+      "contrat": 9,
+      "rupture": "Immobilité (gémissements inarticulés)",
+      "portee": "Spéciale",
+      "duree": "Jusqu'à la fin de la tâche",
+      "autonomie": "partielle",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Abdita Divinae Cabalae Mysteria (page 54)</p><p>Spectres couverts de chaînes et de 700 bouches qui se déplacent à la vitesse du son pour porter un message oral en énochéen (max. 700 mots) à tout Nephilim dont le kabbaliste connaît le nom. Chaque mot prononcé détruit une bouche ; une réponse coûte 100 bouches par mot.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "La Rumeur Soupirante des Eaux Inférieures",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "eau",
+      "monde": "Aresh",
+      "sephirah": "Malkut",
+      "seuil": 10,
+      "contrat": 5,
+      "rupture": "Disparition",
+      "portee": "500 m",
+      "duree": "Jusqu'au prochain mercredi",
+      "autonomie": "guidée",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Abdita Divinae Cabalae Mysteria (page 22)</p><p>Esprits immatériels cristallisant la mémoire des sons. En se concentrant, le Nephilim peut projeter à portée n'importe quel son entendu au moins une fois au cours de ses incarnations (sans en altérer le volume), ou sa propre voix avec une seconde de décalage.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Kerubim, Habitants Agiles des Demeures de Crépuscule",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "eau",
+      "monde": "Sohar",
+      "sephirah": "Malkut",
+      "seuil": 30,
+      "contrat": 12,
+      "rupture": "Disparition",
+      "portee": "500 m",
+      "duree": "1 heure",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Tablettes de Ben-Ur Kenobi (5e tablette)</p><p>Apparaissent par trois (4 Ka chacun, vulnérables uniquement à la magie). Ils conseillent le kabbaliste et lui accordent un bonus de <strong>+30 % aux actions de Dextérité et jets d'Agilité</strong> (-10 % par Kerub détruit). Invoquer plusieurs trios simultanément les rend jaloux et inflige un malus de -60 %.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Écailles d'Argent des Prairies Marines",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "eau",
+      "monde": "Zakaï",
+      "sephirah": "Yesod",
+      "seuil": 40,
+      "contrat": 18,
+      "rupture": "Disparition",
+      "portee": "Sur le kabbaliste",
+      "duree": "Jusqu'au prochain mardi",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> De Verbo Mirifico (carte symbolique de Camelot)</p><p>Armure légère d'écailles argentées aux reflets verts (5 mn pour la mettre ou l'ôter). Confère <strong>3 niveaux de protection</strong> contre tous les dommages physiques (armes à feu comprises) et <strong>3 niveaux contre les dommages magiques</strong>, plus <strong>+5 en Ka</strong> pour résister aux attaques magiques des deux éléments opposés à l'Eau.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Cavaliers Armés de Pied en Cap, de la Rivière des Rêves",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "eau",
+      "monde": "Aresh",
+      "sephirah": "Yesod",
+      "seuil": 50,
+      "contrat": 16,
+      "rupture": "Fuite",
+      "portee": "1 000 m",
+      "duree": "Jusqu'à la prochaine aube",
+      "autonomie": "partielle",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Abdita Divinae Cabalae Mysteria (page 18)</p><p>Sinistres chevaliers masqués qui se fondent en ectoplasme et foncent vers la cible désignée. Le kabbaliste peut imposer le rêve de son choix à sa victime, avec un haut degré de réalisme, jusqu'à l'aube au plus tard.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Puissantes Cuirasses de Feu",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "feu",
+      "monde": "Zakaï",
+      "sephirah": "Yesod",
+      "seuil": 40,
+      "contrat": 18,
+      "rupture": "Disparition",
+      "portee": "Sur le kabbaliste",
+      "duree": "Jusqu'au prochain mardi",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> De Verbo Mirifico (texte sur le dessin de la Table Ronde de Jésus)</p><p>Armure légère de plaques rouge terne d'apparence chitineuse (5 mn pour la mettre ou l'ôter). Confère <strong>3 niveaux de protection physique</strong> (y compris armes à feu), <strong>3 niveaux de protection magique</strong> et <strong>+5 en Ka</strong> contre les attaques magiques des deux éléments opposés au Feu.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Procureurs dont les Yeux sont des Basilics de Rubis",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "feu",
+      "monde": "Aresh",
+      "sephirah": "Yesod",
+      "seuil": 60,
+      "contrat": 14,
+      "rupture": "Capture (confession détaillée si le Nephilim veut nuire)",
+      "portee": "20 m",
+      "duree": "Jusqu'à la fin de l'interrogatoire",
+      "autonomie": "guidée",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Abdita Divinae Cabalae Mysteria (petits rubis dans la reliure en cuir)</p><p>Possède le kabbaliste dont les yeux deviennent des rubis flamboyants. En 2 Passes, la cible regardée dans les yeux est paralysée et contrainte de répondre la stricte vérité. Un Nephilim interrogé peut résister à chaque question en opposant son Ka dominant à <strong>Ka-Feu de l'interrogateur + 14</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Boucliers Célestes, les Ailes Revêtues de Mailles",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "air",
+      "monde": "Zakaï",
+      "sephirah": "Yesod",
+      "seuil": 40,
+      "contrat": 18,
+      "rupture": "Disparition",
+      "portee": "Sur le kabbaliste",
+      "duree": "Jusqu'au prochain mardi",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> De Verbo Mirifico (texte décrivant l'ascension d'Arthur)</p><p>Étincelante cotte de mailles de plumes métalliques rivetées de saphirs (5 mn pour la mettre ou l'ôter). Confère <strong>3 niveaux de protection physique</strong> (y compris armes à feu), <strong>3 niveaux de protection magique</strong> et <strong>+5 en Ka</strong> contre les attaques magiques des deux éléments opposés à l'Air.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Clairons d'Orichalque, Ministres des Dissensions",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "air",
+      "monde": "Aresh",
+      "sephirah": "Yesod",
+      "seuil": 60,
+      "contrat": 21,
+      "rupture": "Capture (retourne ses pouvoirs contre le Nephilim)",
+      "portee": "1 000 m",
+      "duree": "Jusqu'au prochain lundi",
+      "autonomie": "limitée",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Abdita Divinae Cabalae Mysteria (page 78)</p><p>Tourbillon longiligne (vision-Ka uniquement) qui attaque le <strong>Ka-élément le plus faible</strong> de la cible sur la Table Universelle (21 vs Ka le plus faible). En cas de succès, ce Ka tombe temporairement à 0 et tous les autres Ka-éléments de la victime subissent un malus égal à la valeur de ce Ka le plus faible tant qu'elle reste à portée.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Tissus Impérissables du Temps, Vêtements Animés d'Argent",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "lune",
+      "monde": "Zakaï",
+      "sephirah": "Yesod",
+      "seuil": 40,
+      "contrat": 18,
+      "rupture": "Disparition",
+      "portee": "Sur le kabbaliste",
+      "duree": "Jusqu'au prochain mardi",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> De Verbo Mirifico (poème décrivant la mort de Lancelot Archange)</p><p>Très fine cotte de mailles semblable à un tissu argenté (5 mn pour la mettre ou l'ôter). Confère <strong>3 niveaux de protection physique</strong> (y compris armes à feu), <strong>3 niveaux de protection magique</strong> et <strong>+5 en Ka</strong> contre les attaques magiques des deux éléments opposés à la Lune.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Miroirs de Vif-Argent, Ministres des Ressemblances",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "lune",
+      "monde": "Meborack",
+      "sephirah": "Yesod",
+      "seuil": 50,
+      "contrat": 14,
+      "rupture": "Capture (tombe en Ombre pendant la durée de l'invocation)",
+      "portee": "5 000 m",
+      "duree": "1 heure",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Le Muir Infernal (plaques réfléchissantes en argent des pages de garde)</p><p>Crée une réplique physique parfaite du kabbaliste ou de toute personne aperçue (mêmes caractéristiques, santé et compétences physiques, mais aucune activité intellectuelle). Peut exécuter une séquence programmée ou être guidée à distance en concentration totale (sens partagés).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "L'Armure de Ceux qui Naissent des Dents Semées",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "terre",
+      "monde": "Zakaï",
+      "sephirah": "Yesod",
+      "seuil": 40,
+      "contrat": 18,
+      "rupture": "Disparition",
+      "portee": "Sur le kabbaliste",
+      "duree": "Jusqu'au prochain jeudi",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> De Verbo Mirifico (dessin du Chevalier Noir, fils de Jason)</p><p>Cuirasse noire semblable à de l'onyx (5 mn pour la mettre ou l'ôter). Confère <strong>3 niveaux de protection physique</strong> (y compris armes à feu), <strong>3 niveaux de protection magique</strong> et <strong>+5 en Ka</strong> contre les attaques magiques des deux éléments opposés à la Terre.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Ceux qui Frappent les Scorpions",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "terre",
+      "monde": "Pachad",
+      "sephirah": "Yesod",
+      "seuil": 50,
+      "contrat": 16,
+      "rupture": "Incompréhension",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain vendredi",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Elucidaurius Cabalisticus (13e panneau — lutte de Saint-Antoine)</p><p>Créature humanoïde bleuâtre et trapue aux yeux félins, armée d'un bâton à crochet barbé magique. Caractéristiques = Ka (16), <strong>2 niveaux de protection</strong>. <strong>Crochet : 48 %</strong>, <strong>2 niveaux de dommages de base (POT Gravité 8)</strong> + <strong>venin POT 15 (3 niveaux)</strong> contre CON si le crochet inflige au moins 2 niveaux.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Sages aux Manteaux d'Ombres, de la Montagne Blanche d'au-delà les Rivages de Brumes",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "air",
+      "monde": "Zakaï",
+      "sephirah": "Hod",
+      "seuil": 90,
+      "contrat": 25,
+      "rupture": "Spécial (impossible de réinvoquer avant le prochain jeudi)",
+      "portee": "Sur le pentacle",
+      "duree": "Le temps d'une question",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> De Verbo Mirifico (symboles angéliques de la page de garde)</p><p>Mémoire des affaires terrestres des Nephilim : ils détiennent toutes les connaissances acquises par les Nephilim actuellement en stase. Ne peuvent ni retranscrire de sorts ni révéler d'informations nuisant à d'autres Nephilim. Un même Nephilim ne peut les réinvoquer avant le prochain jeudi.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Sombres Gouverneurs des Pouvoirs de Pestilence",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "eau",
+      "monde": "Pachad",
+      "sephirah": "Hod",
+      "seuil": 80,
+      "contrat": 14,
+      "rupture": "Capture (seul le kabbaliste subit l'attaque)",
+      "portee": "500 m",
+      "duree": "14 minutes",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Elucidaurius Cabalisticus (33e panneau)</p><p>Nuage gazeux (immunisé aux attaques physiques et magiques) dégageant une puanteur abjecte (aucune résistance magique). Toute créature dotée d'odorat (hors kabbaliste) doit réussir un jet de <strong>CON × 3</strong> (Passe 1), <strong>× 2</strong> (Passe 2), <strong>× 1</strong> (Passe 3) ; évanouissement automatique à la Passe 4. 1er échec : fuite obligatoire ; 2e échec : évanouissement pour 10 + 1d6 minutes.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Esprits Industrieux, Ceux qui Habitent la Tour aux Mille Langages",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "terre",
+      "monde": "Zakaï",
+      "sephirah": "Hod",
+      "seuil": 80,
+      "contrat": 20,
+      "rupture": "Incompréhension (jet secret du MJ : font l'inverse avec humour)",
+      "portee": "Objet de leur travail",
+      "duree": "Jusqu'au lever du soleil",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> De Verbo Mirifico (gravure représentant Siméon en gloire)</p><p>Invoqués uniquement au coucher du soleil. Petits artisans de 25 cm qui réparent, déverrouillent ou doublent les performances de tout objet, véhicule, bâtiment ou système informatique d'ici le lever du soleil (après un débat initial pour décourager le Nephilim). Jet de Contrat secret par le MJ.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Ministres des Apparences, les Miroirs Faussés",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "lune",
+      "monde": "Pachad",
+      "sephirah": "Hod",
+      "seuil": 80,
+      "contrat": 22,
+      "rupture": "Attaque le Nephilim",
+      "portee": "10 km",
+      "duree": "Jusqu'au prochain lundi",
+      "autonomie": "partielle",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Elucidaurius Cabalisticus (dernier panneau — miroir sans tain)</p><p>Ombre jaunâtre qui prend l'apparence d'une victime désignée mais couverte d'infirmités (goitre, bosses, verrues, mains crochues). En imitant ses gestes pendant une minute (après lutte Ka/Ka), la victime hérite de toutes ces difformités tandis que le double en est débarrassé.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Ministres Implacables, Lampes Vivantes de l'Autel Dissimulé",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "feu",
+      "monde": "Aresh",
+      "sephirah": "Hod",
+      "seuil": 90,
+      "contrat": 21,
+      "rupture": "Incompréhension",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain mardi",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Abdita Divinae Cabalae Mysteria (page 46)</p><p>Haute silhouette drapée de bure dont le capuchon ne renferme qu'une flamme bleutée. Blessables uniquement par armes magiques ou lames enduites de sang. Agissent <strong>deux fois par Passe</strong>. Caractéristiques = Ka (21). <strong>Épée à deux mains magique : 63 %</strong>, <strong>3 niveaux de dommages de base (POT Gravité 18)</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Flammes Bleues du Dernier Instant",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "air",
+      "monde": "Zakaï",
+      "sephirah": "Malkut",
+      "seuil": 20,
+      "contrat": 10,
+      "rupture": "Immobilité",
+      "portee": "5 m autour du kabbaliste",
+      "duree": "Jusqu'au prochain jeudi",
+      "autonomie": "guidée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> De Verbo Mirifico (dessin géométrique de 4e de couverture)</p><p>Petites flammes bleues conscientes qui connaissent l'emplacement des stases de tous les Nephilim et guident le kabbaliste vers la stase de tout Nephilim dont il connaît le nom (si ce dernier est encore en stase). Leur présence engendre une profonde mélancolie puis un état dépressif après 1 à 2 jours.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Génies Industrieux",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "eau",
+      "monde": "Pachad",
+      "sephirah": "Malkut",
+      "seuil": 30,
+      "contrat": 24,
+      "rupture": "S'amusent tout de suite sans contrôle",
+      "portee": "1 000 m",
+      "duree": "Jusqu'au prochain mercredi",
+      "autonomie": "partielle",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Elucidaurius Cabalisticus (22e panneau)</p><p>Douze créatures sphériques translucides coiffées d'une salade et armées d'outils (marteaux, ciseaux, couteaux) qui saccagent la cible désignée (maison, voiture...) puis tout ce qui se trouve à proximité jusqu'à leur bannissement. Très fragiles, elles explosent en répandant un acide de <strong>POT 20</strong> sur la matière inanimée.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Ceux qui Mâchent dans les Profondeurs",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "eau",
+      "monde": "Pachad",
+      "sephirah": "Yesod",
+      "seuil": 50,
+      "contrat": 15,
+      "rupture": "Attaque le Nephilim",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain mercredi",
+      "autonomie": "partielle",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Elucidaurius Cabalisticus (5e panneau — les eaux des enfers)</p><p>Flaque d'eau noire mobile (vitesse humaine) formant un trou de 1,70 m garni de mâchoires. Elle se glisse sous la cible désignée pour l'avaler et la grignoter (1d4 PdV/round en 1E, soit <strong>1 niveau de dommage</strong> en 2E). Un jet d'Agilité est requis pour s'en dégager.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Sages aux Clochettes",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "terre",
+      "monde": "Pachad",
+      "sephirah": "Yesod",
+      "seuil": 50,
+      "contrat": 18,
+      "rupture": "Attaque le Nephilim",
+      "portee": "1 km",
+      "duree": "Le temps d'une infection / prochain mercredi",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Elucidaurius Cabalisticus (trois panneaux d'une auberge du XVe siècle)</p><p>Vénérables personnages en bure rapiécée portant clochette ou crécelle. S'ils battent la CON de la victime avec leur Ka (18) sur la Table Universelle, ils l'infectent d'une maladie à pustules (lèpre, petite vérole, etc.).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Ceux qui Hantent le Ciel",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "eau",
+      "monde": "Pachad",
+      "sephirah": "Hod",
+      "seuil": 90,
+      "contrat": 25,
+      "rupture": "Fuite",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain mercredi",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Elucidaurius Cabalisticus (7e panneau — la chute du ciel)</p><p>Énorme poisson volant de 5 m muni d'une nacelle (5 passagers, <strong>200 km/h</strong>, piloté à 90 % par un poisson-pilote humanoïde). Peut vomir des poissons projectiles (70 %, portée 200 m, 3d6 en 1E / 3 niveaux en 2E ; 40 % de chances de rester accrochés en mordant pendant 1d10 Passes, FOR vs 15 pour arracher).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Voix Invoquantes du Désert Lumineux",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "air",
+      "monde": "Meborack",
+      "sephirah": "Malkut",
+      "seuil": 10,
+      "contrat": 5,
+      "rupture": "Disparition",
+      "portee": "Sur le pentacle",
+      "duree": "1 heure",
+      "autonomie": "limitée",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Muir Infernal (dessin des sept bouteilles infernales)</p><p>Voix immatérielles qui secondent le kabbaliste lors de sa prochaine invocation : octroient <strong>+15 % au cercle de Kabbale</strong> utilisé et ajoutent leur Ka (<strong>+5</strong>) à celui du Nephilim pour le Contrat (quel que soit l'élément). Non cumulable (se querellent et infligent -30 % si invoquées plusieurs fois).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Séraphim de la Compassion, Ceux qui Apaisent les Souffrances",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "terre",
+      "monde": "Meborack",
+      "sephirah": "Malkut",
+      "seuil": 20,
+      "contrat": 10,
+      "rupture": "Disparition",
+      "portee": "100 m",
+      "duree": "Le temps d'une guérison",
+      "autonomie": "guidée",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Muir Infernal (passage sur les cohortes angéliques)</p><p>Cinq petits anges blancs portant des branches de laurier. En chantant une litanie (le blessé doit rester totalement immobile et attentif), ils soignent le sujet (2d6 PdV en 1E, soit <strong>2 à 3 niveaux de blessure</strong> en 2E).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Tresses de Myrrhe et d'Asadulas, les Voix de l'Inspiration",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "air",
+      "monde": "Meborack",
+      "sephirah": "Yesod",
+      "seuil": 50,
+      "contrat": 20,
+      "rupture": "Incompréhension",
+      "portee": "1 000 m",
+      "duree": "Jusqu'au prochain jeudi",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Muir Infernal (liste ésotérique des muses de la magie)</p><p>Une muse spécifique à une discipline créative (arts, écriture, informatique...) s'assoit près de la cible, <strong>doublant ses facultés intellectuelles et sa vitesse de travail</strong> dans ce domaine et lui permettant de produire des œuvres géniales.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Princes du Sel de Sagesse",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "terre",
+      "monde": "Meborack",
+      "sephirah": "Hod",
+      "seuil": 70,
+      "contrat": 22,
+      "rupture": "Disparition",
+      "portee": "Sur le pentacle",
+      "duree": "Jusqu'au prochain vendredi",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Muir Infernal (description de l'Olympe mystique)</p><p>Prince drapé de blanc à couronne de cristal capable de guérir toute maladie ou blessure, régénérer un membre coupé, effacer des cicatrices, restaurer des points de caractéristiques physiques perdus et chasser certains esprits possesseurs (comme les <em>Seigneurs des Tourments</em>).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Enfants Rieurs des Flèches de Cinah",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "feu",
+      "monde": "Meborack",
+      "sephirah": "Hod",
+      "seuil": 70,
+      "contrat": 25,
+      "rupture": "Incompréhension (jet secret : rend aussi le kabbaliste amoureux)",
+      "portee": "Illimitée",
+      "duree": "Le temps de la tâche",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Muir Infernal (schéma d'une carte du Tendre)</p><p>Petit chérubin muni d'un arc d'or qui traque toute cible déjà vue par le kabbaliste. Si la victime échoue à résister (son Ka contre 25), elle tombe éperdument amoureuse du kabbaliste et tente de le rejoindre. Contrat tiré secrètement par le MJ.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Princesses Blanches, Celles qui Réparent la Toile d'Argent",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "lune",
+      "monde": "Meborack",
+      "sephirah": "Hod",
+      "seuil": 90,
+      "contrat": 22,
+      "rupture": "Disparition",
+      "portee": "Sur le pentacle",
+      "duree": "Jusqu'au prochain lundi",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Muir Infernal (dessin du pentacle central)</p><p>Femme drapée de blanc à diadème de diamant capable de guérir toute folie, amnésie ou déséquilibre psychique. Contre une malédiction magique, elle oppose son Contrat (22) à la puissance de la malédiction (plusieurs Princesses peuvent unir leurs forces).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Enfants des Sept Tonnerres, Oracles de la Pureté",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "feu",
+      "monde": "Sohar",
+      "sephirah": "Yesod",
+      "seuil": 50,
+      "contrat": 18,
+      "rupture": "Incompréhension",
+      "portee": "1 km",
+      "duree": "Jusqu'à la prochaine conjonction",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Tablettes de Ben-Ur Kenobi (2e tablette)</p><p>Anges armés d'arcs et de flèches d'or surgissant haut dans le ciel. Peuvent déclencher un orage en tirant vers le ciel, ou foudroyer une cible au sol (<strong>60 %</strong>, 4d6 en 1E / <strong>4 niveaux de dommages, POT 18</strong> en 2E).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Esprits de la Vingt-Quatrième Partie d'un Instant",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "lune",
+      "monde": "Sohar",
+      "sephirah": "Hod",
+      "seuil": 80,
+      "contrat": 22,
+      "rupture": "Capture (CON réduite temporairement à 1)",
+      "portee": "Sur le kabbaliste",
+      "duree": "Tant que CON > 1",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Tablettes de Ben-Ur Kenobi (10e tablette)</p><p>Trois petites créatures translucides qui entrent en symbiose avec le Nephilim : <strong>+30 % en Vigilance/Perception</strong>, vision à 360°, impossible à surprendre, <strong>actions doublées</strong>. Coûte temporairement <strong>1 point de CON toutes les 5 minutes</strong> (récupération : 1 point toutes les 5 mn après la fin).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Golem",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "terre",
+      "monde": "Sohar",
+      "sephirah": "Hod",
+      "seuil": 90,
+      "contrat": 25,
+      "rupture": "Immobilité",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain Plexus de Terre (20 km)",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Les Tablettes de Ben-Ur Kenobi (13e tablette)</p><p>Colosse de pierre et de métal de 2 m (invoqué sur un bloc de pierre). Peut traverser la roche et voyager sous terre (3 km/h). Combat à mains nues <strong>80 %</strong>, FOR 50, forte protection naturelle (3 à 4 niveaux en 2E / 10 pts en 1E). Effacer le mot « Vie » gravé en énochéen sur son front le réduit en poussière.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Ceux qui Murmurent, les Esprits de la Forêt de Basalte",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "lune",
+      "monde": "Aresh",
+      "sephirah": "Malkut",
+      "seuil": 10,
+      "contrat": 9,
+      "rupture": "Immobilité",
+      "portee": "1 000 m",
+      "duree": "Jusqu'au prochain lundi",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Abdita Divinae Cabalae Mysteria (page 4)</p><p>Ombres spectrales (10 km/h, invisibles dans l'obscurité, détruites après 1 mn en plein soleil) à travers lesquelles le Nephilim peut voir. Leurs cantiques dans le noir terrorisent toute cible à moins de 20 m (jet d'<strong>INT × 3</strong> chaque Passe ou fuite) et provoquent des cauchemars (-20 % pendant 2 h au réveil).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Démons-Chevaux, les Coursiers aux Yeux de Braise et aux Griffes de Flammes",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "feu",
+      "monde": "Aresh",
+      "sephirah": "Yesod",
+      "seuil": 50,
+      "contrat": 18,
+      "rupture": "Fuite (chasse des chevaux terrestres)",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain mardi",
+      "autonomie": "partielle",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Abdita Divinae Cabalae Mysteria (page 66)</p><p>Grands chevaux noirs infatigables à serres enflammées atteignant <strong>150 km/h</strong> et escaladant des parois rocheuses (dévorent tout humain qui tente de les monter ; détestent l'eau : nouveau Contrat pour traverser). <strong>Morsure / Griffes : 54 %</strong> (2 à 3 niveaux de dommages en 2E).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Séraphim de Ruine, les Maîtres des Colonnes Renversées",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "terre",
+      "monde": "Aresh",
+      "sephirah": "Yesod",
+      "seuil": 50,
+      "contrat": 18,
+      "rupture": "Incompréhension",
+      "portee": "100 m",
+      "duree": "Jusqu'au prochain vendredi",
+      "autonomie": "limitée",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Abdita Divinae Cabalae Mysteria (parchemin de 3e de couverture)</p><p>Géants de pierre à pied-pilier qui provoquent en bondissant des secousses sismiques dans un rayon de <strong>50 m</strong> (jet d'Agilité chaque Passe pour ne pas chuter). À partir de trois Séraphim simultanés, ils fissurent sols et murs.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Adonaï, Grand Graal d'Émeraude (Maître de Malkut)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "terre",
+      "monde": "Tous",
+      "sephirah": "Malkut",
+      "seuil": 30,
+      "contrat": 70,
+      "rupture": "Dissolution des Ka-éléments ou pacte de servitude annuel",
+      "portee": "À discrétion",
+      "duree": "À discrétion",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entité majeure du Zohar (indestructible, réussir le Contrat signifie seulement qu'il daigne écouter).</p><p>Roi impulsif des éléments, capable de toute transmutation matérielle et de tout cataclysme naturel (séisme, ouragan, éruption, éclipse) en échange d'un sacrifice de Ka proportionnel (de 1 à 100 points de Ka).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Shaddaï, Empereur de Yesod",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "premier",
+      "element": "lune",
+      "monde": "Tous",
+      "sephirah": "Yesod",
+      "seuil": 60,
+      "contrat": 70,
+      "rupture": "Pacte de servitude, sacrifice de Ka ou forme spectrale",
+      "portee": "À discrétion",
+      "duree": "À discrétion",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entité majeure du Zohar.</p><p>Maître des illusions tangibles (palais, villes entières), des spectres, des Plans Subtils, de la résurrection et des pactes sacrés inviolables (ne demande jamais de Ka pour sceller une alliance devant lui).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Serviteurs du Palais des Délices",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "terre",
+      "monde": "Pachad",
+      "sephirah": "Netzah",
+      "seuil": 20,
+      "contrat": 24,
+      "rupture": "Incompréhension",
+      "portee": "Sur le pentacle",
+      "duree": "Jusqu'au prochain vendredi",
+      "autonomie": "partielle",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Vaca Rufa (passage sur les drogues hallucinogènes)</p><p>Humanoïdes à tête de dauphin capables de transformer tout ou partie du corps du kabbaliste en animal (ailes, griffes, bec, rat...) en conservant la même taille. Chaque jour passé transformé exige un nouveau Contrat ; en cas d'échec, la mutation reste bloquée jusqu'à la prochaine conjonction favorable.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Seigneurs des Tourments aux Casques de Diamants",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "feu",
+      "monde": "Meborack",
+      "sephirah": "Netzah",
+      "seuil": 10,
+      "contrat": 21,
+      "rupture": "Possession (le Nephilim subit les effets de la possession)",
+      "portee": "Illimitée",
+      "duree": "1 jour",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Sentiers d'Arcadie (gravure de Rennes-le-Château)</p><p>Guerriers en armure chauffée à blanc qui possèdent une cible à vue (résistance INT vs 21 ; Ka-Feu pour un Nephilim). Chaque jour, la victime perd définitivement <strong>1 point de CON</strong> et cumule <strong>-5 % à toutes ses compétences</strong> jusqu'à la mort (CON = 0). Les <em>Princes du Sel de Sagesse</em> peuvent les chasser.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Ministres de Paix Vêtus de Béryl",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "air",
+      "monde": "Zakaï",
+      "sephirah": "Netzah",
+      "seuil": 30,
+      "contrat": 23,
+      "rupture": "Capture (seul le kabbaliste subit l'effet)",
+      "portee": "100 m",
+      "duree": "Jusqu'à la fin du sermon",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> La Vitae Merlini (récit d'un voyage de Merlin dans l'Autre Monde)</p><p>Lancée en pleine bagarre ou fusillade, cette invocation fait surgir un homme majestueux qui chasse instantanément les créatures et sorts de discorde (ex. <em>Kerubim de l'Exaspération</em>) et plonge toute l'assistance dans une paix absolue : aucun geste agressif n'est possible pendant 15 minutes après son sermon.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Gardiens des Puits de Pharphar",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "eau",
+      "monde": "Sohar",
+      "sephirah": "Netzah",
+      "seuil": 30,
+      "contrat": 21,
+      "rupture": "Capture (le simulacre perd 20 % dans une compétence aléatoire)",
+      "portee": "10 km",
+      "duree": "Jusqu'au lever du soleil",
+      "autonomie": "limitée",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Private Diary of Doctor John Dee (avant-propos)</p><p>Triton bleuté aux orbites vides (vision-Ka uniquement). Dirigé vers une personne humaine endormie ou inconsciente (sans effet sur les Nephilim), il efface en une minute n'importe quel souvenir ou jusqu'à une année entière de sa mémoire.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Ailes de la Folie Couvertes de Givre, les Chasseurs Lunaires",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "lune",
+      "monde": "Aresh",
+      "sephirah": "Netzah",
+      "seuil": 20,
+      "contrat": 25,
+      "rupture": "Incompréhension",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain vendredi",
+      "autonomie": "partielle",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Vali Razia (récit d'une nuit de bataille contre les Suédois)</p><p>Créatures volantes glaciales qui traquent une victime (à partir d'un objet lui ayant appartenu), la capturent (<strong>Capturer 90 %</strong>, Esquive possible, 2 Passes FOR vs 25 pour se dégager), lui inoculent un narcotique hallucinogène catatonique (1d6 h + phobie durable) et la livrent au kabbaliste. <strong>Griffes : 40 %</strong>, <strong>1 niveau de dommage de base (POT = Contrat)</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Esprits aux Mille Bras de la Forêt des Ombres",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "terre",
+      "monde": "Zakaï",
+      "sephirah": "Tipheret",
+      "seuil": 60,
+      "contrat": 32,
+      "rupture": "Surgit sous les pieds du kabbaliste",
+      "portee": "Sur cible à vue",
+      "duree": "Le temps du bannissement",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> La Vitae Merlini (exposé sur la mythologie des forêts)</p><p>Un chêne de 7 m sur 2 m surgit sous la cible désignée (perce tout obstacle moins résistant que l'acier). La victime dispose d'une unique tentative (<strong>FOR vs 32</strong> sur Table Universelle) pour s'échapper, sinon elle est enfermée en animation suspendue dans le tronc jusqu'au bannissement.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Améthystes Revêtues de Flammes qui Arment le Nord",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "feu",
+      "monde": "Sohar",
+      "sephirah": "Tipheret",
+      "seuil": 50,
+      "contrat": 32,
+      "rupture": "Fuite",
+      "portee": "Sur le kabbaliste",
+      "duree": "Jusqu'à la fin du prochain combat",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Private Diary of Doctor John Dee (parallèles Arthur / Élisabeth)</p><p>Ombres du guerrier parfait qui possèdent le Nephilim pour son prochain combat (mêlée uniquement, interdit les projectiles). Ses compétences de combat sont <strong>doublées (max. 90 %)</strong>, il gagne <strong>2 points/niveaux d'armure</strong>, est <strong>invulnérable aux projectiles</strong> et sa vitesse augmente de <strong>+50 %</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Régisseurs de Fureur, les Princes de Rage Couronnés de Jaspe",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "feu",
+      "monde": "Aresh",
+      "sephirah": "Tipheret",
+      "seuil": 50,
+      "contrat": 35,
+      "rupture": "Possession",
+      "portee": "Sur le kabbaliste",
+      "duree": "Jusqu'à la fin du prochain combat",
+      "autonomie": "non applicable",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Vali Razia (discours sur la folie guerrière)</p><p><strong>Ka-élément :</strong> celui du kabbaliste.</p><p>Le Régisseur possède le Nephilim qui prend la forme complète de son métamorphe et devient berserk (armes blanches/naturelles uniquement) : niveaux de santé doublés, insensible à la douleur et aux éléments, <strong>compétences physiques/combat × 1,5</strong>, <strong>Parade et Esquive ÷ 2</strong>. Ne peut se désengager sans battre le Contrat (35). Sommeil profond ensuite.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Sphères du Désert des Horreurs",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "eau",
+      "monde": "Pachad",
+      "sephirah": "Tipheret",
+      "seuil": 50,
+      "contrat": 28,
+      "rupture": "Disparition",
+      "portee": "Sur le kabbaliste",
+      "duree": "1 heure",
+      "autonomie": "non applicable",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Vaca Rufa (extrait de liturgie pervertie)</p><p>Possèdent le Nephilim pendant une heure, lui permettant de se transformer en brouillard ou en liquide, ou de détacher et contrôler ses membres séparément. Au bout d'une heure, le corps redevient normal sans pouvoir y résister (dangereux si des membres sont dispersés ou dans un conduit étroit).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Princes du Labyrinthe Éclairé par une Torche",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "lune",
+      "monde": "Zakaï",
+      "sephirah": "Tipheret",
+      "seuil": 60,
+      "contrat": 35,
+      "rupture": "Disparition",
+      "portee": "50 m",
+      "duree": "Le temps du bannissement",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> La Vitae Merlini (entrelacs ouvrant le chapitre sur les mystères de Bretagne)</p><p>Créatures ailées argentées qui dissimulent par illusions et suggestions une zone allant jusqu'à <strong>50 m × 50 m</strong>. Seules les personnes connaissant la phrase-clé convenue avec les Princes peuvent trouver et pénétrer les lieux.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Ceux qui Chassent la Nuit",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "air",
+      "monde": "Sohar",
+      "sephirah": "Geburah",
+      "seuil": 90,
+      "contrat": 40,
+      "rupture": "Attaque le kabbaliste",
+      "portee": "10 km",
+      "duree": "Jusqu'au prochain jeudi",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Private Diary of Doctor John Dee (récit des voyages en Orient)</p><p>Cinq créatures volantes humanoïdes à visage démoniaque, très intelligentes, blessables uniquement par armes magiques ou lames enduites de sang. <strong>Cimeterre : 60 %</strong>, <strong>3 niveaux de dommages (POT 20)</strong> physiques et magiques ; <strong>3 niveaux de protection</strong> physique et magique ; <strong>Vigilance 80 %</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Michael, Prince de l'Entendement de Cristal (Pentarque de Tipheret)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "terre",
+      "monde": "Tous",
+      "sephirah": "Tipheret",
+      "seuil": 60,
+      "contrat": 35,
+      "rupture": "Capture (perte d'1 point de Ka)",
+      "portee": "Illimitée",
+      "duree": "Une tâche accomplie",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p>Pentarque du Zohar (1er pacte : 1 point de Ka). Déchiffre, traduit sans malus ou fait mémoriser définitivement une invocation de Terre (1 pt de Ka). Localise Nexus, Plexus et gisements, façonne la matière, guérit blessures et maladies, voire déclenche des séismes. Peut enseigner <em>Les Filles de Sainte-Fabeau</em> à un Faerim digne.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Elohim Gibor, la Fureur Incarnée (Tyran de Geburah)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "feu",
+      "monde": "Tous",
+      "sephirah": "Geburah",
+      "seuil": 90,
+      "contrat": 80,
+      "rupture": "Pacte de servitude, sacrifice de Ka, destruction ou duel",
+      "portee": "Illimitée",
+      "duree": "À discrétion",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entité majeure du Zohar (surnommée Pechad).</p><p>Puissance militaire et vengeresse accompagnée de légions de Séraphim. Déclenche guerres, fléaux modernes (pannes, catastrophes), bénit des champions et châtie impitoyablement tout Nephilim (notamment de La Justice) coupable d'abus.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Ministres de la Justice, Ceux qui Séparent la Vérité du Mensonge",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "feu",
+      "monde": "Aresh",
+      "sephirah": "Geburah",
+      "seuil": 70,
+      "contrat": 37,
+      "rupture": "Disparition",
+      "portee": "Illimitée",
+      "duree": "Le temps de l'exécution de la sentence",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Vali Razia (conceptions sur la justice militaire)</p><p>Réservée aux membres de l'<strong>Arcane VIII (La Justice)</strong> pour juger un meurtre. Bourreau cagoulé à épée à deux mains qui perçoit infailliblement la culpabilité et le mobile d'un Nephilim accusé : hors légitime défense ou circonstances atténuantes majeures, il l'exécute sur-le-champ.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Ceux qui Ferment la Marche des Esprits",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "eau",
+      "monde": "Pachad",
+      "sephirah": "Geburah",
+      "seuil": 80,
+      "contrat": 38,
+      "rupture": "Attaque le kabbaliste",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain mercredi",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Vaca Rufa (vision onirique de Pachad)</p><p>Ombres floues qui, si elles battent le Ka de la cible avec leur Contrat (38), la possèdent et la font <strong>vieillir de cent ans</strong> (apparence et condition physique). Le kabbaliste peut sacrifier 1 point de Ka pour rendre ce vieillissement irréversible.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Celui qui Luit dans les Ténèbres",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "feu",
+      "monde": "Pachad",
+      "sephirah": "Netzah",
+      "seuil": 20,
+      "contrat": 25,
+      "rupture": "Disparition",
+      "portee": "10 km",
+      "duree": "Jusqu'au coucher du soleil",
+      "autonomie": "partielle",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Vaca Rufa (carte des pérégrinations dessinant un serpent)</p><p>Long serpent de feu flottant qui assombrit la lumière sur 10 m. En écrivant son nom avec son corps, il dégage une lueur maléfique insoutenable : regarder dans sa direction ou s'approcher à moins d'1 m inflige une douleur intense (2d6 PdV en 1E, soit <strong>2 niveaux de dommages</strong> en 2E).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Celui qui se Nourrit des Rêves",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "lune",
+      "monde": "Pachad",
+      "sephirah": "Tipheret",
+      "seuil": 50,
+      "contrat": 32,
+      "rupture": "Fuite",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain mercredi",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Vaca Rufa (digression sur les tréfonds de l'âme humaine)</p><p>Humanoïde flasque à trompe (traque une cible via un objet touché et attend son sommeil). Extrait le pire cauchemar de la victime et l'attaque sous cette forme : <strong>70 %</strong> (2d6 en 1E / <strong>2 niveaux</strong> en 2E). Chaque Passe, la victime doit opposer son INT au Contrat (32) pour ne pas céder à la terreur.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Régents de Splendeurs Empalées, Gouverneurs du Temple Étincelant",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "terre",
+      "monde": "Sohar",
+      "sephirah": "Tipheret",
+      "seuil": 50,
+      "contrat": 35,
+      "rupture": "Capture (le kabbaliste subit leurs tourments en rêve dans Sohar)",
+      "portee": "10 km",
+      "duree": "Jusqu'au prochain vendredi",
+      "autonomie": "limitée",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Private Diary of Doctor John Dee (passage sur la rancœur de Dee)</p><p>Deux guerriers en armure baroque qui, s'ils battent le Ka de la victime (35), l'emportent dans leur palais jusqu'à la prochaine conjonction. Elle réapparaît nue dans un rayon de 10 km, frappée d'amnésie pendant une semaine.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Tarshishim Souriants, Sentinelles du Château d'Argent",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "terre",
+      "monde": "Sohar",
+      "sephirah": "Netzah",
+      "seuil": 30,
+      "contrat": 18,
+      "rupture": "Capture (ne peut plus cesser de jouer de la flûte)",
+      "portee": "100 m",
+      "duree": "Jusqu'au prochain vendredi",
+      "autonomie": "limitée",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Private Diary of Doctor John Dee (correspondances mythologiques)</p><p>Matérialise une flûte de Pan habitée par des ectoplasmes. Après 5 mn de musique, le kabbaliste peut libérer les Tarshishim sur les auditeurs (résistance <strong>INT vs 18</strong>, Ka-Terre pour les Nephilim) : les victimes entrent dans une danse extatique et suivent le joueur, tournant à l'orgie au bout de 10 mn jusqu'à épuisement.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Chevalier Vert, le Gardien du Lac de la Forêt des Ombres",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "eau",
+      "monde": "Zakaï",
+      "sephirah": "Netzah",
+      "seuil": 20,
+      "contrat": 25,
+      "rupture": "Duel obligatoire contre le Chevalier",
+      "portee": "Près du Nephilim",
+      "duree": "Jusqu'à la fin du duel",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> La Vitae Merlini (enluminure de la légende du Chevalier Vert)</p><p>Geôlier des Nephilim en Ombre, vêtu des <em>Écailles d'Argent</em> (3 niveaux de prot. en 2E / 8 pts en 1E). Le kabbaliste le défie en duel à l'épée (<strong>Épée 60 %</strong>, chaque coup fait perdre 1 point de Ka définitif) pour libérer un Nephilim en Ombre dont il connaît le nom. Tout tiers qui intervient tombe immédiatement en Ombre.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Seigneur des Courants Aériens",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "air",
+      "monde": "Zakaï",
+      "sephirah": "Netzah",
+      "seuil": 20,
+      "contrat": 21,
+      "rupture": "Dépose le Nephilim au point le plus élevé dans un rayon d'1 km",
+      "portee": "Sur le kabbaliste",
+      "duree": "Jusqu'au prochain jeudi",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> La Vitae Merlini (navigation de saint Brendan en gallois)</p><p>Aigle bleu translucide de 5 m d'envergure qui transporte le Nephilim dans les airs jusqu'à <strong>100 km/h</strong> en empathie (malus de -10 % aux actions des bras). L'aigle traverse les obstacles, mais pas le kabbaliste.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Filet de Cristal, Vaisseau du Fleuve Infini",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "air",
+      "monde": "Zakaï",
+      "sephirah": "Geburah",
+      "seuil": 90,
+      "contrat": 28,
+      "rupture": "Disparition",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain jeudi",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> La Vitae Merlini (moyens de rejoindre Avallon)</p><p>Vaisseau aérien bleu translucide à équipage fantôme. Une fois embarqués, vaisseau et passagers deviennent invisibles et suspendus dans le temps : ils peuvent voyager n'importe où sur Terre et arriver à l'instant exact de leur départ (malgré une durée de traversée subjective).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Puissantes Reines Pâles de Douleur, les Larmes de Flamme",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "lune",
+      "monde": "Meborack",
+      "sephirah": "Netzah",
+      "seuil": 10,
+      "contrat": 28,
+      "rupture": "Capture (le Nephilim subit l'attaque)",
+      "portee": "Illimitée",
+      "duree": "1 jour",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Sentiers d'Arcadie (tableau d'une vierge sanglante)</p><p>Femme en robe blanche pleurant du sang qui pose sa couronne d'épines sur une victime à vue (résistance <strong>INT vs 28</strong>, Ka-Lune pour un Nephilim). En cas d'échec, la victime sombre dans une folie hallucinatoire paralysante. Un Nephilim peut retirer la couronne en affrontant son Ka (28) avec son Ka-Lune (s'il échoue, il en hérite).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Daniel, le Signe de la Miséricorde, l'Ange des Confessions",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "air",
+      "monde": "Meborack",
+      "sephirah": "Tipheret",
+      "seuil": 50,
+      "contrat": 33,
+      "rupture": "Disparition (refuse d'aider le Nephilim pendant un an)",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain jeudi",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Sentiers d'Arcadie (rencontre du Vicomte avec un ange)</p><p>Ange protecteur tatoué de signes kabbalistiques capable de <strong>réparer les blessures d'orichalque</strong> sur les branches du pentacle d'un Nephilim : le pentacle est restauré selon la table officielle, au prix d'une réduction de <strong>-1 au Ka global</strong>.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Bête qui Habite au Fond du Labyrinthe, le Fils de Béhémoth",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "terre",
+      "monde": "Meborack",
+      "sephirah": "Tipheret",
+      "seuil": 50,
+      "contrat": 40,
+      "rupture": "Incompréhension",
+      "portee": "10 km",
+      "duree": "Jusqu'au prochain vendredi",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Les Sentiers d'Arcadie (plans de labyrinthes)</p><p>Minotaure de 3,40 m armé d'une énorme hache (vulnérable uniquement à la magie, caractéristiques = 40, <strong>Hache 90 %</strong>, armure 3 niveaux en 2E / 8 pts en 1E). Vaincue en combat singulier rituel (dirigé par un initié de Meborack), sa chair consommée en banquet octroie <strong>+1d6 points de Ka</strong> (max. 1 fois/an).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Sentinelles Voilées de la Chaussée d'Onyx",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "eau",
+      "monde": "Meborack",
+      "sephirah": "Geburah",
+      "seuil": 90,
+      "contrat": 40,
+      "rupture": "Capture (le Ka est perdu sans résurrection)",
+      "portee": "Sur le pentacle",
+      "duree": "Jusqu'à la fin du rituel",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Les Sentiers d'Arcadie (souvenir d'Égypte)</p><p>Ouvre une porte vers le Palais d'Onyx gardée par des sentinelles voilées de noir (celui qui les dévoile meurt sur le coup). Elles peuvent <strong>ressusciter un mort</strong> en échange d'un sacrifice de Ka égal à celui du défunt (Contrat tiré secrètement par le MJ).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Rôdeurs qui Suintent des Murs",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "terre",
+      "monde": "Aresh",
+      "sephirah": "Netzah",
+      "seuil": 10,
+      "contrat": 20,
+      "rupture": "Possession",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au prochain vendredi",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Vali Razia (description d'un bourg abandonné)</p><p><strong>Contrat variable</strong> selon l'ancienneté et la charge émotionnelle du bâtiment (10 récent, 15 appartement, 20 vieil immeuble, 30–50 séculaire, jusqu'à 100 pour un haut lieu). Révèle le Spectre du lieu : permet d'observer des scènes passées, d'être prévenu des intrusions, de déplacer des objets ou d'instiller une émotion violente.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Porteurs de Flamme de Vie",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "feu",
+      "monde": "Aresh",
+      "sephirah": "Tipheret",
+      "seuil": 50,
+      "contrat": 35,
+      "rupture": "Disparition",
+      "portee": "100 m",
+      "duree": "1 semaine et 1 jour",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Vali Razia (description de charniers)</p><p>Feux follets qui investissent un cadavre ou un squelette en bon état et le reconstituent intégralement en une semaine. Le corps animé possède tous les souvenirs et compétences du défunt et obéit au kabbaliste pendant une semaine avant de se décomposer en une journée.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Elohim Sabaoth, la Colonne Dextre (Archonte de Netzah)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "eau",
+      "monde": "Tous",
+      "sephirah": "Netzah",
+      "seuil": 30,
+      "contrat": 70,
+      "rupture": "Pacte de servitude, sacrifice de Ka ou métamorphose en animal",
+      "portee": "Illimitée",
+      "duree": "Illimitée",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entité majeure du Zohar.</p><p>Géant en blanc portant un rameau d'olivier qui instaure la paix dans tout conflit, connaît et peut modifier champs magiques, conjonctions, Plexus et Nexus, résoudre tout problème scientifique et gouverner les animaux.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Tetragrammaton Sabaoth, la Colonne Senestre (Imperator de Geburah)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "feu",
+      "monde": "Tous",
+      "sephirah": "Geburah",
+      "seuil": 90,
+      "contrat": 80,
+      "rupture": "Pacte de servitude, sacrifice de Ka ou transformation en végétal",
+      "portee": "Illimitée",
+      "duree": "Illimitée",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entité majeure du Zohar (Haniel).</p><p>Guerrier en armure d'or commandant les milices célestes invisibles, garant de la victoire des causes justes. Peut bénir une arme (contre un pacte d'idéal), rendre un jugement sans appel, manipuler les émotions et gouverner les végétaux.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Gabriel, Prince des Kerubim (Pentarque de Tipheret)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "lune",
+      "monde": "Tous",
+      "sephirah": "Tipheret",
+      "seuil": 60,
+      "contrat": 35,
+      "rupture": "Capture (perte d'1 point de Ka)",
+      "portee": "Illimitée",
+      "duree": "Une tâche accomplie",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p>Pentarque du Zohar (1er pacte : 1 pt de Ka). Déchiffre, traduit ou fait mémoriser définitivement une invocation de Lune (1 pt de Ka). Crée toute illusion matérielle ou transformation (1 pt de Ka/jour), guérit folies et malédictions lunaires. Peut enseigner <em>Les Filles de Pâline</em> à un Onirim digne.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Sandolphan, Princesse des Ashim (Pentarque de Tipheret)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "air",
+      "monde": "Tous",
+      "sephirah": "Tipheret",
+      "seuil": 60,
+      "contrat": 35,
+      "rupture": "Capture (perte d'1 point de Ka)",
+      "portee": "Illimitée",
+      "duree": "Une tâche accomplie",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p>Pentarque du Zohar (1er pacte : 1 pt de Ka). Déchiffre, traduit ou fait mémoriser définitivement une invocation d'Air (1 pt de Ka). Transporte dans les airs, localise toute stase, contrôle vents/orages, répond à toute question de savoir humain, lit les pensées. Peut enseigner <em>Les Filles de Lul de Faltenin</em> à un Eolim digne.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Raphaël, le Prince Crucifié sur l'Arbre de Vie (Pentarque de Tipheret)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "feu",
+      "monde": "Tous",
+      "sephirah": "Tipheret",
+      "seuil": 60,
+      "contrat": 35,
+      "rupture": "Capture (perte d'1 point de Ka)",
+      "portee": "Illimitée",
+      "duree": "Une tâche accomplie",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p>Pentarque du Zohar (1er pacte : 1 pt de Ka). Déchiffre, traduit ou fait mémoriser définitivement une invocation de Feu (1 pt de Ka). Contraint à la vérité, chauffe ou fond la matière, attise amour ou fanatisme, déclenche incendies ou éruptions. Peut enseigner <em>Les Filles de Noubosse</em> à un Pyrim digne.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Ariel, Prince Libéré de l'Île de l'Oubli (Pentarque de Tipheret)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "eau",
+      "monde": "Tous",
+      "sephirah": "Tipheret",
+      "seuil": 60,
+      "contrat": 35,
+      "rupture": "Capture (perte d'1 point de Ka)",
+      "portee": "Illimitée",
+      "duree": "Une tâche accomplie",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p>Pentarque du Zohar (1er pacte : 1 pt de Ka). Déchiffre, traduit ou fait mémoriser définitivement une invocation d'Eau (1 pt de Ka). Manipule la mémoire (oubli, rappel, faux souvenirs), déclenche raz-de-marée, liquéfie ou transmute les liquides. Peut enseigner <em>Le Reflet de Malourène</em> à un Hydrim digne.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Filles de Pâline",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "lune",
+      "monde": "Tous",
+      "sephirah": "Geburah",
+      "seuil": 70,
+      "contrat": 10,
+      "rupture": "Disparition",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au renvoi par le Nephilim",
+      "autonomie": "non applicable",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Enseignement secret de Gabriel (Zohar)</p><p>Épée argentée vivante et indestructible enseignée uniquement par <strong>Gabriel</strong>. Renseigne sur le Ka-Lune de l'adversaire et inflige des dommages physiques et magiques (2d10 en 1E, soit <strong>3 niveaux de base, POT = Ka-Lune</strong> en 2E). Au 3e cercle, peut recevoir des pouvoirs supplémentaires (1 pt de Ka chacun).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Filles de Lul de Faltenin",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "air",
+      "monde": "Tous",
+      "sephirah": "Geburah",
+      "seuil": 70,
+      "contrat": 10,
+      "rupture": "Disparition",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au renvoi par le Nephilim",
+      "autonomie": "non applicable",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Enseignement secret de Sandolphan (Zohar)</p><p>Épée bleu intense vivante et indestructible enseignée uniquement par <strong>Sandolphan</strong>. Renseigne sur le Ka-Air de l'adversaire et inflige des dommages physiques et magiques (2d10 en 1E, soit <strong>3 niveaux de base, POT = Ka-Air</strong> en 2E). Au 3e cercle, peut recevoir des pouvoirs supplémentaires (1 pt de Ka chacun).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Filles de Sainte-Fabeau",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "terre",
+      "monde": "Tous",
+      "sephirah": "Geburah",
+      "seuil": 70,
+      "contrat": 10,
+      "rupture": "Disparition",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au renvoi par le Nephilim",
+      "autonomie": "non applicable",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Enseignement secret de Michael (Zohar)</p><p>Épée vert lumineux vivante et indestructible enseignée uniquement par <strong>Michael</strong>. Renseigne sur le Ka-Terre de l'adversaire et inflige des dommages physiques et magiques (2d10 en 1E, soit <strong>3 niveaux de base, POT = Ka-Terre</strong> en 2E). Au 3e cercle, peut recevoir des pouvoirs supplémentaires (1 pt de Ka chacun).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Reflet de Malourène",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "eau",
+      "monde": "Tous",
+      "sephirah": "Geburah",
+      "seuil": 70,
+      "contrat": 10,
+      "rupture": "Disparition",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au renvoi par le Nephilim",
+      "autonomie": "non applicable",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Enseignement secret d'Ariel (Zohar)</p><p>Épée verte aux reflets dorés vivante et indestructible enseignée uniquement par <strong>Ariel</strong>. Renseigne sur le Ka-Eau de l'adversaire et inflige des dommages physiques et magiques (2d10 en 1E, soit <strong>3 niveaux de base, POT = Ka-Eau</strong> en 2E). Au 3e cercle, peut recevoir des pouvoirs supplémentaires (1 pt de Ka chacun).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Filles de Noubosse",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "deuxieme",
+      "element": "feu",
+      "monde": "Tous",
+      "sephirah": "Geburah",
+      "seuil": 70,
+      "contrat": 10,
+      "rupture": "Disparition",
+      "portee": "Illimitée",
+      "duree": "Jusqu'au renvoi par le Nephilim",
+      "autonomie": "non applicable",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Enseignement secret de Raphaël (Zohar)</p><p>Épée chatoyante vivante et indestructible enseignée uniquement par <strong>Raphaël</strong>. Renseigne sur le Ka-Feu de l'adversaire et inflige des dommages physiques et magiques (2d10 en 1E, soit <strong>3 niveaux de base, POT = Ka-Feu</strong> en 2E). Au 3e cercle, peut recevoir des pouvoirs supplémentaires (1 pt de Ka chacun).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "La Vierge qui Garde la Source de Vie",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "terre",
+      "monde": "Pachad",
+      "sephirah": "Chesed",
+      "seuil": 20,
+      "contrat": 80,
+      "rupture": "Disparition",
+      "portee": "Illimitée",
+      "duree": "Fin du rituel",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Ha-Bahir (reproduction d'une mosaïque religieuse)</p><p>Femme d'une beauté surnaturelle tenant une coupe. Celui qui y boit (désigné par le kabbaliste) voit disparaître toutes ses maladies, afflictions et blessures et <strong>rajeunit jusqu'à l'âge souhaité par le kabbaliste</strong>.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Infortunés de l'Hysope, de la Lune et de l'Absinthe",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "lune",
+      "monde": "Pachad",
+      "sephirah": "Chesed",
+      "seuil": 10,
+      "contrat": 40,
+      "rupture": "Fuite",
+      "portee": "Illimitée",
+      "duree": "Accomplissement du rituel / prochain lundi",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Ha-Bahir (réflexions sur la querelle des Iconoclastes)</p><p>Surface blanche fine comme une feuille de papier qui traque sa cible et, au toucher (lutte Ka/Ka), l'emprisonne à l'intérieur sous forme d'un tableau fidèle. Le kabbaliste choisit le format, le décor et le mot-clé de libération.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Voix Rauques, les Sœurs de Vengeance Vêtues d'Épines",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "feu",
+      "monde": "Zakaï",
+      "sephirah": "Chesed",
+      "seuil": 30,
+      "contrat": 39,
+      "rupture": "Le meurtrier bénéficie d'un sommeil réparateur (+1 niv. santé)",
+      "portee": "Illimitée",
+      "duree": "Jusqu'à ce que la vengeance soit assouvie",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Sepher Raziel (légende du Coup douloureux et des Terres Gastes)</p><p>Lancée lors de la mort violente d'un Nephilim proche non réintégré dans sa stase. Les Sœurs tourmentent nuit et jour le meurtrier où qu'il soit (le rendant fou et délabré dès le premier soir) jusqu'à ce que la victime rejoigne sa stase — ou à jamais si le Nephilim est détruit.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "L'Arbre de Cristal Vivant du Jardin des Glaces",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "eau",
+      "monde": "Aresh",
+      "sephirah": "Chesed",
+      "seuil": 20,
+      "contrat": 40,
+      "rupture": "Disparition",
+      "portee": "Cible",
+      "duree": "Déterminée par le kabbaliste",
+      "autonomie": "limitée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Yetsiah (texte sur les morts des guerres occultes)</p><p>Fait surgir un arbre de cristal translucide emprisonnant la personne qui y entre pour une durée choisie (potentiellement illimitée). La victime reste consciente, incapable de rejoindre sa stase ou de se libérer ; l'arbre disparaît ensuite à toute vue (même vision-Ka). Son reflet existe dans le Jardin des Glaces d'Aresh.</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Gardiens Vêtus d'Arc-en-Ciel, du Vaisseau à Distiller le Sang",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "air",
+      "monde": "Meborack",
+      "sephirah": "Chesed",
+      "seuil": 10,
+      "contrat": 45,
+      "rupture": "Destruction de l'objet",
+      "portee": "Pentacle",
+      "duree": "Accomplissement de la tâche",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Sepher Etzah (réflexion sur un morceau d'argile)</p><p>Créatures à têtes d'animaux qui éveillent un objet en y transférant des <strong>points de Ka sacrifiés</strong> par le kabbaliste (1 pt = réactions instinctives, 10 pts = intelligence humaine, 20 pts = suprêmement intelligent). L'objet parle énochéen, développe une personnalité et peut progresser par l'expérience (jet sous Ka × 3).</p><p><em>Source : Livre de base 2E</em></p>"
+    }
+  },
+  {
+    "name": "Les Ministres de Sathiel, Ceux qui Teintent le Ciel de Rouge",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "lune",
+      "monde": "Pachad",
+      "sephirah": "Binah",
+      "seuil": 50,
+      "contrat": 60,
+      "rupture": "Incompréhension",
+      "portee": "Illimitée",
+      "duree": "Prochain lever de soleil",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Sepher Ha-Bahir (chanson russe sur Baba Yaga)</p><p>Bouc humanoïde qui possède une maison ou un immeuble : le bâtiment se dresse sur des pattes de poulet, développe un visage grotesque et transforme son intérieur en chaos d'objets animés hostiles attaquant tout occupant (hors kabbaliste).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Tzeboath le Clairvoyant",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "terre",
+      "monde": "Zakaï",
+      "sephirah": "Binah",
+      "seuil": 60,
+      "contrat": 55,
+      "rupture": "Phobie du lieu (rayon 10 km) pendant un mois",
+      "portee": "Pentacle",
+      "duree": "1 heure",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Sepher Raziel (texte sur les lignes ley)</p><p>Géant de 5 m en bure portant bâton et cloche. Connaît tous les Plans Subtils, renseigne sur leur localisation et peut tracer un pentacle ouvrant directement une porte vers un Akasha lié à la région.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Dames qui Veillent sur le Lac",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "eau",
+      "monde": "Zakaï",
+      "sephirah": "Chokmah",
+      "seuil": 90,
+      "contrat": 60,
+      "rupture": "Le kabbaliste tombe en Ombre",
+      "portee": "Étendue d'eau",
+      "duree": "Selon la volonté de la Dame",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Sepher Raziel (sanctuaire d'Avallon)</p><p>Invoquées près d'une grande étendue d'eau. Si la cause est juste, elles peuvent guérir l'orichalque, restaurer un souvenir oublié, fournir jusqu'à 7 Chevaliers du Lac ou prêter l'<em>Épée de l'Âme</em> pour un combat (dommages magiques liés au Ka).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "L'Armée des Navires d'Ambre, les Lampes de Terreur",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "feu",
+      "monde": "Aresh",
+      "sephirah": "Binah",
+      "seuil": 50,
+      "contrat": 90,
+      "rupture": "Incompréhension (destructions et incendies systématiques)",
+      "portee": "Illimitée",
+      "duree": "1 pt de Ka définitif par heure",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Yetsiah (chant de guerre apocalyptique)</p><p>Lève <strong>1d20 vaisseaux aériens de feu</strong> ayant chacun un équipage de <strong>50 Ministres Implacables (Lampes Vivantes)</strong> aux ordres du kabbaliste. Coûte 1 point de Ka définitif par heure de présence.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Kamaël, le Démon des Destructions, Prince des Séraphim",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "air",
+      "monde": "Aresh",
+      "sephirah": "Chokmah",
+      "seuil": 90,
+      "contrat": 80,
+      "rupture": "Possession",
+      "portee": "Illimitée",
+      "duree": "Accomplissement de la tâche",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Yetsiah (discours sur l'éthique d'Aresh)</p><p>Colosse bleu de 10 m à serres (invisible en vol hors vision-Ka), escorté de légions ailées lançant la foudre. Déchaîne typhons, ouragans et destructions massives ; ne repart jamais sans avoir causé d'importants ravages.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Seigneurs de la Plaine de Chrysolite",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "eau",
+      "monde": "Meborack",
+      "sephirah": "Binah",
+      "seuil": 50,
+      "contrat": 50,
+      "rupture": "Vision totalement fausse mais crédible (jet secret)",
+      "portee": "Pentacle",
+      "duree": "Vision",
+      "autonomie": "guidée",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Etzah (réflexion sur l'avenir des civilisations)</p><p>Menhir de malachite poli qui révèle une image très probable d'un événement futur important concernant le kabbaliste ou répond à une question précise. Le Contrat est tiré en secret par le MJ.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Grands Architectes, les Constructeurs de Palais Sublimes",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "terre",
+      "monde": "Meborack",
+      "sephirah": "Chokmah",
+      "seuil": 80,
+      "contrat": 70,
+      "rupture": "Disparition",
+      "portee": "Pentacle",
+      "duree": "1 heure",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Sepher Etzah (article sur l'architecture antique)</p><p>Centaure doré qui bâtit en une heure un palais extradimensionnel meublé derrière l'ouverture d'un objet (placard, coffre, boîte) sur lequel le pentacle est tracé. Si l'objet contenant est détruit, les occupants et objets étrangers sont expulsés par un violent ouragan.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Fils Puissants, Moissonneurs des Dragons de Feu",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "lune",
+      "monde": "Sohar",
+      "sephirah": "Chesed",
+      "seuil": 10,
+      "contrat": 45,
+      "rupture": "Disparition",
+      "portee": "1 km",
+      "duree": "1 heure",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Sepher Gilbereth (l'Arbre d'Or en Brocéliande)</p><p>Géants noirs créant une éclipse solaire sur 1 km : tout Ka-Soleil est réduit de moitié, les conjonctions sont annulées, l'orichalque est neutralisé. 40 % de chances de perturber fortement Nexus, Plexus ou stases dans la zone.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Les Puissants Séraphim des Palais des Étoiles",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "air",
+      "monde": "Sohar",
+      "sephirah": "Binah",
+      "seuil": 50,
+      "contrat": 50,
+      "rupture": "Spécial : la stase du kabbaliste est vidée",
+      "portee": "Pentacle",
+      "duree": "Fin du rituel",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Sepher Gilbereth (Grand-Père Arbre, forêt de séquoias)</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments.</p><p>Cinq oiseaux aux couleurs des cinq éléments qui tissent en cinq heures un <strong>Nexus</strong> artificiel d'une durée de <strong>1d10 jours</strong>.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Tzebaoth Cœur Sacré, Arc et Flèche d'Or",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "feu",
+      "monde": "Sohar",
+      "sephirah": "Chokmah",
+      "seuil": 90,
+      "contrat": 70,
+      "rupture": "Détruit tout le pentacle du kabbaliste sauf le Ka-Feu",
+      "portee": "Illimitée",
+      "duree": "Selon son bon vouloir",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Gilbereth (un Faux-de-Verzy en Champagne)</p><p>Homme aux cheveux d'or sur un char de feu ailé. Peut réchauffer la terre jusqu'à 50 °C, déclencher de vastes incendies avec ses flèches ou produire un flash aveuglant sur 10 km. Exige un sacrifice de Ka fixé par le MJ.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "El, la Source du Savoir (Roi de Chokmah)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "terre",
+      "monde": "Tous",
+      "sephirah": "Chokmah",
+      "seuil": 80,
+      "contrat": 90,
+      "rupture": "Mutation, affliction ou renvoi en stase",
+      "portee": "Illimitée",
+      "duree": "À discrétion",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entité majeure du Zohar.</p><p>Métamorphe accompli portant un sceptre. Maître des corps (guérison d'épidémies, mutations, création de doubles, redistribution du pentacle et changement de métamorphe), inspirateur des arts et puits de sagesse sur le passé des Nephilim.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "IEVE, Metarex de Binah",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "lune",
+      "monde": "Tous",
+      "sephirah": "Binah",
+      "seuil": 60,
+      "contrat": 90,
+      "rupture": "Totalement imprévisible (voyage temporel, Khaïba ou illumination)",
+      "portee": "Illimitée",
+      "duree": "À discrétion",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entité majeure du Zohar.</p><p>Immense visage sombre aux traits indistincts qui régit le Tarot et les arcanes du temps. Connaît les secrets de l'Apocalypse et peut transporter des Nephilim dans le passé ou le futur.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Le Gardien du Sublime Jardin (Kether)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "air",
+      "monde": "Tous",
+      "sephirah": "Kether",
+      "seuil": 91,
+      "contrat": 80,
+      "rupture": "Le Serpent attaque le Nephilim (Morsure 90 %, 5d10)",
+      "portee": "Le pentacle",
+      "duree": "La durée du rituel",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Le Zohar</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Rituel du Zohar (1 heure par point de Ka en isolement total + jet Ka × 3).</p><p>Serpent-dragon de 5 m qui, une fois le Contrat remporté, fusionne avec le Nephilim et éveille l'un des <strong>5 sens primordiaux des Kaïm</strong> (associé à un aspect de Métamorphose porté à 20 : Vision-Ka permanente, Énochéen parlé, Énochéen écrit, Sens astrologique sur 7 jours ou Sens tellurique sur 10 km).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Sarn Helen, Celle qui Dévoile le Chemin Scintillant (Gardienne de Zakaï)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "air",
+      "monde": "Zakaï",
+      "sephirah": "Chesed",
+      "seuil": 10,
+      "contrat": 60,
+      "rupture": "Fuite",
+      "portee": "-",
+      "duree": "Le temps d'un entretien",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Clefs de Salomon</p><p><strong>Ka-élément :</strong> indifférent. Gardienne des Clefs de <strong>Zakaï</strong>.</p><p>Projette l'esprit du kabbaliste dans un cercle de mégalithes où Sarn Helen lui révèle les sentiers scintillants et la phrase rituelle ouvrant l'accès aux voyages dans Zakaï (pacte possible contre 1 point de Ka pour les Initiés de Zakaï).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Archimodion le Nain Contrefait (Gardien de Pachad)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "lune",
+      "monde": "Pachad",
+      "sephirah": "Chesed",
+      "seuil": 10,
+      "contrat": 60,
+      "rupture": "Fuite",
+      "portee": "-",
+      "duree": "Le temps d'un entretien",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Clefs de Salomon</p><p><strong>Ka-élément :</strong> indifférent. Gardien des Clefs de <strong>Pachad</strong>.</p><p>Projette le kabbaliste dans un palais décadent où il doit résister aux tentations orgiaques (Ka × 3) puis aux railleries d'Archimodion pour obtenir la phrase rituelle ouvrant l'accès à Pachad (pacte possible contre 1 pt de Ka).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Orthémios-Sabots d'Or (Gardien de Meborack)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "terre",
+      "monde": "Meborack",
+      "sephirah": "Chesed",
+      "seuil": 10,
+      "contrat": 60,
+      "rupture": "Fuite",
+      "portee": "-",
+      "duree": "Le temps d'un entretien",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Clefs de Salomon</p><p><strong>Ka-élément :</strong> indifférent. Gardien des Clefs de <strong>Meborack</strong>.</p><p>Projette le kabbaliste dans un jardin antique où le centaure Orthémios éprouve son dévouement à la voie de l'Équilibre avant de lui livrer la clé rituelle ouvrant les voyages en Meborack (pacte possible contre 1 pt de Ka).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Zeth Adraan aux Cent Yeux (Gardien d'Aresh)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "feu",
+      "monde": "Aresh",
+      "sephirah": "Chesed",
+      "seuil": 10,
+      "contrat": 60,
+      "rupture": "Fuite",
+      "portee": "-",
+      "duree": "Le temps d'un entretien",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Clefs de Salomon</p><p><strong>Ka-élément :</strong> indifférent. Gardien des Clefs d'<strong>Aresh</strong>.</p><p>Projette le kabbaliste sur un navire aérien survolant les champs de bataille d'Aresh, où Zeth Adraan lui enseigne les périls de ce monde et lui confie la phrase rituelle d'accès (pacte possible contre 1 pt de Ka).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Abnhazer l'Oracle Figé (Gardien de Sohar)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "eau",
+      "monde": "Sohar",
+      "sephirah": "Chesed",
+      "seuil": 10,
+      "contrat": 60,
+      "rupture": "Fuite",
+      "portee": "-",
+      "duree": "Le temps d'un entretien",
+      "autonomie": "totale",
+      "visible": false,
+      "description": "<p><strong>Focus :</strong> Les Clefs de Salomon</p><p><strong>Ka-élément :</strong> indifférent. Gardien des Clefs de <strong>Sohar</strong>.</p><p>Projette le kabbaliste dans une caverne de cristaux bleus où la créature minérale Abnhazer soumet le postulant à ses énigmes avant de lui livrer la clé rituelle ouvrant Sohar (pacte possible contre 1 pt de Ka).</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Harabel, le Roi Mendiant (Empereur de Pachad)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "lune",
+      "monde": "Pachad",
+      "sephirah": "Kether",
+      "seuil": 100,
+      "contrat": 100,
+      "rupture": "À la discrétion de l'Empereur",
+      "portee": "Illimitée",
+      "duree": "À la discrétion de l'Empereur",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Ha-Bahir (quête en Kether)</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entrée dans l'Agartha (Maîtrise).</p><p>Empereur de Pachad, souverain des cauchemars, des mutations et des visions de l'Apocalypse. Le kabbaliste doit parcourir Pachad et réussir sa quête initiatique pour être reconnu par Harabel.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Eloath Daath, le Roi Pêcheur (Empereur de Zakaï)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-water-blue.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "eau",
+      "monde": "Zakaï",
+      "sephirah": "Kether",
+      "seuil": 100,
+      "contrat": 100,
+      "rupture": "À la discrétion de l'Empereur",
+      "portee": "Illimitée",
+      "duree": "À la discrétion de l'Empereur",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Raziel (quête en Kether)</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entrée dans l'Agartha (Maîtrise).</p><p>Empereur blessé de Zakaï, Gardien du Mystère des Cinq Plaies, maître du temps et des Akasha. Réussir sa quête dans Zakaï fait du Nephilim un <em>Chevalier des Cinq Plaies</em>.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Tsadael, Emblème du Delta (Empereur d'Aresh)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-fire-orange.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "feu",
+      "monde": "Aresh",
+      "sephirah": "Kether",
+      "seuil": 100,
+      "contrat": 100,
+      "rupture": "À la discrétion de l'Empereur",
+      "portee": "Illimitée",
+      "duree": "À la discrétion de l'Empereur",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Yetsiah (quête en Kether)</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entrée dans l'Agartha (Maîtrise).</p><p>Empereur guerrier d'Aresh, maître des rêves profonds, de l'honneur martial et des batailles élémentaires. Réussir sa quête dans Aresh fait du Nephilim un <em>Couronné d'Airain</em>.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Nyamalat, Impératrice de Meborack",
+    "type": "invocation",
+    "img": "icons/creatures/magical/spirit-wind-blue.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "air",
+      "monde": "Meborack",
+      "sephirah": "Kether",
+      "seuil": 100,
+      "contrat": 100,
+      "rupture": "À la discrétion de l'Impératrice",
+      "portee": "Illimitée",
+      "duree": "À la discrétion de l'Impératrice",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Etzah (quête en Kether)</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entrée dans l'Agartha (Maîtrise).</p><p>Impératrice de Meborack, maîtresse de la Balance Cosmique, des passions, de la prescience et de la guérison suprême. Réussir sa quête fait du Nephilim un <em>Maître de l'Équilibre</em>.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  },
+  {
+    "name": "Hakamiah, Celui qui Érige l'Univers (Empereur de Sohar)",
+    "type": "invocation",
+    "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+    "system": {
+      "cercle": "troisieme",
+      "element": "terre",
+      "monde": "Sohar",
+      "sephirah": "Kether",
+      "seuil": 100,
+      "contrat": 100,
+      "rupture": "À la discrétion de l'Empereur",
+      "portee": "Illimitée",
+      "duree": "À la discrétion de l'Empereur",
+      "autonomie": "totale",
+      "visible": true,
+      "description": "<p><strong>Focus :</strong> Sepher Gilbereth (quête en Kether)</p><p><strong>Ka-élément :</strong> Tous les Ka-éléments. Entrée dans l'Agartha (Maîtrise).</p><p>Empereur lumineux de Sohar, omniscient sur le présent et gardien des lieux sacrés. Après avoir invoqué les créatures des neuf arbres du Sepher Gilbereth et réussi sa quête dans Sohar, le Nephilim devient un <em>Initié supérieur</em>.</p><p><em>Source : Les Sciences Occultes — La Kabbale (1E)</em></p>"
+    }
+  }
+]
