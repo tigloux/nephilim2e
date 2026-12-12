@@ -36,8 +36,9 @@
       <span class="badge-label">Ka</span>
       <input type="number" name="system.ka.valeur" value="{{system.ka.valeur}}" min="0" />
       <button type="button" class="mini-roll-btn" data-action="rollVisionKa" title="Lancer Vision-Ka (Ka × 3)">
-        <i class="fa-solid fa-eye"></i> {{system.ka.visionKa}}%
+        <i class="fa-solid fa-eye"></i> Vision-Ka %
       </button>
+      <p>{{system.ka.visionKa}}%</p>
     </div>
     <div class="badge-box khaiba-box">
       <button type="button" class="badge-roll-link" data-action="rollKhaiba" title="Tester le Khaïba (p. 299)">
@@ -45,8 +46,10 @@
       </button>
       <input type="number" name="system.ka.khaiba" value="{{system.ka.khaiba}}" min="0" max="100" />
       <span class="sub-stat">
-        <button type="button" class="badge-roll-link small" data-action="rollNarcose" title="Tester la Narcose (Éviter Ka×3 / Sortir 10% Ka)">Narcose</button>
-        : <input class="inline-num" type="number" name="system.ka.narcose" value="{{system.ka.narcose}}" min="0" max="100" />%
+        <button type="button" class="badge-roll-link" data-action="rollNarcose" title="Tester la Narcose (Éviter Ka×3 / Sortir 10% Ka)">
+          Narcose %
+        </button>
+        <input class="inline-num" type="number" name="system.ka.narcose" value="{{system.ka.narcose}}" min="0" max="100" />
       </span>
     </div>
   </div>

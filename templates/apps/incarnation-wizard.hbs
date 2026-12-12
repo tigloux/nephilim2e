@@ -222,6 +222,19 @@
                       </div>
                     {{/if}}
 
+                    {{#if dec.isSkillOuSkill}}
+                      <div class="wizard-choice-toggle">
+                        <button type="button" class="wizard-chip {{#if dec.pickedSkillA}}is-chosen{{/if}}"
+                                data-action="setLevelChoice" data-decision-key="{{dec.key}}" data-choice="skillA">
+                          {{dec.skillALabel}}
+                        </button>
+                        <button type="button" class="wizard-chip {{#if dec.pickedSkillB}}is-chosen{{/if}}"
+                                data-action="setLevelChoice" data-decision-key="{{dec.key}}" data-choice="skillB">
+                          {{dec.skillBLabel}}
+                        </button>
+                      </div>
+                    {{/if}}
+
                     {{#each dec.spellSelectors as |sel|}}
                       <div class="wizard-spell-picker">
                         <label>{{sel.label}} :</label>

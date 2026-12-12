@@ -1,5 +1,5 @@
 /**
- * Catalogue structuré des 21 Époques d'Incarnation (Nephilim 2E — Livre de base)
+ * Catalogue structuré des 21 Époques d'Incarnation (Nephilim 2E — Livre de base + Supplément Le Compagnon)
  * Utilisé par l'Assistant d'Incarnation (IncarnationWizardApp).
  */
 
@@ -493,13 +493,13 @@ export const INCARNATION_CATALOG = [
             "niveau": 2,
             "stase": "1–2",
             "staseMax": 2,
-            "effet": "Un sortilège"
+            "effet": "Selenim +5 % et un sortilège"
           },
           {
             "niveau": 3,
             "stase": "1–3",
             "staseMax": 3,
-            "effet": "Un sortilège"
+            "effet": "Magie +10 % et un sortilège"
           }
         ]
       },
@@ -602,6 +602,12 @@ export const INCARNATION_CATALOG = [
             "stase": "1–5",
             "staseMax": 5,
             "effet": "Magie +10 %"
+          },
+          {
+            "niveau": 6,
+            "stase": "1–6",
+            "staseMax": 6,
+            "effet": "+1 en Ka-élément dominant"
           }
         ]
       }
@@ -1126,33 +1132,77 @@ export const INCARNATION_CATALOG = [
         "id": "int_1_3",
         "nom": "Seconde bataille de Mag Tured",
         "cout": 2,
-        "note": "",
+        "note": "Niv. 3 : Noyau fragilisé (Ka-Soleil doublé contre Ombre / Exorcisme)",
         "niveaux": [
           {
             "niveau": 1,
             "stase": "1",
             "staseMax": 1,
-            "effet": "Mystères +20 %"
+            "effet": "Mystères +10 %"
           },
           {
             "niveau": 2,
-            "stase": "1–3",
-            "staseMax": 3,
-            "effet": "Magie +10 %"
+            "stase": "1–2",
+            "staseMax": 2,
+            "effet": "Mystères +10 % ou Selenim +10 %"
           },
           {
             "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Magie +10 % (Noyau fragilisé)"
+          },
+          {
+            "niveau": 4,
             "stase": "1–4",
             "staseMax": 4,
             "effet": "Magie +10 % et un sortilège offensif"
           },
           {
-            "niveau": 4,
+            "niveau": 5,
             "stase": "1–6",
             "staseMax": 6,
             "effet": "Ka +1"
           }
         ]
+      },
+      {
+        "id": "int_1_4",
+        "nom": "Le Royaume de Tir-Na-Nog'th* (Compagnon)",
+        "cout": 3,
+        "niveaux": [
+          {
+            "niveau": 1,
+            "stase": "1",
+            "staseMax": 1,
+            "effet": "Rituels +10 %"
+          },
+          {
+            "niveau": 2,
+            "stase": "1–2",
+            "staseMax": 2,
+            "effet": "Akasha +10 %"
+          },
+          {
+            "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Accès à Tir-Na-Nog'th (Akasha)"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Un sortilège ou Magie +10 %"
+          },
+          {
+            "niveau": 5,
+            "stase": "1–5",
+            "staseMax": 5,
+            "effet": "Un tatouage pentaclique (Marque de la Dame Blanche)"
+          }
+        ],
+        "note": "Prérequis : Quête des fils de Turenn"
       }
     ],
     "stases": [
@@ -1737,6 +1787,12 @@ export const INCARNATION_CATALOG = [
             "stase": "1–3",
             "staseMax": 3,
             "effet": "Un sortilège"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Magie +5 %"
           }
         ]
       },
@@ -2380,13 +2436,13 @@ export const INCARNATION_CATALOG = [
             "niveau": 2,
             "stase": "1–2",
             "staseMax": 2,
-            "effet": "Un sortilège"
+            "effet": "Magie +10 %"
           },
           {
             "niveau": 3,
             "stase": "1–3",
             "staseMax": 3,
-            "effet": "Magie +10 %"
+            "effet": "Un sortilège"
           },
           {
             "niveau": 4,
@@ -2459,6 +2515,38 @@ export const INCARNATION_CATALOG = [
             "effet": "Magie +10 % et un artefact"
           }
         ]
+      },
+      {
+        "id": "int_3_4",
+        "nom": "Les Héritiers d'E-Temen-An-Ki (Compagnon)",
+        "cout": 2,
+        "niveaux": [
+          {
+            "niveau": 1,
+            "stase": "1",
+            "staseMax": 1,
+            "effet": "Magie +10 %"
+          },
+          {
+            "niveau": 2,
+            "stase": "1–2",
+            "staseMax": 2,
+            "effet": "Deux sortilèges"
+          },
+          {
+            "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Un artefact et Adoption par l'Arcane II (La Papesse)"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Akasha +10 %"
+          }
+        ],
+        "note": "Remise en stase = contamination par les Attuku (+1d6 Khaïba)"
       }
     ],
     "stases": [
@@ -3024,23 +3112,29 @@ export const INCARNATION_CATALOG = [
       {
         "id": "int_4_1",
         "nom": "Les Armes d'Achille",
-        "cout": 3,
+        "cout": 4,
         "note": "",
         "niveaux": [
           {
             "niveau": 1,
             "stase": "1",
             "staseMax": 1,
-            "effet": "Adoption par l'Arcane XI (La Force)"
+            "effet": "Adoption par l'Arcane XI (La Force) et Arcanes Majeurs (XI) +20 %"
           },
           {
             "niveau": 2,
-            "stase": "1–3",
-            "staseMax": 3,
-            "effet": "Un artefact"
+            "stase": "1–2",
+            "staseMax": 2,
+            "effet": "Dracomachie +10 % et un sortilège"
           },
           {
             "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Une Arme-Dragon (artefact) et Dracomachie +10 %"
+          },
+          {
+            "niveau": 4,
             "stase": "1–4",
             "staseMax": 4,
             "effet": "Un sortilège"
@@ -3069,13 +3163,19 @@ export const INCARNATION_CATALOG = [
             "niveau": 3,
             "stase": "1–4",
             "staseMax": 4,
-            "effet": "Un sortilège et Mystères +10 %"
+            "effet": "Mystères +10 % et un sortilège"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–5",
+            "staseMax": 5,
+            "effet": "Dracomachie +5 %"
           }
         ]
       },
       {
         "id": "int_4_3",
-        "nom": "La Chute de Troie",
+        "nom": "La Chute de Troie — Partisan des Atrides",
         "cout": 3,
         "note": "",
         "niveaux": [
@@ -3104,6 +3204,75 @@ export const INCARNATION_CATALOG = [
             "effet": "Un artefact et un sortilège"
           }
         ]
+      },
+      {
+        "id": "int_4_4",
+        "nom": "La Chute de Troie — Partisan des Podarcides (Compagnon)",
+        "cout": 3,
+        "niveaux": [
+          {
+            "niveau": 1,
+            "stase": "1",
+            "staseMax": 1,
+            "effet": "Dracomachie +10 %"
+          },
+          {
+            "niveau": 2,
+            "stase": "1–2",
+            "staseMax": 2,
+            "effet": "Magie +10 % et Mystères +5 %"
+          },
+          {
+            "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Rituels +10 % et un sortilège"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Un tatouage magique (sort guerrier : Yeux de Braise / Torche de Chair / Manteau Élémentaire)"
+          }
+        ]
+      },
+      {
+        "id": "int_4_5",
+        "nom": "Enseignements de l'Olympe (Compagnon)",
+        "cout": 3,
+        "niveaux": [
+          {
+            "niveau": 1,
+            "stase": "1",
+            "staseMax": 1,
+            "effet": "Ésotérisme +10 %"
+          },
+          {
+            "niveau": 2,
+            "stase": "1–2",
+            "staseMax": 2,
+            "effet": "Magie +10 %"
+          },
+          {
+            "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Astrologie +10 %"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Un sortilège"
+          },
+          {
+            "niveau": 5,
+            "stase": "1–5",
+            "staseMax": 5,
+            "effet": "Une science occulte +10 %"
+          }
+        ],
+        "note": "Compagnie Hermétique d'Hermès Trismégiste"
       }
     ],
     "stases": [
@@ -3610,7 +3779,7 @@ export const INCARNATION_CATALOG = [
             "niveau": 1,
             "stase": "1",
             "staseMax": 1,
-            "effet": "Adoption par l'Arcane II (La Papesse)"
+            "effet": "Adoption par l'Arcane II (La Papesse) ou V (Le Pape) et Mystères +10 %"
           },
           {
             "niveau": 2,
@@ -3681,6 +3850,43 @@ export const INCARNATION_CATALOG = [
             "stase": "1–3",
             "staseMax": 3,
             "effet": "Un sortilège"
+          }
+        ]
+      },
+      {
+        "id": "int_5_4",
+        "nom": "La Recherche de la Toison d'Or (Compagnon)",
+        "cout": 5,
+        "niveaux": [
+          {
+            "niveau": 1,
+            "stase": "1",
+            "staseMax": 1,
+            "effet": "Mythes & Légendes +10 %"
+          },
+          {
+            "niveau": 2,
+            "stase": "1–2",
+            "staseMax": 2,
+            "effet": "Ésotérisme +10 %"
+          },
+          {
+            "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Magie +10 %"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Mystères +20 %"
+          },
+          {
+            "niveau": 5,
+            "stase": "1–5",
+            "staseMax": 5,
+            "effet": "+1 en Ka"
           }
         ]
       }
@@ -4243,7 +4449,7 @@ export const INCARNATION_CATALOG = [
             "niveau": 2,
             "stase": "1–2",
             "staseMax": 2,
-            "effet": "Magie +10 % et un sortilège"
+            "effet": "Magie +10 %"
           },
           {
             "niveau": 3,
@@ -4256,6 +4462,12 @@ export const INCARNATION_CATALOG = [
             "stase": "1–4",
             "staseMax": 4,
             "effet": "Magie +10 % et un sortilège"
+          },
+          {
+            "niveau": 5,
+            "stase": "1–5",
+            "staseMax": 5,
+            "effet": "Un sortilège"
           }
         ]
       },
@@ -4287,7 +4499,7 @@ export const INCARNATION_CATALOG = [
             "niveau": 4,
             "stase": "1–4",
             "staseMax": 4,
-            "effet": "Un sortilège"
+            "effet": "Histoire invisible +10 % et un sortilège"
           }
         ]
       },
@@ -4307,13 +4519,62 @@ export const INCARNATION_CATALOG = [
             "niveau": 2,
             "stase": "1–2",
             "staseMax": 2,
-            "effet": "Magie +10 %"
+            "effet": "Mystères +10 % et Magie +10 %"
           },
           {
             "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Un sortilège"
+          },
+          {
+            "niveau": 4,
             "stase": "1–4",
             "staseMax": 4,
             "effet": "Un sortilège"
+          }
+        ]
+      },
+      {
+        "id": "int_6_4",
+        "nom": "Le Phare Cosmique de Carthage (Compagnon)",
+        "cout": 4,
+        "niveaux": [
+          {
+            "niveau": 1,
+            "stase": "1",
+            "staseMax": 1,
+            "effet": "Arcanes Majeurs (XVII) +20 %"
+          },
+          {
+            "niveau": 2,
+            "stase": "1–2",
+            "staseMax": 2,
+            "effet": "Adoption par l'Arcane XVII (L'Étoile)"
+          },
+          {
+            "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Astrologie +10 % et un sortilège"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Un sort"
+          },
+          {
+            "niveau": 5,
+            "stase": "1–5",
+            "staseMax": 5,
+            "effet": "Magie +10 %"
+          },
+          {
+            "niveau": 6,
+            "stase": "1–6",
+            "staseMax": 6,
+            "effet": "+1 en Ka-élément dominant et 1d6 points de Khaïba"
           }
         ]
       }
@@ -4910,13 +5171,19 @@ export const INCARNATION_CATALOG = [
             "niveau": 2,
             "stase": "1–2",
             "staseMax": 2,
-            "effet": "Un sortilège"
+            "effet": "Histoire invisible +5 % et un sortilège"
           },
           {
             "niveau": 3,
             "stase": "1–3",
             "staseMax": 3,
-            "effet": "Akasha +10 %"
+            "effet": "Templiers +10 %"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Un sortilège"
           }
         ]
       },
@@ -4972,9 +5239,52 @@ export const INCARNATION_CATALOG = [
           },
           {
             "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Mystères +10 % et un sortilège"
+          },
+          {
+            "niveau": 4,
             "stase": "1–4",
             "staseMax": 4,
-            "effet": "Un sortilège et Mystères +10 %"
+            "effet": "Rituels +10 % et un sortilège"
+          }
+        ]
+      },
+      {
+        "id": "int_7_6",
+        "nom": "Auguste ou l'éclosion d'un Empire (Compagnon)",
+        "cout": 4,
+        "niveaux": [
+          {
+            "niveau": 1,
+            "stase": "1",
+            "staseMax": 1,
+            "effet": "Histoire invisible +10 % et Politique +20 %"
+          },
+          {
+            "niveau": 2,
+            "stase": "1–2",
+            "staseMax": 2,
+            "effet": "Templiers +10 % et un sortilège"
+          },
+          {
+            "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Magie +10 %"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Rituels +10 %"
+          },
+          {
+            "niveau": 5,
+            "stase": "1–5",
+            "staseMax": 5,
+            "effet": "Synarchie +5 %"
           }
         ]
       }
@@ -5575,7 +5885,7 @@ export const INCARNATION_CATALOG = [
             "niveau": 4,
             "stase": "1–4",
             "staseMax": 4,
-            "effet": "Focus (2 sorts de 1er cercle)"
+            "effet": "+1 en Ka"
           }
         ]
       },
@@ -5601,12 +5911,18 @@ export const INCARNATION_CATALOG = [
             "niveau": 3,
             "stase": "1–3",
             "staseMax": 3,
-            "effet": "Kabbale +10 %"
+            "effet": "Kabbale +10 % et Kabbale (Tradition) +20 %"
           },
           {
             "niveau": 4,
             "stase": "1–4",
             "staseMax": 4,
+            "effet": "Une invocation"
+          },
+          {
+            "niveau": 5,
+            "stase": "1–5",
+            "staseMax": 5,
             "effet": "Une invocation"
           }
         ]
@@ -5615,7 +5931,7 @@ export const INCARNATION_CATALOG = [
         "id": "int_8_4",
         "nom": "Participation au Plan Jésus",
         "cout": 4,
-        "note": "",
+        "note": "Remise en stase = remarqué par l'Arcane de la Justice",
         "niveaux": [
           {
             "niveau": 1,
@@ -5639,14 +5955,14 @@ export const INCARNATION_CATALOG = [
             "niveau": 4,
             "stase": "1–4",
             "staseMax": 4,
-            "effet": "+1 en Ka"
+            "effet": "Focus (2 sorts de 1er cercle)"
           }
         ]
       },
       {
         "id": "int_8_5",
         "nom": "Recherche de la Jérusalem Céleste",
-        "cout": 3,
+        "cout": 2,
         "note": "",
         "niveaux": [
           {
@@ -5666,6 +5982,37 @@ export const INCARNATION_CATALOG = [
             "stase": "1–3",
             "staseMax": 3,
             "effet": "Magie +10 %"
+          }
+        ]
+      },
+      {
+        "id": "int_8_6",
+        "nom": "Les Frères de la Rédemption (Compagnon)",
+        "cout": 3,
+        "niveaux": [
+          {
+            "niveau": 1,
+            "stase": "1",
+            "staseMax": 1,
+            "effet": "Religion (Christianisme primitif) +20 %"
+          },
+          {
+            "niveau": 2,
+            "stase": "1–2",
+            "staseMax": 2,
+            "effet": "Kabbale +10 %"
+          },
+          {
+            "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Selenim +10 %"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Kabbale +10 % et Kabbale (Tradition) +10 %"
           }
         ]
       }
@@ -10248,7 +10595,7 @@ export const INCARNATION_CATALOG = [
       },
       {
         "id": "int_15_1",
-        "nom": "Remous au sein de l'Arcane I",
+        "nom": "Remous au sein du Bateleur — Rigoriste (Compagnon)",
         "cout": 2,
         "note": "",
         "niveaux": [
@@ -10269,6 +10616,55 @@ export const INCARNATION_CATALOG = [
             "stase": "1–3",
             "staseMax": 3,
             "effet": "Magie +10 %"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Arcanes majeurs (VIII) +5 %"
+          },
+          {
+            "niveau": 5,
+            "stase": "1–5",
+            "staseMax": 5,
+            "effet": "Rose+Croix +5 %"
+          }
+        ]
+      },
+      {
+        "id": "int_15_5",
+        "nom": "Remous au sein du Bateleur — Arcadien (Compagnon)",
+        "cout": 2,
+        "niveaux": [
+          {
+            "niveau": 1,
+            "stase": "1",
+            "staseMax": 1,
+            "effet": "Arcanes majeurs (I) +20 %"
+          },
+          {
+            "niveau": 2,
+            "stase": "1–2",
+            "staseMax": 2,
+            "effet": "Adoption par l'Arcane I"
+          },
+          {
+            "niveau": 3,
+            "stase": "1–3",
+            "staseMax": 3,
+            "effet": "Rose+Croix +10 %"
+          },
+          {
+            "niveau": 4,
+            "stase": "1–4",
+            "staseMax": 4,
+            "effet": "Arcanes majeurs (XIX) +5 %"
+          },
+          {
+            "niveau": 5,
+            "stase": "1–5",
+            "staseMax": 5,
+            "effet": "Magie +5 %"
           }
         ]
       },
@@ -10314,7 +10710,7 @@ export const INCARNATION_CATALOG = [
             "niveau": 1,
             "stase": "1",
             "staseMax": 1,
-            "effet": "Ésotérisme +10 %"
+            "effet": "Ésotérisme +10 % ou Akasha +10 %"
           },
           {
             "niveau": 2,
@@ -10332,7 +10728,7 @@ export const INCARNATION_CATALOG = [
             "niveau": 4,
             "stase": "1–4",
             "staseMax": 4,
-            "effet": "Accès à un Akasha"
+            "effet": "Kabbale +10 % et Accès à un Akasha"
           }
         ]
       },
@@ -10350,14 +10746,14 @@ export const INCARNATION_CATALOG = [
           },
           {
             "niveau": 2,
-            "stase": "1–2",
-            "staseMax": 2,
+            "stase": "1–3",
+            "staseMax": 3,
             "effet": "Templiers +10 % et un sortilège"
           },
           {
             "niveau": 3,
-            "stase": "1–3",
-            "staseMax": 3,
+            "stase": "1–5",
+            "staseMax": 5,
             "effet": "Un artefact"
           }
         ]
@@ -13442,16 +13838,16 @@ export const INCARNATION_CATALOG = [
 ];
 
 /**
- * Trouve l'époque correspondante dans le catalogue à partir du nom ou de l'époque d'un item.
- * @param {string} name
- * @param {string} [epoque=""]
- * @returns {object|null}
+ * Retrouve une époque du catalogue à partir du nom ou de l'époque d'un Item incarnation.
  */
 export function findCatalogEra(name = "", epoque = "") {
-  const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+  const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const nName = norm(name);
   const nEp = norm(epoque);
-  return INCARNATION_CATALOG.find((e) => norm(e.name) === nName || (nEp && norm(e.epoque) === nEp))
-    ?? INCARNATION_CATALOG.find((e) => nName && (norm(e.name).includes(nName) || nName.includes(norm(e.name))))
-    ?? null;
+  return INCARNATION_CATALOG.find((e) => {
+    const en = norm(e.name);
+    const ee = norm(e.epoque);
+    return (nName && (en === nName || en.includes(nName) || nName.includes(en.split("(")[0].trim())))
+      || (nEp && (ee === nEp || ee.includes(nEp) || nEp.includes(ee)));
+  }) ?? null;
 }

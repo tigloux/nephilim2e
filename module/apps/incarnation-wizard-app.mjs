@@ -72,6 +72,14 @@ function _analyzeLevelChoices(intId, niveau, effectText) {
     result.choiceMagieVal = Number(mMagOuKab[1]) || 10;
   }
 
+  // 2b. Cas "Mystères +10 % ou Selenim +10 %" / "Ésotérisme +10 % ou Akasha +10 %"
+  const mSkillOuSkill = text.match(/(Myst[èe]res|[ÉE]sot[ée]risme)\s*\+\s*(\d+)\s*%\s+ou\s+(Selenim|Akasha)\s*\+\s*(\d+)\s*%/i);
+  if (mSkillOuSkill) {
+    result.choiceKind = "skill_ou_skill";
+    result.skillA = { label: mSkillOuSkill[1], val: Number(mSkillOuSkill[2]) || 10 };
+    result.skillB = { label: mSkillOuSkill[3], val: Number(mSkillOuSkill[4]) || 10 };
+  }
+
   // 3. Emplacements de sorts / Focus
   const addSlots = (count, types, labelPrefix, firstCircleOnly = false) => {
     for (let i = 0; i < count; i++) {
@@ -101,6 +109,8 @@ function _analyzeLevelChoices(intId, niveau, effectText) {
     addSlots(2, ["sortilege", "invocation", "formule"], "Focus — Sort");
   } else if (/sortil[èe]ge\s+ou\s+invocation/i.test(text)) {
     addSlots(1, ["sortilege", "invocation"], "Sortilège ou Invocation");
+  } else if (/\bDeux\s+sortil[èe]ges\b/i.test(text)) {
+    addSlots(2, ["sortilege"], "Sortilège");
   } else if (/\bDeux\s+sorts\b/i.test(text)) {
     addSlots(2, ["sortilege", "invocation", "formule"], "Sort au choix");
   } else {
@@ -162,6 +172,16 @@ function _parseIntrigueRewards(effectText, choiceMeta = null, userChoice = null)
     textForOccult = textForOccult.replace(/Magie\s+ou\s+Kabbale\s*\+\s*\d+\s*%/gi, "");
   }
 
+  let textForSkills = text;
+  if (choiceMeta?.choiceKind === "skill_ou_skill") {
+    const picked = userChoice || "skillA";
+    const chosen = picked === "skillB" ? choiceMeta.skillB : choiceMeta.skillA;
+    textForSkills = textForSkills.replace(
+      /(Myst[èe]res|[ÉE]sot[ée]risme)\s*\+\s*\d+\s*%\s+ou\s+(Selenim|Akasha)\s*\+\s*\d+\s*%/gi,
+      `${chosen.label} +${chosen.val} %`
+    );
+  }
+
   // Sciences occultes : Magie +10 %, Kabbale +10 %, Alchimie +10 %, (Une) science occulte +10 %
   const occPatterns = [
     { re: /Magie\s*\+\s*(\d+)\s*%(?!\s*\(Tradition\))/gi, science: "magie" },
@@ -199,13 +219,23 @@ function _parseIntrigueRewards(effectText, choiceMeta = null, userChoice = null)
     { re: /Analogie\s*\+\s*(\d+)\s*%/gi, group: "tradition", skill: "analogie", label: "Analogie" },
     { re: /Akasha\s*\+\s*(\d+)\s*%/gi, group: "tradition", skill: "akasha", label: "Akasha" },
     { re: /Th[ée]ologie\s*\+\s*(\d+)\s*%/gi, group: "tradition", skill: "theologie", label: "Théologie" },
-    { re: /Magie\s*\(Tradition\)\s*\+\s*(\d+)\s*%?/gi, group: "tradition", skill: "magie", label: "Magie (Tradition)" }
+    { re: /Magie\s*\(Tradition\)\s*\+\s*(\d+)\s*%?/gi, group: "tradition", skill: "magie", label: "Magie (Tradition)" },
+    { re: /Kabbale\s*\(Tradition\)\s*\+\s*(\d+)\s*%?/gi, group: "tradition", skill: "kabbale", label: "Kabbale (Tradition)" },
+    { re: /Mythes\s*&\s*L[ée]gendes\s*\+\s*(\d+)\s*%/gi, group: "savoir", skill: "mythesLegendes", label: "Mythes & Légendes" },
+    { re: /Politique\s*\+\s*(\d+)\s*%/gi, group: "societe", skill: "politique", label: "Politique" }
   ];
   for (const t of tradMap) {
     let m;
-    while ((m = t.re.exec(text)) !== null) {
+    while ((m = t.re.exec(textForSkills)) !== null) {
       rewards.skills.push({ group: t.group, skill: t.skill, label: t.label, val: Number(m[1]) });
     }
+  }
+
+  // Spécialité Dracomachie (Compagnon — Tradition)
+  let mDraco;
+  const dracoRe = /Dracomachie\s*\+\s*(\d+)\s*%/gi;
+  while ((mDraco = dracoRe.exec(textForSkills)) !== null) {
+    rewards.skills.push({ group: "tradition", spec: true, label: "Dracomachie", val: Number(mDraco[1]) });
   }
 
   // Spécialités Religion(...) et Arcanes majeurs(...)
@@ -527,7 +557,8 @@ export class IncarnationWizardApp extends HandlebarsApplicationMixin(Application
         for (let i = 0; i < Math.min(sel.niveau, intr.niveaux.length); i++) {
           const lvl = intr.niveaux[i];
           const choiceMeta = _analyzeLevelChoices(intId, lvl.niveau, lvl.effet);
-          const userChoice = this.wizardState.levelChoices.get(choiceMeta.key) || (choiceMeta.choiceKind ? "magie" : null);
+          const defaultChoice = choiceMeta.choiceKind === "skill_ou_skill" ? "skillA" : (choiceMeta.choiceKind ? "magie" : null);
+          const userChoice = this.wizardState.levelChoices.get(choiceMeta.key) || defaultChoice;
 
           if (choiceMeta.choiceKind === "sort_ou_magie" && userChoice === "sort") {
             activeSlotKeys.add(`${choiceMeta.key}:choiceSpell`);
@@ -639,7 +670,7 @@ export class IncarnationWizardApp extends HandlebarsApplicationMixin(Application
           const meta = _analyzeLevelChoices(intr.id, lvl.niveau, lvl.effet);
           if (!meta.choiceKind && meta.fixedSlots.length === 0) continue;
 
-          const currentChoice = this.wizardState.levelChoices.get(meta.key) || "magie";
+          const currentChoice = this.wizardState.levelChoices.get(meta.key) || (meta.choiceKind === "skill_ou_skill" ? "skillA" : "magie");
           const spellSelectors = [];
 
           if (meta.choiceKind === "sort_ou_magie" && currentChoice === "sort") {
@@ -670,10 +701,15 @@ export class IncarnationWizardApp extends HandlebarsApplicationMixin(Application
             niveau: lvl.niveau,
             isSortOuMagie: meta.choiceKind === "sort_ou_magie",
             isMagieOuKabbale: meta.choiceKind === "magie_ou_kabbale",
+            isSkillOuSkill: meta.choiceKind === "skill_ou_skill",
             choiceMagieVal: meta.choiceMagieVal,
+            skillALabel: meta.skillA ? `${meta.skillA.label} +${meta.skillA.val}%` : "",
+            skillBLabel: meta.skillB ? `${meta.skillB.label} +${meta.skillB.val}%` : "",
             pickedMagie: currentChoice === "magie",
             pickedSort: currentChoice === "sort",
             pickedKabbale: currentChoice === "kabbale",
+            pickedSkillA: currentChoice === "skillA",
+            pickedSkillB: currentChoice === "skillB",
             sortBtnLabel: meta.choiceSpellTypes.length === 1 ? "Choisir un sortilège" : "Choisir un sort",
             spellSelectors
           });
