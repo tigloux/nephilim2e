@@ -43,7 +43,7 @@ import {
 import { registerImagePopoutZoom } from "./module/helpers/image-zoom.mjs";
 
 /* -------------------------------------------- */
-/* Initialisation du système (Foundry V14)      */
+/*  Initialisation du système (Foundry V14)     */
 /* -------------------------------------------- */
 
 Hooks.once("init", () => {
@@ -134,35 +134,45 @@ Hooks.once("init", () => {
 });
 
 /* -------------------------------------------- */
-/* Boutons MJ dans SceneControls V14            */
+/*  Onglet dédié "Nephilim" dans SceneControls  */
 /* -------------------------------------------- */
 
 Hooks.on("getSceneControlButtons", (controls) => {
-  if (!game.user.isGM) return;
-  if (controls.tokens?.tools) {
-    controls.tokens.tools.ephemerides = {
+  controls.nephilim ??= {
+    name: "nephilim",
+    title: "Nephilim 2E & Modules",
+    icon: "fa-solid fa-sun",
+    order: 20,
+    visible: true,
+    onChange: () => {},
+    onToolChange: () => {},
+    tools: {}
+  };
+
+  if (game.user.isGM) {
+    controls.nephilim.tools.ephemerides = {
       name: "ephemerides",
       title: "Éphémérides & Conjonctions (MJ)",
       icon: "fa-solid fa-moon",
-      order: 99,
+      order: 1,
       button: true,
-      visible: game.user.isGM,
+      visible: true,
       onChange: () => EphemeridesApp.getInstance().render({ force: true })
     };
-    controls.tokens.tools.compendiums = {
+    controls.nephilim.tools.compendiums = {
       name: "compendiums",
       title: "Importer les Compendiums Nephilim 2E (MJ)",
       icon: "fa-solid fa-book-atlas",
-      order: 100,
+      order: 2,
       button: true,
-      visible: game.user.isGM,
+      visible: true,
       onChange: () => ouvrirImportateurCompendiums()
     };
   }
 });
 
 /* -------------------------------------------- */
-/* Actions interactives dans le Chat (V14)      */
+/*  Actions interactives dans le Chat (V14)     */
 /* -------------------------------------------- */
 
 function _bindChatButton(html, action, handler) {
@@ -373,7 +383,7 @@ Hooks.on("renderChatMessageHTML", (message, html) => {
 });
 
 /* -------------------------------------------- */
-/* Paramètres du monde                          */
+/*  Paramètres du monde                         */
 /* -------------------------------------------- */
 
 function _registerSystemSettings() {

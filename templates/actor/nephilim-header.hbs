@@ -31,10 +31,13 @@
         </label>
       </div>
       <div class="grimoire-id-line">
-        <label class="inline-meta-edit wide">
+        <span class="inline-meta-edit" title="Modifiable dans l'onglet Simulacre">
           <span>Simulacre actuel :</span>
-          <input type="text" name="system.simulacre.nom" value="{{system.simulacre.nom}}" placeholder="Identité humaine, profession, âge..." />
-        </label>
+          <strong class="id-kaim">
+            {{#if system.simulacre.nom}}{{system.simulacre.nom}}{{else}}<em>Non défini (onglet Simulacre)</em>{{/if}}
+          </strong>
+          {{#if system.simulacre.profession}}<span>({{system.simulacre.profession}}{{#if system.simulacre.age}}, {{system.simulacre.age}} ans{{/if}})</span>{{/if}}
+        </span>
         <span class="id-sep">|</span>
         <label class="inline-meta-edit">
           <span>Époque :</span>

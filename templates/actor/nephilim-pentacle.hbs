@@ -139,18 +139,17 @@
         </div>
       {{/if}}
 
-      <!-- Méta-caractéristiques -->
+      <!-- Méta-caractéristiques (synthèse cliquable — édition dans l'onglet Simulacre) -->
       <div class="grimoire-section-title"><span>MÉTA-CARACTÉRISTIQUES</span></div>
       <div class="grimoire-carac-row">
         {{#each caracteristiques as |c|}}
-          <div class="grimoire-carac-card">
+          <div class="grimoire-carac-card" title="Base {{c.base}} + Bonus Ka {{c.bonusKa}} (modifiable dans l'onglet Simulacre)">
             <button type="button" class="carac-card-top" data-action="rollCaracteristique" data-carac="{{c.key}}"
                     title="Jet de {{c.jetNom}} ({{c.label}} — d100 × multiplicateur)">
               <span class="carac-abbr">{{c.abbr}} :</span>
               <strong class="carac-val">{{c.total}}</strong>
             </button>
             <div class="carac-card-bottom">
-              <input type="number" class="carac-base-input" name="system.simulacre.caracteristiques.{{c.key}}.base" value="{{c.base}}" min="0" title="Base Simulacre" />
               <span class="carac-bonus" title="Bonus Méta-caractéristique (+Ka)">(+{{c.bonusKa}})</span>
               <button type="button" class="carac-d20-btn" data-action="rollSauvegarde" data-carac="{{c.key}}"
                       title="Sauvegarde Cthulhu Hack (1d20 ≤ {{c.total}})">
@@ -161,27 +160,23 @@
         {{/each}}
       </div>
 
-      <!-- Attributs dérivés du Simulacre -->
+      <!-- Attributs dérivés du Simulacre (synthèse cliquable — édition dans l'onglet Simulacre) -->
       <div class="grimoire-substats-bar">
-        <div class="substat-chip">
-          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="kaSoleil" data-label="Ka-Soleil">Ka-Soleil :</button>
-          <input type="number" name="system.simulacre.kaSoleil" value="{{system.simulacre.kaSoleil}}" min="0" />
-        </div>
+        <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="kaSoleil" data-label="Ka-Soleil" title="Jet de Potentiel Ka-Soleil (× 3)">
+          Ka-Soleil : <strong>{{system.simulacre.kaSoleil}}</strong>
+        </button>
         <span class="substat-sep">|</span>
-        <div class="substat-chip">
-          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="niveauSocial" data-label="Niveau Social">Niv. Social :</button>
-          <input type="number" name="system.simulacre.niveauSocial" value="{{system.simulacre.niveauSocial}}" min="0" />
-        </div>
+        <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="niveauSocial" data-label="Niveau Social" title="Jet d'Opportunité ({{system.simulacre.opportunite}}%)">
+          Niv. Social : <strong>{{system.simulacre.niveauSocial}}</strong>
+        </button>
         <span class="substat-sep">|</span>
-        <div class="substat-chip">
-          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="education" data-label="Éducation">Éducation :</button>
-          <input type="number" name="system.simulacre.education" value="{{system.simulacre.education}}" min="0" />
-        </div>
+        <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="education" data-label="Éducation" title="Jet de Culture Moderne ({{system.simulacre.cultureModerne}}%)">
+          Éducation : <strong>{{system.simulacre.education}}</strong>
+        </button>
         <span class="substat-sep">|</span>
-        <div class="substat-chip">
-          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="proches" data-label="Proches">Proches :</button>
-          <input type="number" name="system.simulacre.proches" value="{{system.simulacre.proches}}" min="0" />
-        </div>
+        <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="proches" data-label="Proches" title="Jet de Potentiel Proches (× 3)">
+          Proches : <strong>{{system.simulacre.proches}}</strong>
+        </button>
       </div>
 
       <!-- Dés de Ressources (Cthulhu Hack) -->
