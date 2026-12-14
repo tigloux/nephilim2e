@@ -1,0 +1,25 @@
+<footer class="neph-grimoire-footer">
+  <div class="footer-item">
+    <i class="fa-solid fa-moon"></i>
+    <span>Éphémérides : <strong>{{ephemeridesFooter}}</strong></span>
+  </div>
+  <span class="footer-dot">•</span>
+  <div class="footer-item">
+    <span>{{#if combatActive}}Passe d'armes active{{else}}Hors combat{{/if}}</span>
+  </div>
+  <span class="footer-dot">•</span>
+  <button type="button" class="footer-action-btn" data-action="openTableUniverselle" title="Ouvrir la Table de Résolution Universelle">
+    <i class="fa-solid fa-scale-balanced"></i> Table de Résolution Universelle
+  </button>
+  <span class="footer-dot">•</span>
+  <button type="button" class="footer-action-btn" data-action="openJetPotentiel" title="Effectuer un jet de Potentiel (POT × 3)">
+    <i class="fa-solid fa-bolt"></i> Potentiel
+  </button>
+  <span class="footer-dot">•</span>
+  <div class="footer-mod-wrap">
+    <span>Mod. global :</span>
+    <button type="button" class="footer-mod-btn" data-action="adjustGlobalMod" data-delta="-5" title="-5%">−</button>
+    <button type="button" class="footer-mod-val" data-action="adjustGlobalMod" data-delta="reset" title="Cliquer pour remettre à 0%">{{globalModText}}</button>
+    <button type="button" class="footer-mod-btn" data-action="adjustGlobalMod" data-delta="5" title="+5%">+</button>
+  </div>
+</footer>

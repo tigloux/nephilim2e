@@ -25,38 +25,60 @@ const { ActorSheetV2 } = foundry.applications.sheets;
 
 const CYCLE_MARQUES_XP = ["", "coche", "cercle", "croixNep", "croixSim"];
 
+const KAIM_META = {
+  feu: { kaim: "Pyrim", icon: "fa-solid fa-fire", ringPos: "top" },
+  air: { kaim: "Eolim", icon: "fa-solid fa-wind", ringPos: "top-right" },
+  eau: { kaim: "Hydrim", icon: "fa-solid fa-droplet", ringPos: "bottom-right" },
+  lune: { kaim: "Onirim", icon: "fa-solid fa-moon", ringPos: "bottom-left" },
+  terre: { kaim: "Faerim", icon: "fa-solid fa-leaf", ringPos: "top-left" }
+};
+
+const SANTE_PILLS_META = {
+  0: { shortLabel: "Indemne", malusHint: "+0", severity: "healthy" },
+  1: { shortLabel: "Choqué", malusHint: "-0", severity: "mild" },
+  2: { shortLabel: "Lég. Blessé", malusHint: "-10%", severity: "warn" },
+  3: { shortLabel: "Blessé", malusHint: "-20%", severity: "injured" },
+  4: { shortLabel: "Gravement", malusHint: "-40%", severity: "severe" },
+  5: { shortLabel: "Incapacité", malusHint: "-60%", severity: "critical" },
+  6: { shortLabel: "Mortel", malusHint: "HS", severity: "critical" }
+};
+
 const CERCLES_MAGIE_ORDER = [
-  { key: "basse", label: "1er Cercle — Basse Magie" },
-  { key: "haute", label: "2e Cercle — Haute Magie" },
-  { key: "grandSecret", label: "3e Cercle — Grand Secret" }
+  { key: "basse", label: "1er Cercle — Basse Magie", shortLabel: "Basse Magie" },
+  { key: "haute", label: "2e Cercle — Haute Magie", shortLabel: "Haute Magie" },
+  { key: "grandSecret", label: "3e Cercle — Grand Secret", shortLabel: "Grand Secret" }
 ];
 
 const CERCLES_KABBALE_ORDER = [
-  { key: "premier", label: "1er Cercle — Sceaux" },
-  { key: "deuxieme", label: "2e Cercle — Pentacles" },
-  { key: "troisieme", label: "3e Cercle — Clés" }
+  { key: "premier", label: "1er Cercle — Sceaux", shortLabel: "Sceaux" },
+  { key: "deuxieme", label: "2e Cercle — Pentacles", shortLabel: "Pentacles" },
+  { key: "troisieme", label: "3e Cercle — Clés", shortLabel: "Clés" }
 ];
 
 const CERCLES_ALCHIMIE_ORDER = [
-  { key: "oeuvreNoir", label: "1er Cercle — Œuvre au Noir" },
-  { key: "oeuvreBlanc", label: "2e Cercle — Œuvre au Blanc" },
-  { key: "oeuvreRouge", label: "3e Cercle — Grand Œuvre (Œuvre au Rouge)" }
+  { key: "oeuvreNoir", label: "1er Cercle — Œuvre au Noir", shortLabel: "Œuvre au Noir" },
+  { key: "oeuvreBlanc", label: "2e Cercle — Œuvre au Blanc", shortLabel: "Œuvre au Blanc" },
+  { key: "oeuvreRouge", label: "3e Cercle — Grand Œuvre (Œuvre au Rouge)", shortLabel: "Grand Œuvre" }
 ];
 
 /**
  * Fiche de personnage Nephilim 2E basée sur ApplicationV2 (Foundry V14).
+ * Esthétique Grimoire Sombre & Or avec onglet principal Synthèse.
  */
 export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   #favoritesOnly = false;
   #collapsedGroups = new Set();
   #expandedItems = new Set();
+  #resourceMode = "normal"; // "avantage" | "normal" | "desavantage"
+  #globalMod = 0;
+  #showPentacleConfig = false;
 
   /** @override */
   static DEFAULT_OPTIONS = {
-    classes: ["nephilim2e", "sheet", "actor", "nephilim"],
+    classes: ["nephilim2e", "sheet", "actor", "nephilim", "grimoire-theme"],
     position: {
-      width: 900,
-      height: 760
+      width: 1020,
+      height: 800
     },
     window: {
       resizable: true
@@ -66,10 +88,15 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     },
     actions: {
       rollVisionKa: NephilimSheet.#onRollVisionKa,
+      rollEnochien: NephilimSheet.#onRollEnochien,
       rollKhaiba: NephilimSheet.#onRollKhaiba,
       rollNarcose: NephilimSheet.#onRollNarcose,
       rollKaElement: NephilimSheet.#onRollKaElement,
       rollRessource: NephilimSheet.#onRollRessource,
+      setResourceMode: NephilimSheet.#onSetResourceMode,
+      setSante: NephilimSheet.#onSetSante,
+      togglePentacleConfig: NephilimSheet.#onTogglePentacleConfig,
+      adjustGlobalMod: NephilimSheet.#onAdjustGlobalMod,
       rollSauvegarde: NephilimSheet.#onRollSauvegarde,
       rollCaracteristique: NephilimSheet.#onRollCaracteristique,
       rollSubstatPotentiel: NephilimSheet.#onRollSubstatPotentiel,
@@ -80,8 +107,11 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       openIncarnationWizard: NephilimSheet.#onOpenIncarnationWizard,
       rollCompetence: NephilimSheet.#onRollCompetence,
       rollSpecialite: NephilimSheet.#onRollSpecialite,
+      quickRollCompetence: NephilimSheet.#onQuickRollCompetence,
+      quickRollSpecialite: NephilimSheet.#onQuickRollSpecialite,
       cycleXpMarque: NephilimSheet.#onCycleXpMarque,
       toggleFavori: NephilimSheet.#onToggleFavori,
+      toggleItemFavori: NephilimSheet.#onToggleItemFavori,
       toggleFavoritesOnly: NephilimSheet.#onToggleFavoritesOnly,
       toggleGroup: NephilimSheet.#onToggleGroup,
       expandAllGroups: NephilimSheet.#onExpandAllGroups,
@@ -114,6 +144,10 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       template: "systems/nephilim2e/templates/actor/nephilim-pentacle.hbs",
       scrollable: [""]
     },
+    simulacre: {
+      template: "systems/nephilim2e/templates/actor/nephilim-simulacre.hbs",
+      scrollable: [""]
+    },
     competences: {
       template: "systems/nephilim2e/templates/actor/nephilim-competences.hbs",
       scrollable: [""]
@@ -129,6 +163,9 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     notes: {
       template: "systems/nephilim2e/templates/actor/nephilim-notes.hbs",
       scrollable: [""]
+    },
+    footer: {
+      template: "systems/nephilim2e/templates/actor/nephilim-footer.hbs"
     }
   };
 
@@ -137,6 +174,7 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     sheet: {
       tabs: [
         { id: "pentacle", icon: "fa-solid fa-star", label: "NEPHILIM2E.Tabs.Pentacle" },
+        { id: "simulacre", icon: "fa-solid fa-user", label: "NEPHILIM2E.Tabs.Simulacre" },
         { id: "competences", icon: "fa-solid fa-list-check", label: "NEPHILIM2E.Tabs.Competences" },
         { id: "occulte", icon: "fa-solid fa-wand-sparkles", label: "NEPHILIM2E.Tabs.Occulte" },
         { id: "equipement", icon: "fa-solid fa-backpack", label: "NEPHILIM2E.Tabs.Equipement" },
@@ -164,7 +202,7 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   }
 
   /**
-   * Prépare un objet d'affichage pour un item (avec état déplié et description enrichie à la demande).
+   * Prépare un objet d'affichage pour un item (avec état déplié, favori et description enrichie à la demande).
    */
   async #prepareItemEntry(item, cfg) {
     const isExpanded = this.#expandedItems.has(item.id);
@@ -184,12 +222,23 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const mondeKey = item.system?.monde;
     const mondeLabel = mondeKey ? (cfg.mondesKabbale?.[mondeKey] ?? mondeKey) : "";
 
+    let cercleShort = "";
+    if (item.type === "sortilege") {
+      cercleShort = CERCLES_MAGIE_ORDER.find((c) => c.key === item.system?.cercle)?.shortLabel ?? "Basse Magie";
+    } else if (item.type === "invocation") {
+      cercleShort = CERCLES_KABBALE_ORDER.find((c) => c.key === item.system?.cercle)?.shortLabel ?? "Sceaux";
+    } else if (item.type === "formule") {
+      cercleShort = CERCLES_ALCHIMIE_ORDER.find((c) => c.key === item.system?.cercle)?.shortLabel ?? "Œuvre au Noir";
+    }
+
     return {
       id: item.id,
       name: item.name,
       img: item.img,
       type: item.type,
       system: item.system,
+      favori: Boolean(item.system?.favori),
+      cercleShort,
       elementLabel,
       mondeLabel,
       isExpanded,
@@ -244,8 +293,14 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     context.jourPlanetaireLabel = cfg.joursPlanetaires[jourKey]?.label ?? jourKey;
     context.activerCyclesBasaltiques = game.settings.get("nephilim2e", "activerCyclesBasaltiques");
 
-    // 1. Pentacle
-    const domCfg = cfg.kaElements[system.pentacle.dominant] ?? cfg.kaElements.feu;
+    // 1. Pentacle & identité Kaïm
+    const domKey = system.pentacle.dominant || "feu";
+    const domCfg = cfg.kaElements[domKey] ?? cfg.kaElements.feu;
+    const domKaim = KAIM_META[domKey]?.kaim ?? "Pyrim";
+    const domElemLabel = game.i18n.localize(domCfg.label);
+    context.dominantKaimHeader = `${domKaim} (Ka-${domElemLabel} dominant)`;
+    context.showPentacleConfig = this.#showPentacleConfig;
+
     context.neutresChoices = Object.fromEntries(
       domCfg.neutres.map((k) => [k, game.i18n.localize(cfg.kaElements[k].label)])
     );
@@ -256,24 +311,39 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     context.pentacleElements = Object.entries(cfg.kaElements).map(([key, elCfg]) => {
       const data = system.pentacle.elements[key];
       const modAstro = actor.getModificateurAstrologique(key);
+      const kMeta = KAIM_META[key] ?? { kaim: "", icon: "fa-solid fa-star", ringPos: elCfg.position };
+      const bonusCarac = Math.floor((Number(data.valeur) || 0) / 5);
       return {
         key,
         label: game.i18n.localize(elCfg.label),
+        labelUpper: game.i18n.localize(elCfg.label).toUpperCase(),
+        kaim: kMeta.kaim,
+        icon: kMeta.icon,
         planete: elCfg.planete,
         symbole: elCfg.symbole,
         couleur: elCfg.couleur,
-        position: elCfg.position,
-        isDominant: system.pentacle.dominant === key,
+        position: kMeta.ringPos,
+        isDominant: domKey === key,
         rang: data.rang,
         rangLabel: data.rangLabel,
+        bonusCarac,
         valeur: data.valeur,
         stase: data.stase,
         cyclesBasaltiques: data.cyclesBasaltiques,
         blessuresMagiques: data.blessuresMagiques,
         modAstro,
-        modAstroText: modAstro > 0 ? `+${modAstro}` : (modAstro < 0 ? `${modAstro}` : "0")
+        modAstroText: modAstro > 0 ? `+${modAstro}` : (modAstro < 0 ? `${modAstro}` : "0"),
+        modAstroPct: modAstro > 0 ? `+${modAstro * 5}%` : (modAstro < 0 ? `${modAstro * 5}%` : "0%")
       };
     });
+
+    // Résumé Éphémérides pour la barre de pied de page
+    const domAstro = actor.getModificateurAstrologique(domKey);
+    const domAstroStr = domAstro > 0 ? ` (+${domAstro} ${domElemLabel})` : (domAstro < 0 ? ` (${domAstro} ${domElemLabel})` : "");
+    context.ephemeridesFooter = `${context.jourPlanetaireLabel}${domAstroStr}`;
+    context.globalMod = this.#globalMod;
+    context.globalModText = this.#globalMod >= 0 ? `+${this.#globalMod}%` : `${this.#globalMod}%`;
+    context.combatActive = Boolean(game.combat?.started);
 
     // 2. Caractéristiques + Méta-caractéristiques
     context.caracteristiques = Object.entries(cfg.caracteristiques).map(([key, cCfg]) => {
@@ -301,33 +371,63 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       de: system.ressources[key].de,
       max: system.ressources[key].max
     }));
+    context.resourceMode = this.#resourceMode;
 
-    // 4. Santé
+    // 4. Santé (select + pilules cliquables dans le header)
     context.santeChoices = Object.fromEntries(
       Object.entries(cfg.niveauxSante).map(([k, v]) => [k, game.i18n.localize(v.label)])
     );
+    context.santePills = Object.entries(cfg.niveauxSante).map(([key, sCfg]) => {
+      const numKey = Number(key);
+      const meta = SANTE_PILLS_META[numKey] ?? SANTE_PILLS_META[key] ?? { shortLabel: game.i18n.localize(sCfg.label), malusHint: "", severity: "warn" };
+      return {
+        key,
+        label: game.i18n.localize(sCfg.label),
+        shortLabel: meta.shortLabel,
+        malusHint: meta.malusHint,
+        severity: meta.severity,
+        isActive: Number(system.sante.niveau) === numKey
+      };
+    });
 
-    // 5. Groupes de compétences + spécialités (Favoris, Repliage & Marques XP)
+    // 5. Groupes de compétences + spécialités + synthèse Favoris
     let totalFavoris = 0;
     let totalMarquesXp = 0;
+    const favorisCompetences = [];
 
     const allGroups = Object.entries(cfg.groupesCompetences).map(([groupKey, gCfg]) => {
       const base = system.bases[groupKey] ?? 0;
+      const groupLabel = game.i18n.localize(gCfg.label);
 
       const allSkills = gCfg.competences.map((skillKey) => {
         const sData = system.competences[groupKey][skillKey];
         const favori = Boolean(sData.favori);
         const marque = sData.marqueXp || (sData.cocherXp ? "coche" : "");
         const xpMeta = MARQUES_XP_META[marque] ?? MARQUES_XP_META[""];
-        if (favori) totalFavoris++;
+        const skillLabel = game.i18n.localize(`NEPHILIM2E.Competences.${skillKey}`);
+        const totalNep = base + sData.nephilim;
+        const totalSim = base + sData.simulacre;
+
+        if (favori) {
+          totalFavoris++;
+          favorisCompetences.push({
+            isSpec: false,
+            group: groupKey,
+            groupLabel,
+            skill: skillKey,
+            label: skillLabel,
+            totalNep,
+            totalSim
+          });
+        }
         if (marque) totalMarquesXp++;
         return {
           key: skillKey,
-          label: game.i18n.localize(`NEPHILIM2E.Competences.${skillKey}`),
+          label: skillLabel,
           nephilim: sData.nephilim,
           simulacre: sData.simulacre,
-          totalNep: base + sData.nephilim,
-          totalSim: base + sData.simulacre,
+          totalNep,
+          totalSim,
           marqueXp: marque,
           xpSymbole: xpMeta.symbole,
           xpTooltip: marque ? `${xpMeta.label} (${xpMeta.gainTexte}) — Cliquer pour changer` : "Aucune marque XP — Cliquer pour marquer",
@@ -353,7 +453,18 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
         .filter((sp) => sp.groupe === groupKey);
 
       for (const sp of allSpecialites) {
-        if (sp.favori) totalFavoris++;
+        if (sp.favori) {
+          totalFavoris++;
+          favorisCompetences.push({
+            isSpec: true,
+            group: groupKey,
+            groupLabel,
+            index: sp.index,
+            label: sp.nom || "Spécialité",
+            totalNep: sp.totalNep,
+            totalSim: sp.totalSim
+          });
+        }
         if (sp.marqueXp) totalMarquesXp++;
       }
 
@@ -362,11 +473,13 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
       return {
         key: groupKey,
-        label: game.i18n.localize(gCfg.label),
+        label: groupLabel,
+        labelUpper: groupLabel.toUpperCase(),
         formuleBase: gCfg.formuleBase,
         base,
         physique: gCfg.physique,
         isCollapsed: this.#collapsedGroups.has(groupKey),
+        allSkills,
         skills,
         specialites,
         hasEntries: (skills.length + specialites.length) > 0
@@ -376,11 +489,71 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     context.favoritesOnly = this.#favoritesOnly;
     context.totalFavoris = totalFavoris;
     context.totalMarquesXp = totalMarquesXp;
+    context.favorisCompetences = favorisCompetences;
     context.groupesCompetences = this.#favoritesOnly
       ? allGroups.filter((g) => g.hasEntries)
       : allGroups;
 
-    // 6. Items classés par type (avec état déplié + description enrichie)
+    // Compétences & spécialités favorites uniquement, classées par catégorie
+    context.favorisCompetencesParGroupe = allGroups
+      .map((grp) => {
+        const items = [
+          ...grp.allSkills
+            .filter((sk) => sk.favori)
+            .map((sk) => ({
+              isSpec: false,
+              group: grp.key,
+              skill: sk.key,
+              label: sk.label,
+              totalNep: sk.totalNep,
+              totalSim: sk.totalSim
+            })),
+          ...system.specialites
+            .map((sp, index) => ({
+              isSpec: true,
+              group: grp.key,
+              index,
+              favori: Boolean(sp.favori),
+              label: sp.nom || "Spécialité",
+              totalNep: grp.base + sp.nephilim,
+              totalSim: grp.base + sp.simulacre
+            }))
+            .filter((sp) => sp.groupe ? sp.groupe === grp.key : system.specialites[sp.index]?.groupe === grp.key)
+            .filter((sp) => sp.favori)
+        ];
+        return {
+          key: grp.key,
+          labelUpper: grp.labelUpper,
+          base: grp.base,
+          items
+        };
+      })
+      .filter((g) => g.items.length > 0);
+
+    // Résumé Sciences Occultes & Énochien pour le panneau de synthèse
+    const bestCircle = (obj, fallbackKey) => {
+      let bestKey = fallbackKey;
+      let bestVal = Number(obj?.[fallbackKey]) || 0;
+      for (const [k, v] of Object.entries(obj ?? {})) {
+        const num = Number(v) || 0;
+        if (num > bestVal) {
+          bestVal = num;
+          bestKey = k;
+        }
+      }
+      return { cercle: bestKey, score: bestVal };
+    };
+    const bestMagie = bestCircle(system.sciencesOccultes?.magie, "basse");
+    const bestKabbale = bestCircle(system.sciencesOccultes?.kabbale, "premier");
+    const bestAlchimie = bestCircle(system.sciencesOccultes?.alchimie, "oeuvreNoir");
+    context.occultSynthesis = {
+      magie: { ...bestMagie, label: `Magie (${domElemLabel})` },
+      kabbale: { ...bestKabbale, label: "Kabbale" },
+      alchimie: { ...bestAlchimie, label: "Alchimie" },
+      enochien: { score: (Number(system.ka?.valeur) || 0) * 2 }
+    };
+
+    // 6. Items classés par type (avec état déplié + favori + description enrichie)
     const mapItems = (type) =>
       Promise.all(
         actor.items
@@ -416,9 +589,35 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       alchimie: this.#groupByCercle(formules, CERCLES_ALCHIMIE_ORDER, "oeuvreNoir")
     };
 
-    // 7. Enrichissement HTML des notes
+    // 6c. Sorts / Invocations / Formules FAVORIS uniquement, classés par catégorie
+    context.favorisOcculteParCategorie = [
+      {
+        key: "magie",
+        label: "MAGIE — SORTILÈGES",
+        items: sortileges.filter((i) => i.favori).map((i) => ({ ...i, castAction: "castSortilege" }))
+      },
+      {
+        key: "kabbale",
+        label: "KABBALE — INVOCATIONS",
+        items: invocations.filter((i) => i.favori).map((i) => ({ ...i, castAction: "castInvocation" }))
+      },
+      {
+        key: "alchimie",
+        label: "ALCHIMIE — FORMULES",
+        items: formules.filter((i) => i.favori).map((i) => ({ ...i, castAction: "castFormule" }))
+      }
+    ].filter((c) => c.items.length > 0);
+
+    // 6d. Armes équipées pour accès direct sur l'onglet Synthèse
+    context.armesEquipees = armes.filter((a) => Boolean(a.system?.equipe));
+
+    // 7. Enrichissement HTML des notes et de la biographie du Simulacre
     context.enrichedNotes = await foundry.applications.ux.TextEditor.implementation.enrichHTML(
       system.notes,
+      { secrets: actor.isOwner, relativeTo: actor }
+    );
+    context.enrichedSimulacreBio = await foundry.applications.ux.TextEditor.implementation.enrichHTML(
+      system.simulacre?.biographie ?? "",
       { secrets: actor.isOwner, relativeTo: actor }
     );
 
@@ -427,8 +626,7 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   /**
    * Fusionne les champs édités des spécialités (nom, nephilim, simulacre) dans le tableau existant
-   * AVANT la validation/nettoyage du DataModel dans _prepareSubmitData (qui réinitialiserait sinon
-   * groupe à "langues", favori à false, marqueXp à "" et perdrait les spécialités des groupes repliés).
+   * AVANT la validation/nettoyage du DataModel dans _prepareSubmitData.
    * @override
    */
   _processFormData(event, form, formData) {
@@ -466,7 +664,7 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
         ${malusHtml}
         <div class="neph-dialog-row">
           <label>Modificateur de situation (%)</label>
-          <input type="number" name="mod" value="0" />
+          <input type="number" name="mod" value="${this.#globalMod}" />
         </div>
       </form>
     `;
@@ -508,7 +706,18 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     await lancerJetD100(this.document, {
       label: "Vision-Ka",
       seuilBase: this.document.system.ka.visionKa,
-      detail: `Ka (${this.document.system.ka.valeur}) × 3`
+      modificateur: this.#globalMod,
+      detail: `Ka (${this.document.system.ka.valeur}) × 3${this.#globalMod ? ` | Mod global ${this.#globalMod > 0 ? "+" : ""}${this.#globalMod}%` : ""}`
+    });
+  }
+
+  static async #onRollEnochien() {
+    const kaVal = Number(this.document.system.ka.valeur) || 0;
+    await lancerJetD100(this.document, {
+      label: "Énochien (Communication)",
+      seuilBase: kaVal * 2,
+      modificateur: this.#globalMod,
+      detail: `Ka (${kaVal}) × 2${this.#globalMod ? ` | Mod global ${this.#globalMod > 0 ? "+" : ""}${this.#globalMod}%` : ""}`
     });
   }
 
@@ -554,12 +763,39 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     await lancerJetD100(this.document, {
       label: `Ka-${labelElem} (×${m})`,
       seuilBase: kaEffectif * m,
+      modificateur: this.#globalMod,
       detail: `(${elData.valeur} ${modAstro >= 0 ? "+" : ""}${modAstro} astro) × ${m}`
     });
   }
 
   static async #onRollRessource(event, target) {
-    await lancerDeRessource(this.document, target.dataset.resKey);
+    const modeForce = target.dataset.useMode ? this.#resourceMode : null;
+    await lancerDeRessource(this.document, target.dataset.resKey, modeForce);
+  }
+
+  static async #onSetResourceMode(event, target) {
+    const mode = target.dataset.mode;
+    if (!["avantage", "normal", "desavantage"].includes(mode)) return;
+    this.#resourceMode = mode;
+    await this.render({ parts: ["pentacle"] });
+  }
+
+  static async #onSetSante(event, target) {
+    const niveau = Number(target.dataset.sante);
+    if (!Number.isInteger(niveau) || !(niveau in CONFIG.NEPHILIM2E.niveauxSante)) return;
+    await this.document.update({ "system.sante.niveau": niveau });
+  }
+
+  static async #onTogglePentacleConfig() {
+    this.#showPentacleConfig = !this.#showPentacleConfig;
+    await this.render({ parts: ["pentacle"] });
+  }
+
+  static async #onAdjustGlobalMod(event, target) {
+    const delta = target.dataset.delta;
+    if (delta === "reset") this.#globalMod = 0;
+    else this.#globalMod = Math.max(-50, Math.min(50, this.#globalMod + (Number(delta) || 0)));
+    await this.render({ parts: ["footer"] });
   }
 
   static async #onRollSauvegarde(event, target) {
@@ -567,14 +803,14 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   }
 
   static async #onRollCaracteristique(event, target) {
-    await lancerJetCaracteristique(this.document, target.dataset.carac);
+    await lancerJetCaracteristique(this.document, target.dataset.carac, this.#globalMod);
   }
 
   static async #onRollSubstatPotentiel(event, target) {
     const field = target.dataset.field;
     const label = target.dataset.label || field;
     const pot = Number(this.document.system.simulacre?.[field]) || 0;
-    await lancerJetPotentiel(this.document, { label, potentiel: pot });
+    await lancerJetPotentiel(this.document, { label, potentiel: pot, modDefaut: this.#globalMod });
   }
 
   static async #onRollResistanceDouleur() {
@@ -589,7 +825,7 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   }
 
   static async #onOpenJetPotentiel() {
-    await lancerJetPotentiel(this.document, { label: "Potentiel", potentiel: 10 });
+    await lancerJetPotentiel(this.document, { label: "Potentiel", potentiel: 10, modDefaut: this.#globalMod });
   }
 
   static async #onOpenProgression() {
@@ -599,6 +835,64 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   static async #onOpenIncarnationWizard(event, target) {
     const item = target.dataset.itemId ? this.document.items.get(target.dataset.itemId) : null;
     new IncarnationWizardApp(this.document, item).render({ force: true });
+  }
+
+  static async #onQuickRollCompetence(event, target) {
+    const { group, skill, source } = target.dataset;
+    const gCfg = CONFIG.NEPHILIM2E.groupesCompetences[group];
+    const sData = this.document.system.competences[group]?.[skill];
+    if (!gCfg || !sData) return;
+
+    const base = this.document.system.bases[group] ?? 0;
+    const isSim = source === "sim";
+    const score = isSim ? sData.simulacre : sData.nephilim;
+    const originLabel = isSim ? "Simulacre" : "Nephilim";
+    const malusSante = gCfg.physique
+      ? this.document.system.sante.malusPhysique
+      : this.document.system.sante.malusGlobal;
+    const skillLabel = game.i18n.localize(`NEPHILIM2E.Competences.${skill}`);
+
+    const details = [`Base ${base} + ${originLabel} ${score}`];
+    if (malusSante) details.push(`Santé ${malusSante}%`);
+    if (this.#globalMod) details.push(`Mod global ${this.#globalMod > 0 ? "+" : ""}${this.#globalMod}%`);
+
+    await lancerJetD100(this.document, {
+      label: `${skillLabel} (${originLabel})`,
+      seuilBase: base + score,
+      modificateur: malusSante + this.#globalMod,
+      detail: details.join(" | "),
+      origineSimulacre: isSim,
+      xpTarget: (base + score > 0) ? { kind: "comp", group, skill, label: skillLabel } : null
+    });
+  }
+
+  static async #onQuickRollSpecialite(event, target) {
+    const index = Number(target.dataset.index);
+    const sp = this.document.system.specialites[index];
+    if (!sp) return;
+
+    const gCfg = CONFIG.NEPHILIM2E.groupesCompetences[sp.groupe];
+    const base = this.document.system.bases[sp.groupe] ?? 0;
+    const isSim = target.dataset.source === "sim";
+    const score = isSim ? sp.simulacre : sp.nephilim;
+    const originLabel = isSim ? "Simulacre" : "Nephilim";
+    const malusSante = gCfg?.physique
+      ? this.document.system.sante.malusPhysique
+      : this.document.system.sante.malusGlobal;
+    const spLabel = sp.nom || "Spécialité";
+
+    const details = [`Base ${base} + ${originLabel} ${score}`];
+    if (malusSante) details.push(`Santé ${malusSante}%`);
+    if (this.#globalMod) details.push(`Mod global ${this.#globalMod > 0 ? "+" : ""}${this.#globalMod}%`);
+
+    await lancerJetD100(this.document, {
+      label: `${spLabel} (${originLabel})`,
+      seuilBase: base + score,
+      modificateur: malusSante + this.#globalMod,
+      detail: details.join(" | "),
+      origineSimulacre: isSim,
+      xpTarget: (base + score > 0) ? { kind: "spec", index, label: spLabel } : null
+    });
   }
 
   static async #onRollCompetence(event, target) {
@@ -732,6 +1026,12 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     }
   }
 
+  static async #onToggleItemFavori(event, target) {
+    const item = this.document.items.get(target.dataset.itemId);
+    if (!item) return;
+    await item.update({ "system.favori": !item.system?.favori });
+  }
+
   static async #onToggleFavoritesOnly() {
     this.#favoritesOnly = !this.#favoritesOnly;
     await this.render({ parts: ["competences"] });
@@ -763,7 +1063,7 @@ export class NephilimSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     await lancerJetD100(this.document, {
       label,
       seuilBase: score,
-      modificateur: this.document.system.sante.malusGlobal,
+      modificateur: this.document.system.sante.malusGlobal + this.#globalMod,
       detail: `Cercle occulte (${score}%)`
     });
   }

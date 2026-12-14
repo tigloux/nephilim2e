@@ -1,5 +1,5 @@
 import { NEPHILIM2E } from "../../config.mjs";
-const { HTMLField, NumberField, StringField } = foundry.data.fields;
+const { BooleanField, HTMLField, NumberField, StringField } = foundry.data.fields;
 
 export class SortilegeDataModel extends foundry.abstract.TypeDataModel {
   static defineSchema() {
@@ -10,6 +10,7 @@ export class SortilegeDataModel extends foundry.abstract.TypeDataModel {
       portee: new StringField({ initial: "Toucher" }),
       duree: new StringField({ initial: "Instantanée" }),
       focus: new StringField({ initial: "" }),
+      favori: new BooleanField({ initial: false }),
       description: new HTMLField({ initial: "" })
     };
   }

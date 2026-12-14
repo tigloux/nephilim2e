@@ -82,6 +82,11 @@
               <li class="item-row {{#if item.isExpanded}}is-expanded{{/if}}">
                 <div class="item-row-header">
                   <div class="item-main-info">
+                    <button type="button" class="fav-star-btn {{#if item.favori}}is-favorite{{/if}}"
+                            data-action="toggleItemFavori" data-item-id="{{item.id}}"
+                            title="{{#if item.favori}}Retirer des favoris de synthèse{{else}}Épingler sur l'onglet Synthèse{{/if}}">
+                      <i class="{{#if item.favori}}fa-solid{{else}}fa-regular{{/if}} fa-star"></i>
+                    </button>
                     <button type="button" class="occult-cast-btn" data-action="castSortilege" data-item-id="{{item.id}}" title="Lancer {{item.name}}">
                       <i class="fa-solid fa-wand-sparkles"></i> {{item.name}}
                     </button>
@@ -136,6 +141,11 @@
               <li class="item-row {{#if item.isExpanded}}is-expanded{{/if}}">
                 <div class="item-row-header">
                   <div class="item-main-info">
+                    <button type="button" class="fav-star-btn {{#if item.favori}}is-favorite{{/if}}"
+                            data-action="toggleItemFavori" data-item-id="{{item.id}}"
+                            title="{{#if item.favori}}Retirer des favoris de synthèse{{else}}Épingler sur l'onglet Synthèse{{/if}}">
+                      <i class="{{#if item.favori}}fa-solid{{else}}fa-regular{{/if}} fa-star"></i>
+                    </button>
                     <button type="button" class="occult-cast-btn" data-action="castInvocation" data-item-id="{{item.id}}" title="Invoquer {{item.name}}">
                       <i class="fa-solid fa-circle-nodes"></i> {{item.name}}
                     </button>
@@ -195,6 +205,11 @@
               <li class="item-row {{#if item.isExpanded}}is-expanded{{/if}}">
                 <div class="item-row-header">
                   <div class="item-main-info">
+                    <button type="button" class="fav-star-btn {{#if item.favori}}is-favorite{{/if}}"
+                            data-action="toggleItemFavori" data-item-id="{{item.id}}"
+                            title="{{#if item.favori}}Retirer des favoris de synthèse{{else}}Épingler sur l'onglet Synthèse{{/if}}">
+                      <i class="{{#if item.favori}}fa-solid{{else}}fa-regular{{/if}} fa-star"></i>
+                    </button>
                     <button type="button" class="occult-cast-btn" data-action="castFormule" data-item-id="{{item.id}}" title="Transmuter {{item.name}}">
                       <i class="fa-solid fa-flask"></i> {{item.name}}
                     </button>

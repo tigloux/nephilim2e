@@ -120,6 +120,10 @@ export class NephilimDataModel extends foundry.abstract.TypeDataModel {
         sexe: new StringField({ initial: "" }),
         age: new NumberField({ integer: true, nullable: true, initial: 30, min: 0 }),
         profession: new StringField({ initial: "" }),
+        nationalite: new StringField({ initial: "" }),
+        lieuResidence: new StringField({ initial: "" }),
+        apparence: new StringField({ initial: "" }),
+        biographie: new HTMLField({ initial: "" }),
         niveauSocial: new NumberField({ integer: true, nullable: false, initial: 10, min: 0 }),
         education: new NumberField({ integer: true, nullable: false, initial: 10, min: 0 }),
         proches: new NumberField({ integer: true, nullable: false, initial: 10, min: 0 }),
@@ -170,10 +174,8 @@ export class NephilimDataModel extends foundry.abstract.TypeDataModel {
 
   /** @override */
   prepareDerivedData() {
-    // 1. Vision-Ka = Ka × 3 %
     this.ka.visionKa = this.ka.valeur * 3;
 
-    // 2. Pentacle : calcul des rangs (Dominant / Neutres / Opposés) et valeurs dérivées du Ka
     const calc = NEPHILIM2E.calculerPentacle(
       this.ka.valeur,
       this.pentacle.dominant,
@@ -194,7 +196,6 @@ export class NephilimDataModel extends foundry.abstract.TypeDataModel {
       }
     }
 
-    // 3. Méta-caractéristiques : Base Simulacre + Bonus du Ka-élément associé (table p. 98)
     for (const [caracKey, caracCfg] of Object.entries(NEPHILIM2E.caracteristiques)) {
       const kaVal = this.pentacle.elements[caracCfg.element]?.valeur ?? 0;
       const bonusKa = NEPHILIM2E.calculerBonusMeta(kaVal);
@@ -203,11 +204,9 @@ export class NephilimDataModel extends foundry.abstract.TypeDataModel {
       carac.total = carac.base + bonusKa;
     }
 
-    // 4. Attributs dérivés du Simulacre
     this.simulacre.opportunite = this.simulacre.niveauSocial * 3;
     this.simulacre.cultureModerne = this.simulacre.education * 3;
 
-    // 5. Bases des groupes de compétences (calculées sur les Méta-caractéristiques)
     const c = this.simulacre.caracteristiques;
     this.bases = {
       confrontation: c.for.total + c.dex.total,
@@ -221,16 +220,13 @@ export class NephilimDataModel extends foundry.abstract.TypeDataModel {
       langues: 0
     };
 
-    // 6. Initiative (Passe d'armes = DEX décroissante)
     this.initiative = c.dex.total;
 
-    // 7. Total de la Stase
     this.stase.total = Object.values(this.pentacle.elements).reduce(
       (sum, el) => sum + (Number(el.stase) || 0),
       0
     );
 
-    // 8. Malus de santé actifs
     const etatSante = NEPHILIM2E.niveauxSante[this.sante.niveau] ?? NEPHILIM2E.niveauxSante[0];
     this.sante.label = etatSante.label;
     this.sante.malusGlobal = this.sante.soigne ? 0 : etatSante.malusBrut;

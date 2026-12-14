@@ -1,29 +1,88 @@
 <div class="creature-sheet-body">
-  <header class="neph-sheet-header">
-    <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" />
-    <div class="header-main">
-      <input class="char-name" name="name" type="text" value="{{actor.name}}" placeholder="Nom de l'Entité" />
-      <div class="header-meta-grid">
-        <label><span>Ka / Contrat</span><input type="number" name="system.ka.valeur" value="{{system.ka.valeur}}" /></label>
-        <label><span>Élément</span><select name="system.element">{{selectOptions elementChoices selected=system.element}}</select></label>
-        <label><span>Monde</span><input type="text" name="system.monde" value="{{system.monde}}" /></label>
-        <label><span>Séphirah</span><input type="text" name="system.sephirah" value="{{system.sephirah}}" /></label>
+  <!-- En-tête Grimoire Créature / Entité (Obsidienne & Améthyste) -->
+  <header class="neph-grimoire-header">
+    <div class="grimoire-portrait-frame">
+      <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" title="Cliquer pour changer l'image" />
+    </div>
+
+    <div class="grimoire-header-content">
+      <div class="grimoire-title-row">
+        <input class="grimoire-char-name" name="name" type="text" value="{{actor.name}}" placeholder="NOM DE L'ENTITÉ" />
+        <div class="grimoire-header-tools">
+          <span class="npc-type-badge"><i class="fa-solid fa-dragon"></i> Créature / Entité</span>
+          <button type="button" class="grimoire-mini-btn" data-action="openTableUniverselle" title="Table de Résolution Universelle">
+            <i class="fa-solid fa-scale-balanced"></i> T.U.
+          </button>
+        </div>
+      </div>
+
+      <div class="grimoire-stat-pills">
+        <div class="stat-pill is-gold">
+          <span class="pill-lbl">KA / CONTRAT :</span>
+          <input type="number" class="pill-input" name="system.ka.valeur" value="{{system.ka.valeur}}" min="0" />
+        </div>
+        <button type="button" class="stat-pill is-clickable" data-action="rollKaCreature" title="Lancer Ka × 3 ({{kaSeuil3}}%)">
+          <i class="fa-solid fa-dice-d20 pill-icon"></i>
+          <span class="pill-lbl">JET KA × 3 :</span>
+          <strong class="pill-val">{{kaSeuil3}}%</strong>
+        </button>
+        <div class="stat-pill">
+          <span class="pill-lbl">ÉLÉMENT :</span>
+          <select class="pill-select" name="system.element">
+            {{selectOptions elementChoices selected=system.element}}
+          </select>
+        </div>
+      </div>
+
+      <div class="grimoire-identity-lines">
+        <div class="grimoire-id-line">
+          <label class="inline-meta-edit">
+            <span>Monde :</span>
+            <input type="text" name="system.monde" value="{{system.monde}}" placeholder="Sohar, Malkut..." />
+          </label>
+          <span class="id-sep">|</span>
+          <label class="inline-meta-edit">
+            <span>Séphirah :</span>
+            <input type="text" name="system.sephirah" value="{{system.sephirah}}" placeholder="Kether, Yesod..." />
+          </label>
+        </div>
       </div>
     </div>
   </header>
 
-  <div class="neph-card">
-    <div class="simulacre-substats">
-      <label><span>Prot. Physique</span><input type="number" name="system.protectionPhysique" value="{{system.protectionPhysique}}" /></label>
-      <label><span>Prot. Magique</span><input type="number" name="system.protectionMagique" value="{{system.protectionMagique}}" /></label>
-      <label><span>Autonomie</span><input type="text" name="system.autonomie" value="{{system.autonomie}}" /></label>
-      <label class="checkbox-inline"><input type="checkbox" name="system.visible" {{checked system.visible}} /><span>Visible</span></label>
+  <!-- Défenses & Paramètres -->
+  <div class="grimoire-section-title"><span>DÉFENSES &amp; CONDITIONS</span></div>
+  <div class="creature-stats-grid">
+    <div class="grimoire-carac-card">
+      <span class="carac-abbr">Prot. Physique</span>
+      <input type="number" class="carac-base-input pnj-carac-input" name="system.protectionPhysique" value="{{system.protectionPhysique}}" min="0" />
     </div>
-    <label><span>Rupture</span><input type="text" name="system.rupture" value="{{system.rupture}}" /></label>
+    <div class="grimoire-carac-card">
+      <span class="carac-abbr">Prot. Magique</span>
+      <input type="number" class="carac-base-input pnj-carac-input" name="system.protectionMagique" value="{{system.protectionMagique}}" min="0" />
+    </div>
+    <div class="grimoire-carac-card">
+      <span class="carac-abbr">Autonomie</span>
+      <input type="text" class="carac-base-input creature-text-input" name="system.autonomie" value="{{system.autonomie}}" placeholder="Limitée..." />
+    </div>
+    <div class="grimoire-carac-card">
+      <span class="carac-abbr">Visible</span>
+      <input type="checkbox" name="system.visible" {{checked system.visible}} />
+    </div>
   </div>
 
   <div class="neph-card">
-    <h3>Pouvoirs &amp; Description</h3>
-    <prose-mirror name="system.pouvoirs" value="{{system.pouvoirs}}" compact="false">{{{enrichedPouvoirs}}}</prose-mirror>
+    <label class="sim-full-field">
+      <span>Clause de Rupture</span>
+      <input type="text" name="system.rupture" value="{{system.rupture}}" placeholder="Condition de rupture du contrat ou de bannissement..." />
+    </label>
+  </div>
+
+  <!-- Pouvoirs & Description -->
+  <div class="grimoire-section-title"><span>POUVOIRS &amp; DESCRIPTION</span></div>
+  <div class="neph-card pnj-notes-card">
+    <prose-mirror name="system.pouvoirs" value="{{system.pouvoirs}}" document-uuid="{{actor.uuid}}" compact="false" {{#unless editable}}disabled{{/unless}}>
+      {{{enrichedPouvoirs}}}
+    </prose-mirror>
   </div>
 </div>

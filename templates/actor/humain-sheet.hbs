@@ -1,106 +1,184 @@
 <div class="humain-sheet-body">
-  <header class="neph-sheet-header">
-    <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" />
-    <div class="header-main">
-      <input class="char-name" name="name" type="text" value="{{actor.name}}" placeholder="Nom du PNJ" />
-      <div class="header-meta-grid">
-        <label><span>Profession</span><input type="text" name="system.identite.profession" value="{{system.identite.profession}}" /></label>
-        <label><span>Affiliation</span><input type="text" name="system.identite.affiliation" value="{{system.identite.affiliation}}" /></label>
+  <!-- En-tête Grimoire PNJ (Ardoise & Argent) -->
+  <header class="neph-grimoire-header">
+    <div class="grimoire-portrait-frame">
+      <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" title="Cliquer pour changer le portrait" />
+    </div>
+
+    <div class="grimoire-header-content">
+      <div class="grimoire-title-row">
+        <input class="grimoire-char-name" name="name" type="text" value="{{actor.name}}" placeholder="NOM DU PNJ" />
+        <div class="grimoire-header-tools">
+          <span class="npc-type-badge"><i class="fa-solid fa-user-tie"></i> PNJ / Humain</span>
+          <button type="button" class="grimoire-mini-btn" data-action="openTableUniverselle" title="Table de Résolution Universelle">
+            <i class="fa-solid fa-scale-balanced"></i> T.U.
+          </button>
+        </div>
+      </div>
+
+      <div class="grimoire-identity-lines">
+        <div class="grimoire-id-line">
+          <label class="inline-meta-edit wide">
+            <span>Profession :</span>
+            <input type="text" name="system.identite.profession" value="{{system.identite.profession}}" placeholder="Inspecteur, Antiquaire, Mercenaire..." />
+          </label>
+          <span class="id-sep">|</span>
+          <label class="inline-meta-edit wide">
+            <span>Affiliation :</span>
+            <input type="text" name="system.identite.affiliation" value="{{system.identite.affiliation}}" placeholder="Templiers, Police, Civil..." />
+          </label>
+        </div>
+      </div>
+
+      <!-- Barre de Santé cliquable en pilules -->
+      <div class="grimoire-sante-bar">
+        <span class="sante-bar-label">SANTÉ :</span>
+        <div class="sante-pills-row">
+          {{#each santePills as |pill|}}
+            <button type="button"
+                    class="sante-pill sev-{{pill.severity}} {{#if pill.isActive}}is-active{{/if}}"
+                    data-action="setSante" data-sante="{{pill.key}}"
+                    title="{{pill.label}} ({{pill.malusHint}})">
+              {{pill.shortLabel}} ({{pill.malusHint}})
+            </button>
+          {{/each}}
+        </div>
+        <div class="sante-bar-extras">
+          <label class="sante-soigne-chk" title="Réduit les malus de blessure si le PNJ est soigné">
+            <input type="checkbox" name="system.sante.soigne" {{checked system.sante.soigne}} />
+            <span>Soigné</span>
+          </label>
+          <button type="button" class="grimoire-mini-btn" data-action="rollResistanceDouleur" title="Résistance à la douleur (CON × 2)">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </button>
+        </div>
       </div>
     </div>
   </header>
 
-  <div class="neph-card">
-    <h3>Caractéristiques</h3>
-    <div class="simulacre-substats">
-      <label><span>FOR</span><input type="number" name="system.caracteristiques.for" value="{{system.caracteristiques.for}}" /></label>
-      <label><span>CON</span><input type="number" name="system.caracteristiques.con" value="{{system.caracteristiques.con}}" /></label>
-      <label><span>DEX</span><input type="number" name="system.caracteristiques.dex" value="{{system.caracteristiques.dex}}" /></label>
-      <label><span>INT</span><input type="number" name="system.caracteristiques.int" value="{{system.caracteristiques.int}}" /></label>
-      <label><span>CHA</span><input type="number" name="system.caracteristiques.cha" value="{{system.caracteristiques.cha}}" /></label>
-      <label><span>Ka-Soleil</span><input type="number" name="system.caracteristiques.kaSoleil" value="{{system.caracteristiques.kaSoleil}}" /></label>
-    </div>
-  </div>
-
-  <div class="neph-card">
-    <header class="card-title-row">
-      <h3>Santé</h3>
-      <div class="sante-row">
-        <select name="system.sante.niveau">{{selectOptions santeChoices selected=system.sante.niveau}}</select>
-        <label class="checkbox-inline"><input type="checkbox" name="system.sante.soigne" {{checked system.sante.soigne}} /><span>Soigné</span></label>
-        <button type="button" class="quick-tool-btn" data-action="rollResistanceDouleur"><i class="fa-solid fa-heart-pulse"></i> Douleur</button>
+  <!-- Caractéristiques + Ka-Soleil -->
+  <div class="grimoire-section-title"><span>CARACTÉRISTIQUES &amp; KA-SOLEIL</span></div>
+  <div class="pnj-carac-grid">
+    {{#each caracteristiques as |c|}}
+      <div class="grimoire-carac-card">
+        <button type="button" class="carac-card-top" data-action="rollCaracteristique" data-carac="{{c.key}}"
+                title="Jet de {{c.jetNom}} ({{c.label}} × 2)">
+          <span class="carac-abbr">{{c.abbr}}</span>
+          <i class="fa-solid fa-dice-d20"></i>
+        </button>
+        <input type="number" class="carac-base-input pnj-carac-input" name="system.caracteristiques.{{c.key}}" value="{{c.valeur}}" min="0" />
       </div>
-    </header>
-  </div>
-
-  <div class="two-col-grid">
-    <div class="neph-card">
-      <header class="card-title-row">
-        <h3>Armes</h3>
-        <button type="button" class="icon-btn" data-action="createItem" data-type="arme"><i class="fa-solid fa-plus"></i></button>
-      </header>
-      <ul class="item-list">
-        {{#each armes as |item|}}
-          <li class="item-row">
-            <div class="item-main-info">
-              <button type="button" class="occult-cast-btn" data-action="attackArme" data-item-id="{{item.id}}">
-                <i class="fa-solid fa-swords"></i> {{item.name}}
-              </button>
-              <span class="item-meta">Dom. {{item.system.dommagesBase}} | POT {{item.system.potGravite}}</span>
-            </div>
-            <div class="item-controls">
-              <button type="button" class="icon-btn" data-action="editItem" data-item-id="{{item.id}}"><i class="fa-solid fa-pen"></i></button>
-              <button type="button" class="icon-btn danger" data-action="deleteItem" data-item-id="{{item.id}}"><i class="fa-solid fa-trash"></i></button>
-            </div>
-          </li>
-        {{/each}}
-      </ul>
-    </div>
-
-    <div class="neph-card">
-      <header class="card-title-row">
-        <h3>Armures</h3>
-        <button type="button" class="icon-btn" data-action="createItem" data-type="armure"><i class="fa-solid fa-plus"></i></button>
-      </header>
-      <ul class="item-list">
-        {{#each armures as |item|}}
-          <li class="item-row">
-            <div class="item-main-info">
-              <button type="button" class="icon-btn {{#if item.system.equipe}}is-equipped{{/if}}" data-action="toggleEquipItem" data-item-id="{{item.id}}">
-                <i class="fa-solid fa-shield-halved"></i>
-              </button>
-              <span class="item-name">{{item.name}}</span>
-              <span class="item-meta">{{item.system.protectionPhysique}}/{{item.system.protectionFeu}}</span>
-            </div>
-            <div class="item-controls">
-              <button type="button" class="icon-btn" data-action="editItem" data-item-id="{{item.id}}"><i class="fa-solid fa-pen"></i></button>
-              <button type="button" class="icon-btn danger" data-action="deleteItem" data-item-id="{{item.id}}"><i class="fa-solid fa-trash"></i></button>
-            </div>
-          </li>
-        {{/each}}
-      </ul>
+    {{/each}}
+    <div class="grimoire-carac-card is-accent">
+      <button type="button" class="carac-card-top" data-action="rollKaSoleil" title="Jet de Potentiel Ka-Soleil (× 3)">
+        <span class="carac-abbr">Ka-Sol</span>
+        <i class="fa-solid fa-sun"></i>
+      </button>
+      <input type="number" class="carac-base-input pnj-carac-input" name="system.caracteristiques.kaSoleil" value="{{system.caracteristiques.kaSoleil}}" min="0" />
     </div>
   </div>
 
-  <div class="neph-card">
-    <header class="card-title-row">
-      <h3>Compétences</h3>
-      <button type="button" class="icon-btn" data-action="addCompetence"><i class="fa-solid fa-plus"></i></button>
-    </header>
-    <ul class="item-list">
-      {{#each system.competences as |comp idx|}}
-        <li class="item-row">
-          <button type="button" class="icon-btn" data-action="rollCompetence" data-index="{{idx}}"><i class="fa-solid fa-dice-d10"></i></button>
-          <input type="text" name="system.competences.{{idx}}.nom" value="{{comp.nom}}" />
-          <input class="inline-num" type="number" name="system.competences.{{idx}}.valeur" value="{{comp.valeur}}" />%
-          <button type="button" class="icon-btn danger" data-action="deleteCompetence" data-index="{{idx}}"><i class="fa-solid fa-trash"></i></button>
-        </li>
-      {{/each}}
-    </ul>
+  <!-- Corps 2 colonnes : Armes/Armures à gauche, Compétences sur panneau clair à droite -->
+  <div class="pnj-main-grid">
+    <div class="pnj-left-col">
+      <div class="grimoire-section-title">
+        <span>ARMES</span>
+        <button type="button" class="grimoire-gear-btn" data-action="createItem" data-type="arme" title="Ajouter une arme">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+      </div>
+      {{#if armes.length}}
+        <div class="grimoire-weapons-list">
+          {{#each armes as |item|}}
+            <div class="grimoire-weapon-pill">
+              <div class="weapon-pill-info">
+                <strong class="weapon-pill-name">{{item.name}}</strong>
+                <span class="weapon-pill-meta">Dom. {{item.system.dommagesBase}} • POT {{item.system.potGravite}}</span>
+              </div>
+              <div class="pnj-item-actions">
+                <button type="button" class="weapon-pill-attack" data-action="attackArme" data-item-id="{{item.id}}" title="Attaquer">
+                  <i class="fa-solid fa-swords"></i>
+                </button>
+                <button type="button" class="parchment-die-btn" data-action="editItem" data-item-id="{{item.id}}" title="Éditer"><i class="fa-solid fa-pen"></i></button>
+                <button type="button" class="parchment-die-btn" data-action="deleteItem" data-item-id="{{item.id}}" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+              </div>
+            </div>
+          {{/each}}
+        </div>
+      {{else}}
+        <p class="grimoire-empty-dark">Aucune arme enregistrée.</p>
+      {{/if}}
+
+      <div class="grimoire-section-title">
+        <span>ARMURES &amp; PROTECTIONS</span>
+        <button type="button" class="grimoire-gear-btn" data-action="createItem" data-type="armure" title="Ajouter une armure">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+      </div>
+      {{#if armures.length}}
+        <div class="grimoire-weapons-list">
+          {{#each armures as |item|}}
+            <div class="grimoire-weapon-pill">
+              <div class="weapon-pill-info">
+                <strong class="weapon-pill-name">{{item.name}}</strong>
+                <span class="weapon-pill-meta">Phys {{item.system.protectionPhysique}} / Feu {{item.system.protectionFeu}} / Mag {{item.system.protectionMagique}}</span>
+              </div>
+              <div class="pnj-item-actions">
+                <button type="button" class="parchment-die-btn {{#if item.system.equipe}}is-equipped{{/if}}" data-action="toggleEquipItem" data-item-id="{{item.id}}" title="Équiper / Retirer">
+                  <i class="fa-solid fa-shield-halved"></i>
+                </button>
+                <button type="button" class="parchment-die-btn" data-action="editItem" data-item-id="{{item.id}}" title="Éditer"><i class="fa-solid fa-pen"></i></button>
+                <button type="button" class="parchment-die-btn" data-action="deleteItem" data-item-id="{{item.id}}" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+              </div>
+            </div>
+          {{/each}}
+        </div>
+      {{else}}
+        <p class="grimoire-empty-dark">Aucune protection enregistrée.</p>
+      {{/if}}
+    </div>
+
+    <div class="pnj-right-col">
+      <div class="grimoire-section-title">
+        <span>COMPÉTENCES</span>
+        <button type="button" class="grimoire-gear-btn" data-action="addCompetence" title="Ajouter une compétence">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+      </div>
+      <div class="parchment-panel">
+        <div class="parchment-table-head pnj-comp-head">
+          <span>Compétence</span>
+          <span class="col-num">Score %</span>
+          <span class="col-act">Jet</span>
+          <span class="col-act"></span>
+        </div>
+        {{#if system.competences.length}}
+          <div class="parchment-fav-list">
+            {{#each system.competences as |comp idx|}}
+              <div class="parchment-fav-row pnj-comp-row">
+                <input type="text" class="pnj-comp-name" name="system.competences.{{idx}}.nom" value="{{comp.nom}}" placeholder="Nom de compétence" />
+                <input type="number" class="pnj-comp-val" name="system.competences.{{idx}}.valeur" value="{{comp.valeur}}" min="0" />
+                <button type="button" class="parchment-die-btn" data-action="rollCompetence" data-index="{{idx}}" title="Lancer {{comp.nom}} ({{comp.valeur}}%)">
+                  <i class="fa-solid fa-dice-d20"></i>
+                </button>
+                <button type="button" class="pnj-del-btn" data-action="deleteCompetence" data-index="{{idx}}" title="Supprimer">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+              </div>
+            {{/each}}
+          </div>
+        {{else}}
+          <p class="parchment-empty">Cliquez sur <strong>+</strong> pour ajouter une compétence à ce PNJ.</p>
+        {{/if}}
+      </div>
+    </div>
   </div>
 
-  <div class="neph-card">
-    <h3>Notes</h3>
-    <prose-mirror name="system.notes" value="{{system.notes}}" compact="true">{{{enrichedNotes}}}</prose-mirror>
+  <!-- Notes & Historique -->
+  <div class="grimoire-section-title"><span>NOTES &amp; HISTORIQUE</span></div>
+  <div class="neph-card pnj-notes-card">
+    <prose-mirror name="system.notes" value="{{system.notes}}" document-uuid="{{actor.uuid}}" compact="false" {{#unless editable}}disabled{{/unless}}>
+      {{{enrichedNotes}}}
+    </prose-mirror>
   </div>
 </div>

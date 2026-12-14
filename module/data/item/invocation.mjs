@@ -15,6 +15,7 @@ export class InvocationDataModel extends foundry.abstract.TypeDataModel {
       duree: new StringField({ initial: "" }),
       autonomie: new StringField({ initial: "limitée" }),
       visible: new BooleanField({ initial: false }),
+      favori: new BooleanField({ initial: false }),
       description: new HTMLField({ initial: "" })
     };
   }

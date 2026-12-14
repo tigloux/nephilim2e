@@ -10,6 +10,9 @@
           <li class="item-row {{#if item.isExpanded}}is-expanded{{/if}}">
             <div class="item-row-header">
               <div class="item-main-info">
+                <button type="button" class="icon-btn {{#if item.system.equipe}}is-equipped{{/if}}" data-action="toggleEquipItem" data-item-id="{{item.id}}" title="{{#if item.system.equipe}}Équipée sur la Synthèse (cliquer pour ranger){{else}}Non équipée (cliquer pour équiper sur la Synthèse){{/if}}">
+                  <i class="fa-solid fa-hand-fist"></i>
+                </button>
                 <button type="button" class="occult-cast-btn" data-action="attackArme" data-item-id="{{item.id}}" title="Attaquer avec {{item.name}}">
                   <i class="fa-solid fa-swords"></i> {{item.name}}
                 </button>

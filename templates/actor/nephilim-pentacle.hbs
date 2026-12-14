@@ -1,175 +1,338 @@
-<section class="tab {{tab.cssClass}}" data-group="sheet" data-tab="pentacle">
-  <div class="pentacle-layout">
-    <!-- Colonne gauche : Visuel du Pentacle + Configuration Auto + Stase -->
-    <div class="neph-card pentacle-card">
-      <div class="card-title-row">
-        <h3>Pentacle des Ka-Éléments</h3>
-        <label class="checkbox-inline" title="Calcule automatiquement les 5 Ka-éléments à partir du Ka global (table 2E p. 98 / 300)">
-          <input type="checkbox" name="system.pentacle.calculAuto" {{checked system.pentacle.calculAuto}} />
-          <span>Auto</span>
-        </label>
+<section class="tab {{tab.cssClass}} neph-synthesis-tab" data-group="sheet" data-tab="pentacle">
+  <div class="grimoire-synthesis-grid">
+    <!-- COLONNE GAUCHE : Pentacle, Méta-caractéristiques, Dés de ressources -->
+    <div class="grimoire-left-pane">
+      <div class="grimoire-section-title">
+        <span>PENTACLE DES ÉLÉMENTS</span>
+        <button type="button" class="grimoire-gear-btn {{#if showPentacleConfig}}is-active{{/if}}"
+                data-action="togglePentacleConfig"
+                title="Afficher / masquer la configuration du Pentacle, Stase, Cycles basaltiques &amp; Métamorphoses">
+          <i class="fa-solid fa-sliders"></i>
+        </button>
       </div>
 
-      <div class="pentacle-config-grid">
-        <label>
-          <span>Dominant</span>
-          <select name="system.pentacle.dominant">
-            {{#each pentacleElements as |el|}}
-              <option value="{{el.key}}" {{#if el.isDominant}}selected{{/if}}>{{el.label}}</option>
-            {{/each}}
-          </select>
-        </label>
-        <label>
-          <span>Neutre fav.</span>
-          <select name="system.pentacle.neutreFavorable">
-            {{selectOptions neutresChoices selected=system.pentacle.neutreFavorable}}
-          </select>
-        </label>
-        <label>
-          <span>Opposé min.</span>
-          <select name="system.pentacle.opposeMineur">
-            {{selectOptions opposesChoices selected=system.pentacle.opposeMineur}}
-          </select>
-        </label>
-      </div>
+      <!-- Pentacle vectoriel SVG + 5 médaillons élémentaires -->
+      <div class="grimoire-pentacle-stage">
+        <svg class="pentacle-svg-lines" viewBox="0 0 360 320" aria-hidden="true">
+          <defs>
+            <radialGradient id="nephPentacleGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#c9a24b" stop-opacity="0.22" />
+              <stop offset="65%" stop-color="#8c6d3f" stop-opacity="0.06" />
+              <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <circle cx="180" cy="162" r="130" fill="url(#nephPentacleGlow)" />
+          <circle cx="180" cy="162" r="118" fill="none" stroke="#8c6d3f" stroke-width="1.4" stroke-opacity="0.7" />
+          <circle cx="180" cy="162" r="108" fill="none" stroke="#c9a24b" stroke-width="0.9" stroke-dasharray="3 4" stroke-opacity="0.65" />
+          <circle cx="180" cy="162" r="68" fill="none" stroke="#8c6d3f" stroke-width="1" stroke-opacity="0.55" />
+          <!-- Pentagramme reliant les 5 sommets (Feu haut, Air haut-droit, Eau bas-droit, Lune bas-gauche, Terre haut-gauche) -->
+          <polygon points="180,44 252,256 68,125 292,125 108,256"
+                   fill="none" stroke="#d4af37" stroke-width="1.6" stroke-opacity="0.72" stroke-linejoin="round" />
+          <polygon points="180,44 292,125 252,256 108,256 68,125"
+                   fill="none" stroke="#8c6d3f" stroke-width="1" stroke-opacity="0.45" />
+        </svg>
 
-      <div class="pentacle-wrapper">
-        <img class="pentacle-bg" src="systems/nephilim2e/assets/pentacle.png" alt="Pentacle Nephilim" />
+        <!-- Médaillon central Ka Global -->
+        <button type="button" class="pentacle-center-hub" data-action="rollVisionKa" title="Lancer Vision-Ka ({{system.ka.visionKa}}%)">
+          <span class="hub-kicker">KA GLOBAL</span>
+          <strong class="hub-val">{{system.ka.valeur}}</strong>
+          <span class="hub-sub">Vision-Ka : {{system.ka.visionKa}}%</span>
+        </button>
+
+        <!-- Les 5 éléments positionnés autour du cercle -->
         {{#each pentacleElements as |el|}}
-          <div class="pentacle-node pos-{{el.position}} {{#if el.isDominant}}is-dominant{{/if}}" style="--elem-color: {{el.couleur}};" title="{{el.label}} — {{el.rangLabel}} ({{el.planete}})">
-            <button type="button" class="node-label" data-action="rollKaElement" data-element="{{el.key}}" title="Tester Ka-{{el.label}} ({{el.rangLabel}})">
-              {{el.label}}
+          <div class="pentacle-elem-slot slot-{{el.key}} {{#if el.isDominant}}is-dominant{{/if}}" style="--elem-color: {{el.couleur}};">
+            <button type="button" class="elem-medallion" data-action="rollKaElement" data-element="{{el.key}}"
+                    title="Tester Ka-{{el.label}} ({{el.kaim}} — {{el.rangLabel}})">
+              <i class="{{el.icon}}"></i>
             </button>
-            {{#if ../system.pentacle.calculAuto}}
-              <input type="number" value="{{el.valeur}}" readonly class="is-auto" />
-            {{else}}
-              <input type="number" name="system.pentacle.elements.{{el.key}}.valeur" value="{{el.valeur}}" min="0" />
-            {{/if}}
-            {{#if ../activerConjonctions}}
-              <span class="astro-pill {{#if (gt el.modAstro 0)}}pos{{else if (lt el.modAstro 0)}}neg{{/if}}" title="Modificateur astrologique du jour">
-                {{el.modAstroText}}
-              </span>
-            {{/if}}
+            <div class="elem-callout">
+              <div class="elem-callout-title">
+                <button type="button" class="elem-name-btn" data-action="rollKaElement" data-element="{{el.key}}">
+                  {{el.labelUpper}} <small>({{el.kaim}})</small> • <strong>{{el.valeur}}</strong>
+                </button>
+              </div>
+              <div class="elem-callout-meta">{{el.rangLabel}}, +{{el.bonusCarac}} carac</div>
+              {{#if ../activerConjonctions}}
+                <div class="elem-callout-astro {{#if (gt el.modAstro 0)}}pos{{else if (lt el.modAstro 0)}}neg{{/if}}">
+                  Astro : {{el.modAstroText}}
+                </div>
+              {{/if}}
+            </div>
           </div>
         {{/each}}
       </div>
 
-      <!-- Tableau Stase / Cycles Basaltiques / Blessures Magiques -->
-      <table class="neph-compact-table">
-        <thead>
-          <tr>
-            <th>Élément</th>
-            <th>Stase ({{system.stase.total}}/100)</th>
-            {{#if activerCyclesBasaltiques}}<th>Cycles Basalt.</th>{{/if}}
-            <th>Bless. Mag.</th>
-          </tr>
-        </thead>
-        <tbody>
-          {{#each pentacleElements as |el|}}
-            <tr>
-              <td>
-                <span class="elem-dot" style="background: {{el.couleur}};"></span>
-                {{el.label}} <small class="rang-hint">({{el.rangLabel}})</small>
-              </td>
-              <td><input type="number" name="system.pentacle.elements.{{el.key}}.stase" value="{{el.stase}}" min="0" max="100" /></td>
-              {{#if ../activerCyclesBasaltiques}}
-                <td><input type="number" name="system.pentacle.elements.{{el.key}}.cyclesBasaltiques" value="{{el.cyclesBasaltiques}}" min="0" /></td>
-              {{/if}}
-              <td><input type="number" name="system.pentacle.elements.{{el.key}}.blessuresMagiques" value="{{el.blessuresMagiques}}" min="0" /></td>
-            </tr>
-          {{/each}}
-        </tbody>
-      </table>
-    </div>
+      <!-- Panneau dépliable : Configuration du Pentacle, Stase, Cycles & Métamorphoses -->
+      {{#if showPentacleConfig}}
+        <div class="grimoire-config-drawer">
+          <div class="config-drawer-header">
+            <span>Configuration Pentacle, Stase &amp; Métamorphoses</span>
+            <label class="checkbox-inline" title="Calcule automatiquement les 5 Ka-éléments à partir du Ka global">
+              <input type="checkbox" name="system.pentacle.calculAuto" {{checked system.pentacle.calculAuto}} />
+              <span>Calcul Auto</span>
+            </label>
+          </div>
 
-    <!-- Colonne droite : Méta-caractéristiques, Dés de Ressources, Santé & Métamorphoses -->
-    <div class="right-column">
-      <div class="neph-card">
-        <h3>Méta-Caractéristiques &amp; Sauvegardes</h3>
-        <div class="carac-grid">
-          {{#each caracteristiques as |c|}}
-            <div class="carac-box">
-              <button type="button" class="carac-roll-btn" data-action="rollSauvegarde" data-carac="{{c.key}}" title="Sauvegarde Cthulhu Hack (1d20 &le; {{c.total}})">
-                <i class="fa-solid fa-dice-d20"></i> {{c.abbr}}
-              </button>
-              <button type="button" class="carac-total-btn" data-action="rollCaracteristique" data-carac="{{c.key}}" title="Jet de {{c.jetNom}} Nephilim 2E (d100 × multiplicateur)">
-                {{c.total}}
-              </button>
-              <div class="carac-detail">
-                <input type="number" name="system.simulacre.caracteristiques.{{c.key}}.base" value="{{c.base}}" min="0" title="Base Simulacre" />
-                <span class="bonus-ka" title="Bonus Méta-caractéristique (+Ka)">+{{c.bonusKa}}</span>
-              </div>
-            </div>
-          {{/each}}
+          <div class="pentacle-config-grid">
+            <label>
+              <span>Dominant</span>
+              <select name="system.pentacle.dominant">
+                {{#each pentacleElements as |el|}}
+                  <option value="{{el.key}}" {{#if el.isDominant}}selected{{/if}}>{{el.label}}</option>
+                {{/each}}
+              </select>
+            </label>
+            <label>
+              <span>Neutre fav.</span>
+              <select name="system.pentacle.neutreFavorable">
+                {{selectOptions neutresChoices selected=system.pentacle.neutreFavorable}}
+              </select>
+            </label>
+            <label>
+              <span>Opposé min.</span>
+              <select name="system.pentacle.opposeMineur">
+                {{selectOptions opposesChoices selected=system.pentacle.opposeMineur}}
+              </select>
+            </label>
+          </div>
+
+          <table class="neph-compact-table">
+            <thead>
+              <tr>
+                <th>Élément</th>
+                <th>Ka</th>
+                <th>Stase</th>
+                {{#if activerCyclesBasaltiques}}<th>Basalt.</th>{{/if}}
+                <th>Bless.</th>
+              </tr>
+            </thead>
+            <tbody>
+              {{#each pentacleElements as |el|}}
+                <tr>
+                  <td><span class="elem-dot" style="background: {{el.couleur}};"></span>{{el.label}}</td>
+                  <td>
+                    {{#if ../system.pentacle.calculAuto}}
+                      <input type="number" value="{{el.valeur}}" readonly class="is-auto" />
+                    {{else}}
+                      <input type="number" name="system.pentacle.elements.{{el.key}}.valeur" value="{{el.valeur}}" min="0" />
+                    {{/if}}
+                  </td>
+                  <td><input type="number" name="system.pentacle.elements.{{el.key}}.stase" value="{{el.stase}}" min="0" max="100" /></td>
+                  {{#if ../activerCyclesBasaltiques}}
+                    <td><input type="number" name="system.pentacle.elements.{{el.key}}.cyclesBasaltiques" value="{{el.cyclesBasaltiques}}" min="0" /></td>
+                  {{/if}}
+                  <td><input type="number" name="system.pentacle.elements.{{el.key}}.blessuresMagiques" value="{{el.blessuresMagiques}}" min="0" /></td>
+                </tr>
+              {{/each}}
+            </tbody>
+          </table>
+
+          <div class="config-subhead">Métamorphoses (5 Aspects)</div>
+          <div class="meta-list">
+            <div class="meta-row"><span>Tête</span><input type="text" name="system.metamorphoses.tete.description" value="{{system.metamorphoses.tete.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.tete.score" value="{{system.metamorphoses.tete.score}}" min="0" max="20" /></div>
+            <div class="meta-row"><span>Mains</span><input type="text" name="system.metamorphoses.mains.description" value="{{system.metamorphoses.mains.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.mains.score" value="{{system.metamorphoses.mains.score}}" min="0" max="20" /></div>
+            <div class="meta-row"><span>Peau</span><input type="text" name="system.metamorphoses.peau.description" value="{{system.metamorphoses.peau.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.peau.score" value="{{system.metamorphoses.peau.score}}" min="0" max="20" /></div>
+            <div class="meta-row"><span>Odeur</span><input type="text" name="system.metamorphoses.odeur.description" value="{{system.metamorphoses.odeur.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.odeur.score" value="{{system.metamorphoses.odeur.score}}" min="0" max="20" /></div>
+            <div class="meta-row"><span>Voix</span><input type="text" name="system.metamorphoses.voix.description" value="{{system.metamorphoses.voix.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.voix.score" value="{{system.metamorphoses.voix.score}}" min="0" max="20" /></div>
+          </div>
         </div>
+      {{/if}}
 
-        <div class="simulacre-substats">
-          <label>
-            <button type="button" class="substat-roll-link" data-action="rollSubstatPotentiel" data-field="kaSoleil" data-label="Ka-Soleil">Ka-Soleil</button>
-            <input type="number" name="system.simulacre.kaSoleil" value="{{system.simulacre.kaSoleil}}" min="0" />
-          </label>
-          <label>
-            <button type="button" class="substat-roll-link" data-action="rollSubstatPotentiel" data-field="niveauSocial" data-label="Opportunité (Niv. Social)">Niv. Social</button>
-            <input type="number" name="system.simulacre.niveauSocial" value="{{system.simulacre.niveauSocial}}" min="0" />
-          </label>
-          <label>
-            <button type="button" class="substat-roll-link" data-action="rollSubstatPotentiel" data-field="education" data-label="Culture Moderne (Éducation)">Éducation</button>
-            <input type="number" name="system.simulacre.education" value="{{system.simulacre.education}}" min="0" />
-          </label>
-          <label>
-            <button type="button" class="substat-roll-link" data-action="rollSubstatPotentiel" data-field="proches" data-label="Proches (Relation)">Proches</button>
-            <input type="number" name="system.simulacre.proches" value="{{system.simulacre.proches}}" min="0" />
-          </label>
+      <!-- Méta-caractéristiques -->
+      <div class="grimoire-section-title"><span>MÉTA-CARACTÉRISTIQUES</span></div>
+      <div class="grimoire-carac-row">
+        {{#each caracteristiques as |c|}}
+          <div class="grimoire-carac-card">
+            <button type="button" class="carac-card-top" data-action="rollCaracteristique" data-carac="{{c.key}}"
+                    title="Jet de {{c.jetNom}} ({{c.label}} — d100 × multiplicateur)">
+              <span class="carac-abbr">{{c.abbr}} :</span>
+              <strong class="carac-val">{{c.total}}</strong>
+            </button>
+            <div class="carac-card-bottom">
+              <input type="number" class="carac-base-input" name="system.simulacre.caracteristiques.{{c.key}}.base" value="{{c.base}}" min="0" title="Base Simulacre" />
+              <span class="carac-bonus" title="Bonus Méta-caractéristique (+Ka)">(+{{c.bonusKa}})</span>
+              <button type="button" class="carac-d20-btn" data-action="rollSauvegarde" data-carac="{{c.key}}"
+                      title="Sauvegarde Cthulhu Hack (1d20 ≤ {{c.total}})">
+                <i class="fa-solid fa-dice-d20"></i>
+              </button>
+            </div>
+          </div>
+        {{/each}}
+      </div>
+
+      <!-- Attributs dérivés du Simulacre -->
+      <div class="grimoire-substats-bar">
+        <div class="substat-chip">
+          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="kaSoleil" data-label="Ka-Soleil">Ka-Soleil :</button>
+          <input type="number" name="system.simulacre.kaSoleil" value="{{system.simulacre.kaSoleil}}" min="0" />
+        </div>
+        <span class="substat-sep">|</span>
+        <div class="substat-chip">
+          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="niveauSocial" data-label="Niveau Social">Niv. Social :</button>
+          <input type="number" name="system.simulacre.niveauSocial" value="{{system.simulacre.niveauSocial}}" min="0" />
+        </div>
+        <span class="substat-sep">|</span>
+        <div class="substat-chip">
+          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="education" data-label="Éducation">Éducation :</button>
+          <input type="number" name="system.simulacre.education" value="{{system.simulacre.education}}" min="0" />
+        </div>
+        <span class="substat-sep">|</span>
+        <div class="substat-chip">
+          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="proches" data-label="Proches">Proches :</button>
+          <input type="number" name="system.simulacre.proches" value="{{system.simulacre.proches}}" min="0" />
         </div>
       </div>
 
       <!-- Dés de Ressources (Cthulhu Hack) -->
-      <div class="neph-card">
-        <h3>Dés de Ressources (Cthulhu Hack)</h3>
-        <div class="ressources-grid">
-          {{#each ressources as |res|}}
-            <div class="ressource-card">
-              <button type="button" class="res-roll-btn" data-action="rollRessource" data-res-key="{{res.key}}" title="Tester {{res.label}} (dégradation sur 1-2)">
-                <i class="{{res.icon}}"></i> {{res.label}}
+      <div class="grimoire-section-title"><span>DÉS DE RESSOURCES (Cthulhu Hack)</span></div>
+      <div class="grimoire-resources-row">
+        {{#each ressources as |res|}}
+          <div class="grimoire-res-pill">
+            <button type="button" class="res-pill-roll" data-action="rollRessource" data-res-key="{{res.key}}" data-use-mode="1"
+                    title="Lancer {{res.label}} ({{res.de}}) en mode {{../resourceMode}}">
+              <span>{{res.label}} :</span>
+              <strong>{{res.de}}</strong>
+              <i class="fa-solid fa-dice"></i>
+            </button>
+            <select class="res-pill-select" name="system.ressources.{{res.key}}.de" title="Changer le dé de {{res.label}}">
+              {{selectOptions ../desChoices selected=res.de}}
+            </select>
+          </div>
+        {{/each}}
+      </div>
+
+      <div class="grimoire-res-mode-bar">
+        <button type="button" class="res-mode-btn {{#if (eq resourceMode 'avantage')}}is-active{{/if}}"
+                data-action="setResourceMode" data-mode="avantage">Avantage</button>
+        <button type="button" class="res-mode-btn {{#if (eq resourceMode 'normal')}}is-active{{/if}}"
+                data-action="setResourceMode" data-mode="normal">Normal</button>
+        <button type="button" class="res-mode-btn {{#if (eq resourceMode 'desavantage')}}is-active{{/if}}"
+                data-action="setResourceMode" data-mode="desavantage">Désavantage</button>
+      </div>
+
+      <!-- Armes équipées (jet d'attaque direct) -->
+      <div class="grimoire-section-title"><span>ARMES ÉQUIPÉES</span></div>
+      {{#if armesEquipees.length}}
+        <div class="grimoire-weapons-list">
+          {{#each armesEquipees as |arme|}}
+            <div class="grimoire-weapon-pill">
+              <div class="weapon-pill-info">
+                <strong class="weapon-pill-name">{{arme.name}}</strong>
+                <span class="weapon-pill-meta">
+                  Dom. {{arme.system.dommagesBase}} • POT {{#if arme.system.armeNaturelle}}FOR{{else}}{{arme.system.potGravite}}{{/if}}
+                  {{#if arme.system.parade}} • Par. {{arme.system.parade}}{{/if}}
+                  {{#if arme.system.munitionsMax}} • Mun. {{arme.system.munitions}}/{{arme.system.munitionsMax}}{{/if}}
+                </span>
+              </div>
+              <button type="button" class="weapon-pill-attack" data-action="attackArme" data-item-id="{{arme.id}}" title="Attaquer avec {{arme.name}}">
+                <i class="fa-solid fa-swords"></i> Attaquer
               </button>
-              <select name="system.ressources.{{res.key}}.de">
-                {{selectOptions ../desChoices selected=res.de}}
-              </select>
             </div>
           {{/each}}
         </div>
-      </div>
+      {{else}}
+        <p class="grimoire-empty-dark">Aucune arme équipée — équipez une arme dans l'onglet <strong>Équipement</strong> pour attaquer d'ici.</p>
+      {{/if}}
+    </div>
 
-      <!-- État de Santé + Résistance à la douleur -->
-      <div class="neph-card">
-        <header class="card-title-row">
-          <h3>État de Santé</h3>
-          <button type="button" class="quick-tool-btn" data-action="rollResistanceDouleur" title="Ignorer les malus de blessure pour la Passe (CON×2 ou Ka-Terre×3)">
-            <i class="fa-solid fa-heart-pulse"></i> Résister douleur
-          </button>
-        </header>
-        <div class="sante-row">
-          <select name="system.sante.niveau">
-            {{selectOptions santeChoices selected=system.sante.niveau}}
-          </select>
-          <label class="checkbox-inline">
-            <input type="checkbox" name="system.sante.soigne" {{checked system.sante.soigne}} />
-            <span>Soigné</span>
-          </label>
-          <span class="malus-pill">Malus : {{system.sante.malusPhysique}}% (Phys.) / {{system.sante.malusGlobal}}% (Glob.)</span>
-        </div>
-      </div>
+    <!-- COLONNE DROITE : Panneau Parchemin — UNIQUEMENT Favoris classés par catégorie -->
+    <div class="grimoire-right-pane">
+      <div class="grimoire-section-title"><span>COMPÉTENCES FAVORITES (Nephilim % / Simulacre %)</span></div>
 
-      <!-- Métamorphoses -->
-      <div class="neph-card">
-        <h3>Métamorphoses (5 Aspects)</h3>
-        <div class="meta-list">
-          <div class="meta-row"><span>Tête</span><input type="text" name="system.metamorphoses.tete.description" value="{{system.metamorphoses.tete.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.tete.score" value="{{system.metamorphoses.tete.score}}" min="0" max="20" /></div>
-          <div class="meta-row"><span>Mains</span><input type="text" name="system.metamorphoses.mains.description" value="{{system.metamorphoses.mains.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.mains.score" value="{{system.metamorphoses.mains.score}}" min="0" max="20" /></div>
-          <div class="meta-row"><span>Peau</span><input type="text" name="system.metamorphoses.peau.description" value="{{system.metamorphoses.peau.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.peau.score" value="{{system.metamorphoses.peau.score}}" min="0" max="20" /></div>
-          <div class="meta-row"><span>Odeur</span><input type="text" name="system.metamorphoses.odeur.description" value="{{system.metamorphoses.odeur.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.odeur.score" value="{{system.metamorphoses.odeur.score}}" min="0" max="20" /></div>
-          <div class="meta-row"><span>Voix</span><input type="text" name="system.metamorphoses.voix.description" value="{{system.metamorphoses.voix.description}}" /><input class="meta-score" type="number" name="system.metamorphoses.voix.score" value="{{system.metamorphoses.voix.score}}" min="0" max="20" /></div>
+      <div class="parchment-panel">
+        <div class="parchment-table-head">
+          <span>Compétence</span>
+          <span class="col-num">Nep</span>
+          <span class="col-num">Sim</span>
+          <span class="col-act">Jet</span>
         </div>
+
+        {{#if favorisCompetencesParGroupe.length}}
+          {{#each favorisCompetencesParGroupe as |grp|}}
+            <div class="parchment-group-band">{{grp.labelUpper}} (Base : {{grp.base}}%)</div>
+            <div class="parchment-fav-list">
+              {{#each grp.items as |fav|}}
+                <div class="parchment-fav-row">
+                  <span class="fav-skill-name">
+                    <i class="fa-solid fa-star fav-star-inline"></i>
+                    {{fav.label}}
+                  </span>
+                  {{#if fav.isSpec}}
+                    <button type="button" class="pct-roll-btn is-nep" data-action="quickRollSpecialite" data-index="{{fav.index}}" data-source="nep" title="Jet Nephilim ({{fav.totalNep}}%)">{{fav.totalNep}}%</button>
+                    <button type="button" class="pct-roll-btn is-sim" data-action="quickRollSpecialite" data-index="{{fav.index}}" data-source="sim" title="Jet Simulacre ({{fav.totalSim}}%)">{{fav.totalSim}}%</button>
+                    <button type="button" class="parchment-die-btn" data-action="rollSpecialite" data-index="{{fav.index}}" title="Jet avec dialogue Nephilim/Simulacre"><i class="fa-solid fa-dice-d20"></i></button>
+                  {{else}}
+                    <button type="button" class="pct-roll-btn is-nep" data-action="quickRollCompetence" data-group="{{fav.group}}" data-skill="{{fav.skill}}" data-source="nep" title="Jet Nephilim ({{fav.totalNep}}%)">{{fav.totalNep}}%</button>
+                    <button type="button" class="pct-roll-btn is-sim" data-action="quickRollCompetence" data-group="{{fav.group}}" data-skill="{{fav.skill}}" data-source="sim" title="Jet Simulacre ({{fav.totalSim}}%)">{{fav.totalSim}}%</button>
+                    <button type="button" class="parchment-die-btn" data-action="rollCompetence" data-group="{{fav.group}}" data-skill="{{fav.skill}}" title="Jet avec dialogue Nephilim/Simulacre"><i class="fa-solid fa-dice-d20"></i></button>
+                  {{/if}}
+                </div>
+              {{/each}}
+            </div>
+          {{/each}}
+        {{else}}
+          <p class="parchment-empty">Aucune compétence favorite — étoilez vos compétences clés (★) dans l'onglet <strong>Compétences</strong> pour les afficher ici par catégorie.</p>
+        {{/if}}
+
+        <!-- Traditions & Sciences Occultes (accès rapide aux 3 sciences + Énochien) -->
+        <div class="parchment-group-band">SCIENCES OCCULTES &amp; ÉNOCHIEN</div>
+        <div class="parchment-two-col">
+          <div class="parchment-compact-row">
+            <span class="compact-name">{{occultSynthesis.magie.label}}</span>
+            <strong class="occult-pct">{{occultSynthesis.magie.score}}%</strong>
+            <button type="button" class="parchment-die-btn" data-action="rollScience" data-science="magie" data-cercle="{{occultSynthesis.magie.cercle}}" data-label="{{occultSynthesis.magie.label}}" title="Tester la Magie"><i class="fa-solid fa-dice"></i></button>
+          </div>
+          <div class="parchment-compact-row">
+            <span class="compact-name">{{occultSynthesis.alchimie.label}}</span>
+            <strong class="occult-pct">{{occultSynthesis.alchimie.score}}%</strong>
+            <button type="button" class="parchment-die-btn" data-action="rollScience" data-science="alchimie" data-cercle="{{occultSynthesis.alchimie.cercle}}" data-label="Alchimie" title="Tester l'Alchimie"><i class="fa-solid fa-dice"></i></button>
+          </div>
+          <div class="parchment-compact-row">
+            <span class="compact-name">{{occultSynthesis.kabbale.label}}</span>
+            <strong class="occult-pct">{{occultSynthesis.kabbale.score}}%</strong>
+            <button type="button" class="parchment-die-btn" data-action="rollScience" data-science="kabbale" data-cercle="{{occultSynthesis.kabbale.cercle}}" data-label="Kabbale" title="Tester la Kabbale"><i class="fa-solid fa-dice"></i></button>
+          </div>
+          <div class="parchment-compact-row">
+            <span class="compact-name">Énochien (Ka × 2)</span>
+            <strong class="occult-pct">{{occultSynthesis.enochien.score}}%</strong>
+            <button type="button" class="parchment-die-btn" data-action="rollEnochien" title="Tester la communication en Énochien (Ka × 2)"><i class="fa-solid fa-dice"></i></button>
+          </div>
+        </div>
+
+        <!-- Sciences Occultes Favorites : Sortilèges, Invocations & Formules classés par catégorie -->
+        <div class="parchment-divider-title">
+          <span>SORTS, INVOCATIONS &amp; FORMULES FAVORIS</span>
+        </div>
+
+        {{#if favorisOcculteParCategorie.length}}
+          {{#each favorisOcculteParCategorie as |cat|}}
+            <div class="parchment-group-band">{{cat.label}}</div>
+            <div class="parchment-spells-list">
+              {{#each cat.items as |sp|}}
+                <div class="parchment-spell-card">
+                  <div class="spell-card-info">
+                    <div class="spell-card-name">
+                      <i class="fa-solid fa-star fav-star-inline"></i>
+                      {{sp.name}}
+                    </div>
+                    <div class="spell-card-meta">
+                      {{sp.cercleShort}} • Seuil {{sp.system.seuil}}%
+                      {{#if sp.system.portee}} • Portée : {{sp.system.portee}}{{/if}}
+                      {{#if (eq sp.type "formule")}} • Doses : {{sp.system.dosesDisponibles}}{{/if}}
+                      {{#if sp.elementLabel}} • {{sp.elementLabel}}{{/if}}
+                    </div>
+                  </div>
+                  <button type="button" class="parchment-die-btn is-lg" data-action="{{sp.castAction}}" data-item-id="{{sp.id}}" title="Lancer {{sp.name}}">
+                    <i class="fa-solid fa-dice-d20"></i>
+                  </button>
+                </div>
+              {{/each}}
+            </div>
+          {{/each}}
+        {{else}}
+          <p class="parchment-empty">Aucun sortilège, invocation ou formule favori — étoilez vos sorts (★) dans l'onglet <strong>Sciences Occultes</strong> pour les afficher ici par catégorie.</p>
+        {{/if}}
       </div>
     </div>
   </div>

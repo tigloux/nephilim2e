@@ -30,14 +30,6 @@ export function evaluerD100(total, seuil) {
 
 /**
  * Effectue un jet de d100 générique avec carte de chat enrichie.
- * @param {Actor|null} actor
- * @param {object} options
- * @param {string} options.label
- * @param {number} options.seuilBase
- * @param {number} [options.modificateur=0]
- * @param {string} [options.detail=""]
- * @param {{ kind: "comp"|"spec", group?: string, skill?: string, index?: number, label: string }|null} [options.xpTarget=null]
- * @param {boolean} [options.origineSimulacre=false]
  */
 export async function lancerJetD100(actor, {
   label,
@@ -55,7 +47,6 @@ export async function lancerJetD100(actor, {
   const actionsHtml = [];
   let alerteHtml = "";
 
-  // Règle d'Ombre (p. 107) : échec critique sur une compétence du Simulacre
   if (actor?.type === "nephilim" && origineSimulacre && !resultat.reussite && resultat.critique) {
     const kaVal = Number(actor.system.ka?.valeur) || 0;
     alerteHtml = `<p class="neph-alert danger"><i class="fa-solid fa-mask"></i> <strong>Risque d'Ombre !</strong> Échec critique sur une compétence du Simulacre : le Nephilim doit réussir un jet sous Ka × 1 (${kaVal}%).</p>`;
@@ -67,7 +58,6 @@ export async function lancerJetD100(actor, {
     `);
   }
 
-  // Marque XP contextuelle (Effet Prométhée, p. 155)
   if (actor && xpTarget) {
     let marque = "coche";
     let marqueLibelle = "✓ Coche (+1%)";
@@ -117,9 +107,6 @@ export async function lancerJetD100(actor, {
   return { roll, resultat };
 }
 
-/**
- * Calcule la durée d'Ombre selon la table officielle Nephilim 2E (p. 107).
- */
 async function _determinerDureeOmbre(actor) {
   const kaSol = Math.max(1, Number(actor.system.simulacre?.kaSoleil) || 10);
   const jourKey = game.settings.get("nephilim2e", "jourPlanetaire") || "lundi";
@@ -280,7 +267,7 @@ export async function testerNarcose(actor) {
   return lancerJetD100(actor, { label, seuilBase: seuil, detail });
 }
 
-export async function lancerJetCaracteristique(actor, caracKey) {
+export async function lancerJetCaracteristique(actor, caracKey, modDefaut = 0) {
   const caracCfg = CONFIG.NEPHILIM2E.caracteristiques[caracKey];
   const caracData = actor.system.simulacre?.caracteristiques?.[caracKey];
   if (!caracCfg || !caracData) return null;
@@ -305,7 +292,7 @@ export async function lancerJetCaracteristique(actor, caracKey) {
       </div>
       <div class="neph-dialog-row">
         <label>Modificateur (%)</label>
-        <input type="number" name="mod" value="0" />
+        <input type="number" name="mod" value="${modDefaut}" />
       </div>
     </form>
   `;
@@ -339,7 +326,7 @@ export async function lancerJetCaracteristique(actor, caracKey) {
   });
 }
 
-export async function lancerJetPotentiel(actor = null, { label = "Potentiel", potentiel = 10 } = {}) {
+export async function lancerJetPotentiel(actor = null, { label = "Potentiel", potentiel = 10, modDefaut = 0 } = {}) {
   const formHtml = `
     <form class="neph-dialog-form">
       <div class="neph-dialog-row">
@@ -361,7 +348,7 @@ export async function lancerJetPotentiel(actor = null, { label = "Potentiel", po
       </div>
       <div class="neph-dialog-row">
         <label>Modificateur (%)</label>
-        <input type="number" name="mod" value="0" />
+        <input type="number" name="mod" value="${modDefaut}" />
       </div>
     </form>
   `;
@@ -554,7 +541,7 @@ export async function ouvrirTableUniverselle(actor = null, { actifDefaut = 10, p
   });
 }
 
-export async function lancerDeRessource(actor, resKey) {
+export async function lancerDeRessource(actor, resKey, modeForce = null) {
   const resCfg = CONFIG.NEPHILIM2E.ressourcesCthulhu[resKey];
   const resData = actor.system.ressources?.[resKey];
   if (!resCfg || !resData) return null;
@@ -568,22 +555,25 @@ export async function lancerDeRessource(actor, resKey) {
     return null;
   }
 
-  const choix = await foundry.applications.api.DialogV2.wait({
-    window: { title: `Ressource — ${label} (${deActuel})` },
-    content: `<p>Effectuer un jet de ressource <strong>${label}</strong> (<strong>${deActuel}</strong> — dégradation sur 1 ou 2) :</p>`,
-    buttons: [
-      { action: "avantage", label: `Avantage (2${deActuel}, meilleur)`, icon: "fa-solid fa-angles-up" },
-      { action: "normal", label: `Normal (1${deActuel})`, icon: "fa-solid fa-dice", default: true },
-      { action: "desavantage", label: `Désavantage (2${deActuel}, moins bon)`, icon: "fa-solid fa-angles-down" }
-    ],
-    rejectClose: false
-  });
+  let choix = modeForce;
+  if (!choix) {
+    choix = await foundry.applications.api.DialogV2.wait({
+      window: { title: `Ressource — ${label} (${deActuel})` },
+      content: `<p>Effectuer un jet de ressource <strong>${label}</strong> (<strong>${deActuel}</strong> — dégradation sur 1 ou 2) :</p>`,
+      buttons: [
+        { action: "avantage", label: `Avantage (2${deActuel}, meilleur)`, icon: "fa-solid fa-angles-up" },
+        { action: "normal", label: `Normal (1${deActuel})`, icon: "fa-solid fa-dice", default: true },
+        { action: "desavantage", label: `Désavantage (2${deActuel}, moins bon)`, icon: "fa-solid fa-angles-down" }
+      ],
+      rejectClose: false
+    });
+  }
 
   if (!choix) return null;
 
   const formules = {
-    normal:      { formula: `1d${deCfg.faces}`,   texte: "Normal" },
-    avantage:    { formula: `2d${deCfg.faces}kh`, texte: "Avantage" },
+    normal: { formula: `1d${deCfg.faces}`, texte: "Normal" },
+    avantage: { formula: `2d${deCfg.faces}kh`, texte: "Avantage" },
     desavantage: { formula: `2d${deCfg.faces}kl`, texte: "Désavantage" }
   };
   const mode = formules[choix] ?? formules.normal;
@@ -605,11 +595,11 @@ export async function lancerDeRessource(actor, resKey) {
 
   const boutonDegradation = degrade
     ? `<div class="card-actions">
-         <button type="button" class="neph-chat-btn" data-action="degraderRessource"
-                 data-actor-uuid="${actor.uuid}" data-res-key="${resKey}" data-next-die="${prochainDe}">
-           <i class="fa-solid fa-arrow-down"></i> Dégrader ${label} (${deActuel} → ${prochainDe})
-         </button>
-       </div>`
+        <button type="button" class="neph-chat-btn" data-action="degraderRessource"
+                data-actor-uuid="${actor.uuid}" data-res-key="${resKey}" data-next-die="${prochainDe}">
+          <i class="fa-solid fa-arrow-down"></i> Dégrader ${label} (${deActuel} → ${prochainDe})
+        </button>
+      </div>`
     : "";
 
   const content = `

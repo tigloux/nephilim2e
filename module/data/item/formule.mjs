@@ -1,5 +1,5 @@
 import { NEPHILIM2E } from "../../config.mjs";
-const { HTMLField, NumberField, StringField } = foundry.data.fields;
+const { BooleanField, HTMLField, NumberField, StringField } = foundry.data.fields;
 
 export class FormuleDataModel extends foundry.abstract.TypeDataModel {
   static defineSchema() {
@@ -14,6 +14,7 @@ export class FormuleDataModel extends foundry.abstract.TypeDataModel {
       portee: new StringField({ initial: "" }),
       duree: new StringField({ initial: "" }),
       multiplicateurJour: new NumberField({ integer: true, nullable: false, initial: 3, min: 0, max: 3 }),
+      favori: new BooleanField({ initial: false }),
       description: new HTMLField({ initial: "" })
     };
   }

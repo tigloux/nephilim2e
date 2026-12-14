@@ -1,56 +1,101 @@
-<header class="neph-sheet-header">
-  <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" />
-  <div class="header-main">
-    <div class="header-name-row">
-      <input class="char-name" name="name" type="text" value="{{actor.name}}" placeholder="Nom du personnage" />
-      <div class="header-quick-tools">
-        <button type="button" class="quick-tool-btn" data-action="openTableUniverselle" title="Ouvrir la Table de Résolution Universelle (Opposition &amp; conversion POT)">
-          <i class="fa-solid fa-scale-balanced"></i> Table Univ.
+<header class="neph-grimoire-header">
+  <div class="grimoire-portrait-frame">
+    <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" title="Cliquer pour changer le portrait" />
+  </div>
+
+  <div class="grimoire-header-content">
+    <div class="grimoire-title-row">
+      <input class="grimoire-char-name" name="name" type="text" value="{{actor.name}}" placeholder="NOM DU NEPHILIM" />
+      <div class="grimoire-header-tools">
+        <button type="button" class="grimoire-mini-btn" data-action="openProgression" title="Assistant de Progression & XP">
+          <i class="fa-solid fa-award"></i> XP{{#if totalMarquesXp}} ({{totalMarquesXp}}){{/if}}
         </button>
-        <button type="button" class="quick-tool-btn" data-action="openJetPotentiel" title="Effectuer un jet de Potentiel (POT × 3)">
-          <i class="fa-solid fa-bolt"></i> Potentiel
+        <button type="button" class="grimoire-mini-btn" data-action="openIncarnationWizard" title="Ouvrir l'Assistant d'Incarnation">
+          <i class="fa-solid fa-hourglass-half"></i> Incarnation
         </button>
       </div>
     </div>
-    <div class="header-meta-grid">
-      <label>
-        <span>Métamorphe</span>
-        <input type="text" name="system.identite.metamorphe" value="{{system.identite.metamorphe}}" placeholder="Ex: Phénix, Ondine..." />
-      </label>
-      <label>
-        <span>Arcane</span>
-        <input type="text" name="system.identite.arcane" value="{{system.identite.arcane}}" placeholder="Ex: L'Hermite (IX)" />
-      </label>
-      <label>
-        <span>Simulacre</span>
-        <input type="text" name="system.simulacre.nom" value="{{system.simulacre.nom}}" placeholder="Identité humaine" />
-      </label>
-      <label>
-        <span>Époque</span>
-        <input type="text" name="system.identite.epoqueActuelle" value="{{system.identite.epoqueActuelle}}" />
-      </label>
+
+    <div class="grimoire-identity-lines">
+      <div class="grimoire-id-line">
+        <span class="id-kaim">{{dominantKaimHeader}}</span>
+        <span class="id-sep">—</span>
+        <label class="inline-meta-edit">
+          <span>Métamorphe :</span>
+          <input type="text" name="system.identite.metamorphe" value="{{system.identite.metamorphe}}" placeholder="Salamandre, Ondine..." />
+        </label>
+        <span class="id-sep">|</span>
+        <label class="inline-meta-edit">
+          <span>Arcane :</span>
+          <input type="text" name="system.identite.arcane" value="{{system.identite.arcane}}" placeholder="Le Bateleur..." />
+        </label>
+      </div>
+      <div class="grimoire-id-line">
+        <label class="inline-meta-edit wide">
+          <span>Simulacre actuel :</span>
+          <input type="text" name="system.simulacre.nom" value="{{system.simulacre.nom}}" placeholder="Identité humaine, profession, âge..." />
+        </label>
+        <span class="id-sep">|</span>
+        <label class="inline-meta-edit">
+          <span>Époque :</span>
+          <input type="text" name="system.identite.epoqueActuelle" value="{{system.identite.epoqueActuelle}}" placeholder="Contemporaine" />
+        </label>
+      </div>
     </div>
-  </div>
-  <div class="header-badges">
-    <div class="badge-box ka-box">
-      <span class="badge-label">Ka</span>
-      <input type="number" name="system.ka.valeur" value="{{system.ka.valeur}}" min="0" />
-      <button type="button" class="mini-roll-btn" data-action="rollVisionKa" title="Lancer Vision-Ka (Ka × 3)">
-        <i class="fa-solid fa-eye"></i> Vision-Ka %
+
+    <!-- 5 Pilules dorées : Ka Global, Vision-Ka, Khaïba, Narcose, Stase -->
+    <div class="grimoire-stat-pills">
+      <div class="stat-pill is-gold">
+        <i class="fa-solid fa-sun pill-icon"></i>
+        <span class="pill-lbl">KA GLOBAL :</span>
+        <input type="number" class="pill-input" name="system.ka.valeur" value="{{system.ka.valeur}}" min="0" />
+      </div>
+
+      <button type="button" class="stat-pill is-clickable" data-action="rollVisionKa" title="Lancer Vision-Ka (Ka × 3)">
+        <span class="pill-lbl">VISION-KA :</span>
+        <strong class="pill-val">{{system.ka.visionKa}}%</strong>
       </button>
-      <p>{{system.ka.visionKa}}%</p>
+
+      <div class="stat-pill">
+        <button type="button" class="pill-link" data-action="rollKhaiba" title="Tester le Khaïba (p. 299)">KHAÏBA :</button>
+        <input type="number" class="pill-input" name="system.ka.khaiba" value="{{system.ka.khaiba}}" min="0" max="100" />
+        <span class="pill-unit">%</span>
+      </div>
+
+      <div class="stat-pill">
+        <button type="button" class="pill-link" data-action="rollNarcose" title="Tester la Narcose (p. 150)">NARCOSE :</button>
+        <input type="number" class="pill-input" name="system.ka.narcose" value="{{system.ka.narcose}}" min="0" max="100" />
+        <span class="pill-unit">%</span>
+      </div>
+
+      <div class="stat-pill" title="Total des points de Stase cumulés sur les 5 éléments">
+        <span class="pill-lbl">STASE :</span>
+        <strong class="pill-val">{{system.stase.total}} / 100 pts</strong>
+      </div>
     </div>
-    <div class="badge-box khaiba-box">
-      <button type="button" class="badge-roll-link" data-action="rollKhaiba" title="Tester le Khaïba (p. 299)">
-        <i class="fa-solid fa-biohazard"></i> Khaïba %
-      </button>
-      <input type="number" name="system.ka.khaiba" value="{{system.ka.khaiba}}" min="0" max="100" />
-      <span class="sub-stat">
-        <button type="button" class="badge-roll-link" data-action="rollNarcose" title="Tester la Narcose (Éviter Ka×3 / Sortir 10% Ka)">
-          Narcose %
+
+    <!-- Barre de Santé cliquable en pilules -->
+    <div class="grimoire-sante-bar">
+      <span class="sante-bar-label">SANTÉ :</span>
+      <div class="sante-pills-row">
+        {{#each santePills as |pill|}}
+          <button type="button"
+                  class="sante-pill sev-{{pill.severity}} {{#if pill.isActive}}is-active{{/if}}"
+                  data-action="setSante" data-sante="{{pill.key}}"
+                  title="{{pill.label}} ({{pill.malusHint}})">
+            {{pill.shortLabel}} ({{pill.malusHint}})
+          </button>
+        {{/each}}
+      </div>
+      <div class="sante-bar-extras">
+        <label class="sante-soigne-chk" title="Réduit les malus de blessure si le personnage est soigné">
+          <input type="checkbox" name="system.sante.soigne" {{checked system.sante.soigne}} />
+          <span>Soigné</span>
+        </label>
+        <button type="button" class="grimoire-mini-btn" data-action="rollResistanceDouleur" title="Ignorer les malus de blessure pour la Passe (CON×2 ou Ka-Terre×3)">
+          <i class="fa-solid fa-heart-pulse"></i>
         </button>
-        <input class="inline-num" type="number" name="system.ka.narcose" value="{{system.ka.narcose}}" min="0" max="100" />
-      </span>
+      </div>
     </div>
   </div>
 </header>

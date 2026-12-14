@@ -1,0 +1,105 @@
+<section class="tab {{tab.cssClass}} neph-simulacre-tab" data-group="sheet" data-tab="simulacre">
+  <div class="neph-card">
+    <h3>Identité civile du Simulacre</h3>
+    <div class="sim-identity-grid">
+      <label>
+        <span>Nom complet</span>
+        <input type="text" name="system.simulacre.nom" value="{{system.simulacre.nom}}" placeholder="Prénom &amp; Nom du simulacre" />
+      </label>
+      <label>
+        <span>Profession / Couverture</span>
+        <input type="text" name="system.simulacre.profession" value="{{system.simulacre.profession}}" placeholder="Architecte, Journaliste, Médecin..." />
+      </label>
+      <label>
+        <span>Âge</span>
+        <input type="number" name="system.simulacre.age" value="{{system.simulacre.age}}" min="0" />
+      </label>
+      <label>
+        <span>Sexe / Genre</span>
+        <input type="text" name="system.simulacre.sexe" value="{{system.simulacre.sexe}}" placeholder="H / F / ..." />
+      </label>
+      <label>
+        <span>Nationalité</span>
+        <input type="text" name="system.simulacre.nationalite" value="{{system.simulacre.nationalite}}" placeholder="Française..." />
+      </label>
+      <label>
+        <span>Lieu de résidence</span>
+        <input type="text" name="system.simulacre.lieuResidence" value="{{system.simulacre.lieuResidence}}" placeholder="Ville, quartier..." />
+      </label>
+    </div>
+    <label class="sim-full-field">
+      <span>Apparence physique &amp; signes distinctifs</span>
+      <input type="text" name="system.simulacre.apparence" value="{{system.simulacre.apparence}}" placeholder="Silhouette, style vestimentaire, traits marquants..." />
+    </label>
+  </div>
+
+  <div class="two-col-grid">
+    <div class="neph-card">
+      <h3>Caractéristiques du Simulacre &amp; Bonus Ka</h3>
+      <div class="grimoire-carac-row">
+        {{#each caracteristiques as |c|}}
+          <div class="grimoire-carac-card">
+            <button type="button" class="carac-card-top" data-action="rollCaracteristique" data-carac="{{c.key}}"
+                    title="Jet de {{c.jetNom}} ({{c.label}} — d100 × multiplicateur)">
+              <span class="carac-abbr">{{c.abbr}} :</span>
+              <strong class="carac-val">{{c.total}}</strong>
+            </button>
+            <div class="carac-card-bottom">
+              <input type="number" class="carac-base-input" name="system.simulacre.caracteristiques.{{c.key}}.base" value="{{c.base}}" min="0" title="Base Simulacre" />
+              <span class="carac-bonus" title="Bonus Méta-caractéristique (+Ka)">(+{{c.bonusKa}})</span>
+              <button type="button" class="carac-d20-btn" data-action="rollSauvegarde" data-carac="{{c.key}}"
+                      title="Sauvegarde Cthulhu Hack (1d20 ≤ {{c.total}})">
+                <i class="fa-solid fa-dice-d20"></i>
+              </button>
+            </div>
+          </div>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="neph-card">
+      <h3>Attributs Sociaux &amp; Ka-Soleil</h3>
+      <div class="sim-social-grid">
+        <div class="sim-social-box">
+          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="kaSoleil" data-label="Ka-Soleil">
+            <i class="fa-solid fa-sun"></i> Ka-Soleil
+          </button>
+          <input type="number" name="system.simulacre.kaSoleil" value="{{system.simulacre.kaSoleil}}" min="0" />
+          <span class="sim-derived-hint">Résistance à l'Ombre</span>
+        </div>
+        <div class="sim-social-box">
+          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="niveauSocial" data-label="Opportunité (Niv. Social)">
+            <i class="fa-solid fa-landmark"></i> Niveau Social
+          </button>
+          <input type="number" name="system.simulacre.niveauSocial" value="{{system.simulacre.niveauSocial}}" min="0" />
+          <span class="sim-derived-hint">Opportunité : <strong>{{system.simulacre.opportunite}}%</strong></span>
+        </div>
+        <div class="sim-social-box">
+          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="education" data-label="Culture Moderne (Éducation)">
+            <i class="fa-solid fa-graduation-cap"></i> Éducation
+          </button>
+          <input type="number" name="system.simulacre.education" value="{{system.simulacre.education}}" min="0" />
+          <span class="sim-derived-hint">Culture Moderne : <strong>{{system.simulacre.cultureModerne}}%</strong></span>
+        </div>
+        <div class="sim-social-box">
+          <button type="button" class="substat-lbl-btn" data-action="rollSubstatPotentiel" data-field="proches" data-label="Proches (Relation)">
+            <i class="fa-solid fa-users"></i> Proches
+          </button>
+          <input type="number" name="system.simulacre.proches" value="{{system.simulacre.proches}}" min="0" />
+          <span class="sim-derived-hint">Entourage &amp; contacts</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="neph-card neph-notes-card">
+    <h3>Biographie, Entourage &amp; Couverture</h3>
+    <prose-mirror name="system.simulacre.biographie"
+                  value="{{system.simulacre.biographie}}"
+                  document-uuid="{{actor.uuid}}"
+                  compact="false"
+                  {{#unless editable}}disabled{{/unless}}>
+      {{{enrichedSimulacreBio}}}
+    </prose-mirror>
+  </div>
+</section>

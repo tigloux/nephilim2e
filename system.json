@@ -2,7 +2,7 @@
   "id": "nephilim2e",
   "title": "Nephilim (2e Édition)",
   "description": "Système Foundry VTT V14 pour Nephilim 2e Édition (Pentacle, Conjonctions astrologiques, Cycles basaltiques, Assistant d'Incarnation, Progression XP, Compendiums et visionneuse zoomable).",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
