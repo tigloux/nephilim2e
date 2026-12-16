@@ -8,6 +8,19 @@
       </label>
     </header>
 
+    {{#if scrActif}}
+    <div class="neph-occult-summary" style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
+      <span>
+        <i class="fa-solid fa-calendar-day"></i>
+        Simple Calendar Reborn :
+        <strong>{{#if syncSimpleCalendar}}Tirage auto ACTIF{{else}}Sync auto désactivée{{/if}}</strong>
+      </span>
+      <button type="button" class="quick-tool-btn" data-action="synchroniserSCR" title="Lire la date SCR actuelle et tirer les Éphémérides">
+        <i class="fa-solid fa-rotate"></i> Sync SCR
+      </button>
+    </div>
+    {{/if}}
+
     <div class="neph-dialog-row">
       <label>Mois zodiacal</label>
       <select name="moisZodiacal">
@@ -56,29 +69,29 @@
 
     <div class="ephem-preview-grid">
       {{#each apercuElements as |el|}}
-        <div class="ephem-elem-badge {{el.css}}" style="--elem-color: {{el.couleur}};">
-          <span class="ephem-elem-name">{{el.label}}</span>
-          <span class="ephem-elem-val">{{el.modText}}</span>
-        </div>
+      <div class="ephem-elem-badge {{el.css}}" style="--elem-color: {{el.couleur}};">
+        <span class="ephem-elem-name">{{el.label}}</span>
+        <span class="ephem-elem-val">{{el.modText}}</span>
+      </div>
       {{/each}}
     </div>
 
     {{#if alerteKhaiba}}
-      <p class="neph-alert danger">
-        <i class="fa-solid fa-skull"></i> <strong>Grande Conjonction maximale (10) :</strong> les Nephilim dont l'élément dominant est opposé risquent un jet de <strong>Khaïba</strong> (p. 176).
-      </p>
+    <p class="neph-alert danger">
+      <i class="fa-solid fa-skull"></i> <strong>Grande Conjonction maximale (10) :</strong> les Nephilim dont l'élément dominant est opposé risquent un jet de <strong>Khaïba</strong> (p. 176).
+    </p>
     {{/if}}
   </div>
 
   {{#if peutPlexusNexus}}
-    <div class="neph-card">
-      <header class="card-title-row">
-        <h3>Conjonctions hors normes (Bonus &ge; 6)</h3>
-        <button type="button" class="occult-cast-btn" data-action="testerPlexusNexus">
-          <i class="fa-solid fa-sparkles"></i> Tester Plexus / Nexus (1d100)
-        </button>
-      </header>
-      <p class="dialog-hint">Unités = {{modificateurAstrologique}} → <strong>Plexus</strong> (Stase 1 pt/h) | Jet &lt; {{modificateurAstrologique}} → <strong>Nexus</strong> (Stase 5 pts/h) | Jet = {{modificateurAstrologique}} → <strong>Nexus &gt; 10 ans</strong>.</p>
-    </div>
+  <div class="neph-card">
+    <header class="card-title-row">
+      <h3>Conjonctions hors normes (Bonus &ge; 6)</h3>
+      <button type="button" class="occult-cast-btn" data-action="testerPlexusNexus">
+        <i class="fa-solid fa-sparkles"></i> Tester Plexus / Nexus (1d100)
+      </button>
+    </header>
+    <p class="dialog-hint">Unités = {{modificateurAstrologique}} → <strong>Plexus</strong> (Stase 1 pt/h) | Jet &lt; {{modificateurAstrologique}} → <strong>Nexus</strong> (Stase 5 pts/h) | Jet = {{modificateurAstrologique}} → <strong>Nexus &gt; 10 ans</strong>.</p>
+  </div>
   {{/if}}
 </div>

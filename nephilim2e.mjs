@@ -41,6 +41,7 @@ import {
   ouvrirImportateurCompendiums
 } from "./module/helpers/compendiums.mjs";
 import { registerImagePopoutZoom } from "./module/helpers/image-zoom.mjs";
+import { registerSimpleCalendarSync, synchroniserDepuisSCR } from "./module/helpers/simple-calendar-sync.mjs";
 
 /* -------------------------------------------- */
 /*  Initialisation du système (Foundry V14)     */
@@ -57,6 +58,7 @@ Hooks.once("init", () => {
     IncarnationWizardApp,
     config: NEPHILIM2E,
     ouvrirEphemerides: () => EphemeridesApp.getInstance().render({ force: true }),
+    synchroniserSCR: (options = {}) => synchroniserDepuisSCR(options),
     ouvrirProgression: (actor = null) => {
       const target = actor ?? canvas.tokens?.controlled?.[0]?.actor ?? game.user.character;
       if (!target || target.type !== "nephilim") {
@@ -131,6 +133,7 @@ Hooks.once("init", () => {
 
   _registerSystemSettings();
   registerImagePopoutZoom();
+  registerSimpleCalendarSync();
 });
 
 /* -------------------------------------------- */
@@ -388,7 +391,10 @@ Hooks.on("renderChatMessageHTML", (message, html) => {
 
 function _registerSystemSettings() {
   const { StringField, NumberField, BooleanField } = foundry.data.fields;
-  const onAstroChange = () => EphemeridesApp.rafraichirFichesOuvertes();
+  const onAstroChange = () => {
+    EphemeridesApp.rafraichirFichesOuvertes();
+    EphemeridesApp.rafraichirSiOuvert();
+  };
 
   game.settings.register("nephilim2e", "activerConjonctions", {
     name: "NEPHILIM2E.Settings.ActiverConjonctions.Name",
@@ -398,6 +404,33 @@ function _registerSystemSettings() {
     type: new BooleanField({ initial: true }),
     default: true,
     onChange: onAstroChange
+  });
+
+  game.settings.register("nephilim2e", "syncSimpleCalendar", {
+    name: "NEPHILIM2E.Settings.SyncSimpleCalendar.Name",
+    hint: "NEPHILIM2E.Settings.SyncSimpleCalendar.Hint",
+    scope: "world",
+    config: true,
+    type: new BooleanField({ initial: false }),
+    default: false,
+    onChange: () => EphemeridesApp.rafraichirSiOuvert()
+  });
+
+  game.settings.register("nephilim2e", "scrAnnoncerAuto", {
+    name: "NEPHILIM2E.Settings.ScrAnnoncerAuto.Name",
+    hint: "NEPHILIM2E.Settings.ScrAnnoncerAuto.Hint",
+    scope: "world",
+    config: true,
+    type: new BooleanField({ initial: false }),
+    default: false
+  });
+
+  game.settings.register("nephilim2e", "scrDerniereDate", {
+    name: "Dernière date SCR traitée",
+    scope: "world",
+    config: false,
+    type: new StringField({ initial: "" }),
+    default: ""
   });
 
   game.settings.register("nephilim2e", "jourPlanetaire", {

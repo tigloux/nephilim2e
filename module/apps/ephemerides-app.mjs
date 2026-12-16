@@ -119,6 +119,12 @@ export class EphemeridesApp extends HandlebarsApplicationMixin(ApplicationV2) {
     return this.#instance;
   }
 
+  static rafraichirSiOuvert() {
+    if (this.#instance?.rendered) {
+      this.#instance.render({ force: false });
+    }
+  }
+
   /** @override */
   static DEFAULT_OPTIONS = {
     id: "nephilim2e-ephemerides",
@@ -142,7 +148,8 @@ export class EphemeridesApp extends HandlebarsApplicationMixin(ApplicationV2) {
       jourSuivant: EphemeridesApp.#onJourSuivant,
       tirerConjonction: EphemeridesApp.#onTirerConjonction,
       testerPlexusNexus: EphemeridesApp.#onTesterPlexusNexus,
-      annoncerChat: EphemeridesApp.#onAnnoncerChat
+      annoncerChat: EphemeridesApp.#onAnnoncerChat,
+      synchroniserSCR: EphemeridesApp.#onSynchroniserSCR
     }
   };
 
@@ -163,6 +170,9 @@ export class EphemeridesApp extends HandlebarsApplicationMixin(ApplicationV2) {
     const jourPlanetaire = game.settings.get("nephilim2e", "jourPlanetaire");
     const champDominantJour = game.settings.get("nephilim2e", "champDominantJour");
     const modificateurAstrologique = Number(game.settings.get("nephilim2e", "modificateurAstrologique")) || 0;
+
+    const scrActif = Boolean(globalThis.SimpleCalendar?.api);
+    const syncSimpleCalendar = game.settings.get("nephilim2e", "syncSimpleCalendar");
 
     const regle = determinerRegleConjonction(moisZodiacal, jourPlanetaire, champDominantJour);
 
@@ -220,7 +230,9 @@ export class EphemeridesApp extends HandlebarsApplicationMixin(ApplicationV2) {
       regle,
       apercuElements,
       peutPlexusNexus,
-      alerteKhaiba
+      alerteKhaiba,
+      scrActif,
+      syncSimpleCalendar
     });
   }
 
@@ -235,55 +247,12 @@ export class EphemeridesApp extends HandlebarsApplicationMixin(ApplicationV2) {
     }
   }
 
-  /** @override */
-  static async #onSubmitForm(event, form, formData) {
-    if (!game.user.isGM) return;
-    const data = foundry.utils.expandObject(formData.object);
-
-    const prevJour = game.settings.get("nephilim2e", "jourPlanetaire");
-    const prevMois = game.settings.get("nephilim2e", "moisZodiacal");
-
-    await game.settings.set("nephilim2e", "activerConjonctions", Boolean(data.activerConjonctions));
-    await game.settings.set("nephilim2e", "moisZodiacal", data.moisZodiacal);
-    await game.settings.set("nephilim2e", "jourPlanetaire", data.jourPlanetaire);
-
-    // Si le MJ change de jour ou de mois, on synchronise automatiquement le champ dominant par défaut
-    let champ = data.champDominantJour;
-    if (data.jourPlanetaire !== prevJour || data.moisZodiacal !== prevMois) {
-      const regle = determinerRegleConjonction(data.moisZodiacal, data.jourPlanetaire);
-      champ = regle.champDefaut;
-    }
-    await game.settings.set("nephilim2e", "champDominantJour", champ);
-
-    const val = Math.min(10, Math.max(0, Math.floor(Number(data.modificateurAstrologique) || 0)));
-    await game.settings.set("nephilim2e", "modificateurAstrologique", val);
-
-    EphemeridesApp.rafraichirFichesOuvertes();
-    this.render();
-  }
-
-  /**
-   * Passe au jour suivant de la semaine et met à jour le champ dominant par défaut.
-   */
-  static async #onJourSuivant() {
-    if (!game.user.isGM) return;
-    const jourActuel = game.settings.get("nephilim2e", "jourPlanetaire");
-    const moisActuel = game.settings.get("nephilim2e", "moisZodiacal");
-    const idx = ORDRE_JOURS.indexOf(jourActuel);
-    const suivant = ORDRE_JOURS[(idx + 1) % ORDRE_JOURS.length];
-    const regle = determinerRegleConjonction(moisActuel, suivant);
-
-    await game.settings.set("nephilim2e", "jourPlanetaire", suivant);
-    await game.settings.set("nephilim2e", "champDominantJour", regle.champDefaut);
-    EphemeridesApp.rafraichirFichesOuvertes();
-    this.render();
-  }
-
   /**
    * Tire aléatoirement la conjonction du jour selon les règles Nephilim 2E (p. 176).
+   * Peut être appelé manuellement (bouton MJ) ou automatiquement par Simple Calendar Reborn.
    */
-  static async #onTirerConjonction() {
-    if (!game.user.isGM) return;
+  static async tirerConjonctionJour({ source = null, dateLabel = null, annoncerJoueurs = false } = {}) {
+    if (!game.user.isGM) return null;
     const moisKey = game.settings.get("nephilim2e", "moisZodiacal");
     const jourKey = game.settings.get("nephilim2e", "jourPlanetaire");
 
@@ -310,12 +279,15 @@ export class EphemeridesApp extends HandlebarsApplicationMixin(ApplicationV2) {
     await game.settings.set("nephilim2e", "modificateurAstrologique", force);
 
     EphemeridesApp.rafraichirFichesOuvertes();
-    this.render();
+    EphemeridesApp.rafraichirSiOuvert();
 
     const nomChamp = champ === "orichalque"
       ? "Orichalque (Malus global)"
       : game.i18n.localize(CONFIG.NEPHILIM2E.kaElements[champ]?.label ?? champ);
     const signe = champ === "orichalque" ? "-" : "+";
+    const sourceLine = source
+      ? `<p class="card-detail"><em><i class="fa-solid fa-calendar-day"></i> ${source}${dateLabel ? ` — ${dateLabel}` : ""}</em></p>`
+      : "";
 
     await roll.toMessage({
       whisper: ChatMessage.getWhisperRecipients("GM"),
@@ -325,6 +297,7 @@ export class EphemeridesApp extends HandlebarsApplicationMixin(ApplicationV2) {
             <h3><i class="fa-solid fa-moon"></i> Conjonction du jour (MJ)</h3>
             <span class="seuil-badge">${regle.formule}</span>
           </header>
+          ${sourceLine}
           <p class="card-detail">${detailTirage}${regle.label} — Champ : <strong>${nomChamp}</strong></p>
           <div class="card-result ${champ === "orichalque" ? "failure" : "success"}">
             <span class="roll-total">${signe}${force}</span>
@@ -333,11 +306,104 @@ export class EphemeridesApp extends HandlebarsApplicationMixin(ApplicationV2) {
         </div>
       `
     });
+
+    if (annoncerJoueurs) {
+      await EphemeridesApp.annoncerChat({ dateLabel });
+    }
+
+    return { moisKey, jourKey, champ, force, regle };
   }
 
   /**
-   * Teste l'apparition d'un Plexus ou d'un Nexus (règle p. 177 : bonus du jour >= 6).
+   * Publie les Éphémérides actuelles dans le chat pour tous les joueurs.
    */
+  static async annoncerChat({ dateLabel = null } = {}) {
+    const cfg = CONFIG.NEPHILIM2E;
+    const moisKey = game.settings.get("nephilim2e", "moisZodiacal");
+    const jourKey = game.settings.get("nephilim2e", "jourPlanetaire");
+    const champ = game.settings.get("nephilim2e", "champDominantJour");
+    const force = Math.abs(Number(game.settings.get("nephilim2e", "modificateurAstrologique")) || 0);
+
+    const moisLabel = cfg.moisZodiacaux[moisKey]?.label ?? moisKey;
+    const jourLabel = cfg.joursPlanetaires[jourKey]?.label ?? jourKey;
+
+    const pills = Object.entries(cfg.kaElements).map(([key, elCfg]) => {
+      let mod = 0;
+      if (force > 0) {
+        if (champ === "orichalque") mod = -force;
+        else if (champ === key) mod = force;
+        else if (cfg.kaElements[champ]?.opposes?.includes(key)) mod = -force;
+      }
+      const cls = mod > 0 ? "pos" : (mod < 0 ? "neg" : "");
+      const txt = mod > 0 ? `+${mod}` : `${mod}`;
+      return `<span class="astro-pill ${cls}">${game.i18n.localize(elCfg.label)} ${txt}</span>`;
+    }).join(" ");
+
+    const dateLine = dateLabel ? `<p class="card-detail"><strong>${dateLabel}</strong></p>` : "";
+
+    await ChatMessage.create({
+      content: `
+        <div class="nephilim2e chat-card">
+          <header class="card-header">
+            <h3><i class="fa-solid fa-moon"></i> Éphémérides du Jour</h3>
+            <span class="seuil-badge">${jourLabel.split(" ")[0]}</span>
+          </header>
+          ${dateLine}
+          <p class="card-detail">Mois : <strong>${moisLabel}</strong> | Jour : <strong>${jourLabel}</strong></p>
+          <div class="astro-banner-pills">${pills}</div>
+        </div>
+      `
+    });
+  }
+
+  /** @override */
+  static async #onSubmitForm(event, form, formData) {
+    if (!game.user.isGM) return;
+    const data = foundry.utils.expandObject(formData.object);
+
+    const prevJour = game.settings.get("nephilim2e", "jourPlanetaire");
+    const prevMois = game.settings.get("nephilim2e", "moisZodiacal");
+
+    await game.settings.set("nephilim2e", "activerConjonctions", Boolean(data.activerConjonctions));
+    await game.settings.set("nephilim2e", "moisZodiacal", data.moisZodiacal);
+    await game.settings.set("nephilim2e", "jourPlanetaire", data.jourPlanetaire);
+
+    let champ = data.champDominantJour;
+    if (data.jourPlanetaire !== prevJour || data.moisZodiacal !== prevMois) {
+      const regle = determinerRegleConjonction(data.moisZodiacal, data.jourPlanetaire);
+      champ = regle.champDefaut;
+    }
+    await game.settings.set("nephilim2e", "champDominantJour", champ);
+
+    const val = Math.min(10, Math.max(0, Math.floor(Number(data.modificateurAstrologique) || 0)));
+    await game.settings.set("nephilim2e", "modificateurAstrologique", val);
+
+    EphemeridesApp.rafraichirFichesOuvertes();
+    this.render();
+  }
+
+  static async #onJourSuivant() {
+    if (!game.user.isGM) return;
+    const jourActuel = game.settings.get("nephilim2e", "jourPlanetaire");
+    const moisActuel = game.settings.get("nephilim2e", "moisZodiacal");
+    const idx = ORDRE_JOURS.indexOf(jourActuel);
+    const suivant = ORDRE_JOURS[(idx + 1) % ORDRE_JOURS.length];
+    const regle = determinerRegleConjonction(moisActuel, suivant);
+
+    await game.settings.set("nephilim2e", "jourPlanetaire", suivant);
+    await game.settings.set("nephilim2e", "champDominantJour", regle.champDefaut);
+    EphemeridesApp.rafraichirFichesOuvertes();
+    this.render();
+  }
+
+  static async #onTirerConjonction() {
+    return EphemeridesApp.tirerConjonctionJour();
+  }
+
+  static async #onSynchroniserSCR() {
+    return game.nephilim2e?.synchroniserSCR?.({ tirer: true });
+  }
+
   static async #onTesterPlexusNexus() {
     if (!game.user.isGM) return;
     const bonus = Math.abs(Number(game.settings.get("nephilim2e", "modificateurAstrologique")) || 0);
@@ -389,42 +455,7 @@ export class EphemeridesApp extends HandlebarsApplicationMixin(ApplicationV2) {
     });
   }
 
-  /**
-   * Publie les Éphémérides actuelles dans le chat pour tous les joueurs.
-   */
   static async #onAnnoncerChat() {
-    const cfg = CONFIG.NEPHILIM2E;
-    const moisKey = game.settings.get("nephilim2e", "moisZodiacal");
-    const jourKey = game.settings.get("nephilim2e", "jourPlanetaire");
-    const champ = game.settings.get("nephilim2e", "champDominantJour");
-    const force = Math.abs(Number(game.settings.get("nephilim2e", "modificateurAstrologique")) || 0);
-
-    const moisLabel = cfg.moisZodiacaux[moisKey]?.label ?? moisKey;
-    const jourLabel = cfg.joursPlanetaires[jourKey]?.label ?? jourKey;
-
-    const pills = Object.entries(cfg.kaElements).map(([key, elCfg]) => {
-      let mod = 0;
-      if (force > 0) {
-        if (champ === "orichalque") mod = -force;
-        else if (champ === key) mod = force;
-        else if (cfg.kaElements[champ]?.opposes?.includes(key)) mod = -force;
-      }
-      const cls = mod > 0 ? "pos" : (mod < 0 ? "neg" : "");
-      const txt = mod > 0 ? `+${mod}` : `${mod}`;
-      return `<span class="astro-pill ${cls}">${game.i18n.localize(elCfg.label)} ${txt}</span>`;
-    }).join(" ");
-
-    await ChatMessage.create({
-      content: `
-        <div class="nephilim2e chat-card">
-          <header class="card-header">
-            <h3><i class="fa-solid fa-moon"></i> Éphémérides du Jour</h3>
-            <span class="seuil-badge">${jourLabel.split(" ")[0]}</span>
-          </header>
-          <p class="card-detail">Mois : <strong>${moisLabel}</strong> | Jour : <strong>${jourLabel}</strong></p>
-          <div class="astro-banner-pills">${pills}</div>
-        </div>
-      `
-    });
+    return EphemeridesApp.annoncerChat();
   }
 }

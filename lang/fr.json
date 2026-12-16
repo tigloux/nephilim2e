@@ -168,6 +168,14 @@
         "Name": "Activer les Conjonctions astrologiques",
         "Hint": "Applique les modificateurs des Éphémérides aux jets de Ka-éléments."
       },
+      "SyncSimpleCalendar": {
+        "Name": "Synchroniser les Éphémérides avec Simple Calendar Reborn",
+        "Hint": "Détermine automatiquement le jour planétaire et le signe zodiacal, puis tire les Éphémérides du jour dès que la date change dans Simple Calendar Reborn."
+      },
+      "ScrAnnoncerAuto": {
+        "Name": "Annoncer les Éphémérides SCR dans le chat",
+        "Hint": "Si activé, publie aussi les Éphémérides à tous les joueurs lors du changement de jour dans Simple Calendar Reborn (sinon, seul le MJ reçoit le tirage en chuchotement)."
+      },
       "JourPlanetaire": {
         "Name": "Jour planétaire actif",
         "Hint": "Détermine le champ magique dominant de la journée (Éphémérides)."
